@@ -2,8 +2,8 @@
 
 **Repo:** [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
 **Stars:** 28,780 | **Last updated:** 2026-08-05 (pushed) | **License:** MIT | **Packages:** npm `supermemory`, PyPI `supermemory`
-**Last verified:** 2026-11-17
-**Last triaged:** 2026-11-17  <!-- triaged: bulk -->
+**Last verified:** 2026-11-28
+**Last triaged:** 2026-11-28  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory + context layer for AI apps and agents)
 **Layer:** Infrastructure (memory/context engine + hosted app; cloud API or fully self-hostable)
 
@@ -84,6 +84,15 @@ v/bin/python t.py   # same stub, namespace-positional calls then the README snip
   profile ok ProfileResponse
   README add TypeError Supermemory.add() got an unexpected keyword argument 'container_tag'
   README profile TypeError Supermemory.profile() got an unexpected keyword argument 'container_tag'
+# sixth pass 2026-11-28: same routes, same stub
+v/bin/pip show supermemory   # -> Version: 5.0.1 (unchanged)
+curl -sSL https://supermemory.ai/install -o install.sh   # -> HTTP 200, 11155 bytes
+HOME=/tmp/eval-supermemory/home SUPERMEMORY_NO_START=1 SUPERMEMORY_NO_PROMPT=1 bash install.sh
+  -> Platform: linux-x64
+  -> curl: (22) The requested URL returned error: 403
+curl -sS -o /dev/null -w '%{http_code}' -L https://github.com/supermemoryai/supermemory/releases/latest   # -> 403
+curl -s .../supermemoryai/supermemory/main/README.md | grep -n container_tag   # -> lines 231, 234 (still the keyword form)
+v/bin/python t.py   # add/search/profile with positional namespace ok; README keyword form -> TypeError on add() and profile()
 ```
 
 ## Test design
@@ -106,6 +115,7 @@ v/bin/python t.py   # same stub, namespace-positional calls then the README snip
 - **The npm CLI (5.0.2) and the PyPI SDK (5.0.0) emit the same `/ns/<namespace>/document|search|profile` paths** against the stub, so the CLI surface is consistent with the SDK; the CLI also issues a `GET /v3/session` first. This is still a request-shape check only.
 - **Fourth pass (2026-11-05): SDK 5.0.1 shipped, and the README quickstart (`main`, lines 224-234, still `container_tag=`) fails identically** — `TypeError` on both `add()` and `profile()`; the namespace-positional calls and request paths are unchanged. The engine was not re-attempted, since the earlier passes' installer route is blocked by the sandbox and a direct binary fetch would be the same refused action.
 - **Fifth pass (2026-11-17): the installer script now executes, but its binary download is the block.** The script resolves `linux-x64`, then the release asset fetch from `github.com/supermemoryai/supermemory/releases` answers HTTP 403 from the sandbox proxy (git clones are served, release downloads are not). The cloned tree holds the SDKs, MCP server, docs and playgrounds, with no source for the `supermemory-server` engine, so there is no build-from-source route either. SDK is still 5.0.1 and the README quickstart still fails with `TypeError` on `container_tag=`. Nothing about the engine was measured.
+- **Sixth pass (2026-11-28): nothing moved.** SDK still 5.0.1, README still at `container_tag=` on lines 231 and 234 and still failing with `TypeError`, installer still stops at the release-binary HTTP 403. Further passes from this sandbox will repeat this result until the release download is reachable; a read of the engine needs a machine that can fetch `supermemoryai/supermemory` release assets.
 - **Third pass changed nothing on the engine.** The installer URL now answers HTTP 200 (it was a 403 on 2026-10-19), but the sandbox refused to execute the downloaded script, and PyPI still lists `supermemory` 5.0.0 as the latest release, so the README-vs-SDK mismatch above was not re-tested against a newer client.
 - **The engine itself is unmeasured.** Extraction quality, recall, the ~50ms profile latency and the self-host footprint were not observed here.
 - **Self-host still wants a model key for memory extraction** by the README's own account (OpenAI/Anthropic/Gemini/Groq or Ollama); only embeddings default to a local model.
