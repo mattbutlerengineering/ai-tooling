@@ -20,9 +20,17 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-11-25 (this pass's additions, confirmed via direct fetch — see the dated
-footnote below). The page was previously verified 2026-11-23 (that pass's addition, confirmed via
-direct fetch), and before that 2026-11-20 (that pass found nothing new), and
+**Last verified:** 2026-11-30 (this pass's additions — the No AI Slop manifesto confirmed via
+direct fetch of its own GitHub gist; Horthy's "12 Rules" follow-up talk cross-checked via an
+independent transcript-summary tool after YouTube blocked this pass's direct video/caption fetch
+with a bot-check wall — see the dated entries below). This pass also re-checked
+`awslabs/aidlc-workflows` (now tagged v2.11.5, 2026-11-25) and found no structural change since the
+2026-11-04 update note in [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md): the 5-phase/33-stage/
+Operation-phase shape is unchanged, and the README's new "one core, many harnesses" framing and
+added `opencode` support are a rebrand and a harness addition, not a methodology change, so nothing
+was added there. The page was previously verified 2026-11-25 (that pass's additions, confirmed via
+direct fetch — see the dated footnote below). That pass was previously verified 2026-11-23 (that
+pass's addition, confirmed via direct fetch), and before that 2026-11-20 (that pass found nothing new), and
 before that 2026-11-18 (that pass's addition, confirmed via direct fetch), and before that 2026-11-16 (that pass's addition, confirmed via direct fetch), and before that 2026-11-11 (that pass's addition, confirmed via direct fetch), and before that 2026-11-09 (that pass's additions, confirmed via direct fetch), and before that 2026-11-02 (that pass's addition, confirmed via direct fetch), and before that 2026-10-28 (that pass's additions, likewise
 confirmed via direct fetch), and before that 2026-10-26 (that pass's addition, likewise
 confirmed via direct fetch), and before that 2026-10-23 (that pass's addition, likewise
@@ -1341,6 +1349,7 @@ DeepMind, Cursor, Cognition, and more. Among the best for applied AI engineering
 - [Claude Agent SDK [Full Workshop] — Thariq Shihipar, Anthropic](https://www.youtube.com/watch?v=TqC1qOfiVcQ)
 - [Building your own software factory — Eric Zakariasson, Cursor](https://www.youtube.com/watch?v=rnDm57Py54A) — the levels-of-autonomy ladder, and the primitives/guardrails/enablers/environment checklist for building one on a team
 - [Harness Engineering is not Enough: Why Software Factories Fail — Dex Horthy, HumanLayer](https://www.youtube.com/watch?v=Ib5GBkD555M) — counter-evidence to the dark-factory pitch, from someone who ran one: Horthy (HumanLayer's founder) describes a "lights-off" factory he ran roughly July–November 2025 where agents wrote, reviewed, and merged code with no human reading any of it; within a few months a single bug took weeks of human debugging to trace through code nobody had ever read, and the project was shut down and rebuilt. His stated reason coding agents degrade a codebase this way: they're rewarded for passing tests, not for preserving design quality, and maintainability has no fast oracle a training loop can reward. The prescription is the opposite of dark-factory: keep humans reading code, and move planning/architecture review earlier rather than eliminating oversight at the end.
+- [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](https://www.youtube.com/watch?v=-NFMsM2y0Vk) — a follow-up to the talk above, given after Factory's 2026-11-04 acquisition of HumanLayer and tied to the ["No AI Slop" manifesto](https://www.slopmanifesto.com/) below. Opens by walking back his own earlier title — per a third-party transcript-summary tool (usetranscribe.io; this pass's sandbox could not reach YouTube directly, see the top-of-page note), he says "why software factories fail… wasn't quite correct… I actually love software factories" — reframing the prior talk as naming *practices* that cause failure, not an argument against the model itself. Introduces **Slop Code Bench**, a University of Wisconsin-lab benchmark that scores a model on evolving one codebase across checkpoints (cyclomatic complexity, lines per symbol, high-complexity-function share, ~200 custom rules) rather than solving one-off problems; current frontier models reportedly score around 16%, called "very unsaturated." Names **back pressure** — review, testing, CI — as the loop that must close against whatever opens work, arguing "unattended models don't do a great job of maintaining and improving codebase quality over time" without it — this page's verification-bandwidth cluster's argument from a benchmark angle instead of a postmortem. Treat the specific numbers above as reported-once-removed rather than source-confirmed until a direct transcript read is possible.
 
 ### [Arize AI](https://www.youtube.com/@arizeai)
 The Observe conference channel — AI observability and evaluation talks, with the
@@ -2884,6 +2893,28 @@ per-model, per-benchmark one. Recommends benchmarks report code necessity alongs
 the same discipline [`measurement-protocols.md`](evaluations/measurement-protocols.md) already
 asks of this repo's own MEASURED evals: a delta against a disclosed baseline, not a raw count.
 Confirmed via direct fetch of the arXiv abstract page, reachable this pass.
+
+### [No AI Slop: A Manifesto](https://www.slopmanifesto.com/) — speakers and attendees of AIE Code Summit 2026, led by Dex Horthy
+Third-party coverage dates the launch 2026-11-12 or -13 (sources disagree by a day; the page
+itself gives no date). An Agile-Manifesto-shaped values statement — four preferences and 22
+numbered beliefs/resolutions — rather than a staged methodology, so it earns a pointer here
+instead of a `methodologies/` mapping. Confirmed by direct fetch of the manifesto's own GitHub
+gist (`gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948`), not a search summary, so the
+quotes below are verbatim. Its working definition of the term this page's verification-bandwidth
+cluster keeps circling: *"Slop is when we put less effort into producing something than we ask
+the consumer to spend understanding it"* — and, distinguishing the term from AI use itself,
+*"using AI doesn't necessarily make something slop. Slop happens when we pass AI output along
+without taking responsibility for the quality or the reader's experience."* States the same
+asymmetry this page's "AI Writes Faster Than Humans Can Review" and "Your Next Bottleneck Is Code
+Review" entries already document as one of its 22 numbered beliefs: *"Slop is asymmetric. The cost
+of producing a thousand-line PR or a ten-page doc is approaching zero, while the cost of reviewing
+it remains constant."* Belief 17 is the sharpest overlap with this repo's own eliminate-only
+posture — a human-in-the-loop argument for review surviving even as models improve, rather than a
+stopgap until they do: *"There will always be alpha in reviewing **something**. As models improve,
+we may stop reading most of the code. We may still review a plan, design, or result, because if we
+don't, we just get the same output as everyone else."* Credits 17 named contributors (including
+Philip Kiely, Swyx, and Kent C. Dodds) in the gist itself; a values statement with no claimed
+methodology or measurement, and it does not present itself as either.
 
 ---
 
