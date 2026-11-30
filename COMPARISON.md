@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1423 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1429 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -78,6 +78,8 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opensrc | tool | | ✓ | discovery-log | REVIEW |
 | planning-with-files | skill | | ✓ | SKIP | REVIEW |
 | reporails/cli | tool | | $ | discovery-log | SOURCE-ONLY |
+| ratchet (itsthecsguy) | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| claude-ready | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-md-doctor | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agents-contract | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | r-doc | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -119,6 +121,7 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Understand-Anything | tool | | ✓ | discovery-log | RUN |
 | codebase-design | skill | | ✓ | SKIP | REVIEW |
 | domain-modeling | skill | | ✓ | SKIP | REVIEW |
+| lld-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | plannotator | tool | | ✓ | discovery-log | REVIEW |
 | facet | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | easel | tool | | ✓ | SKIP | SOURCE-ONLY |
@@ -793,6 +796,7 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 | geiger | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | mcp-warden | tool | ✓ | | discovery-log | SOURCE-ONLY |
 | AIVault | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| declaude | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-shield | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | lasik | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agentshield | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1048,6 +1052,7 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 | deepseek-stack | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | SureForge | skill | | ✓ | SKIP | SOURCE-ONLY |
 | skills-constitution | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| skillland-io/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | autoprompt-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | oh-my-fable | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | AI-Research-SKILLs | skill | | ✓ | discovery-log | REVIEW |
@@ -1086,6 +1091,7 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 | sepia | skill | | ✓ | SKIP | SOURCE-ONLY |
 | humanizer-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | impeccable | skill | | ✓ | discovery-log | RUN |
+| unprompted | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | frontend-design | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | Jeffallan/claude-skills | skill | | ✓ | discovery-log | REVIEW |
 | marketingskills | skill | | ✓ | discovery-log | REVIEW |
@@ -1507,16 +1513,16 @@ All 1423 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 133 | 42 | 6 | 32% |
+| Plan | 136 | 42 | 6 | 31% |
 | Implement | 433 | 131 | 4 | 30% |
 | Verify | 71 | 23 | 2 | 32% |
-| Review | 190 | 39 | 3 | 21% |
+| Review | 191 | 39 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 132 | 24 | 2 | 18% |
-| Skills & Plugins | 163 | 49 | 4 | 30% |
+| Skills & Plugins | 165 | 49 | 4 | 30% |
 | Memory & Context | 112 | 33 | 2 | 29% |
 | MCP Servers | 74 | 19 | 2 | 26% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 67 | 18 | 4 | 27% |
-| **Total** | **1423** | **393** | **34** | **28%** |
+| **Total** | **1429** | **393** | **34** | **28%** |
