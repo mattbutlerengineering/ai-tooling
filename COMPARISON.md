@@ -78,7 +78,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opensrc | tool | | ✓ | discovery-log | REVIEW |
 | planning-with-files | skill | | ✓ | SKIP | REVIEW |
 | reporails/cli | tool | | $ | discovery-log | SOURCE-ONLY |
-| ratchet (itsthecsguy) | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| ratchet (itsthecsguy) | tool | | ✓ | discovery-log | MEASURED |
 | GoodCode | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-ready | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-md-doctor | tool | | ✓ | discovery-log | SOURCE-ONLY |
