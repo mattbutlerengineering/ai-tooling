@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1429 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1437 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -79,6 +79,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | planning-with-files | skill | | ✓ | SKIP | REVIEW |
 | reporails/cli | tool | | $ | discovery-log | SOURCE-ONLY |
 | ratchet (itsthecsguy) | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| GoodCode | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-ready | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-md-doctor | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agents-contract | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -216,7 +217,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
 | hub (icons8) | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | Chord | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| dsh-godbot | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| godbot | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | foreman (ilkemerol) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | numbrone | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai4ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -224,6 +225,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | mast | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-kanban | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kanzo | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| clara | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | orca | platform | ✓ | ✓ | discovery-log | RUN |
 | claudes-workbench | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-antigravity | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -487,6 +489,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gpt-engineer | harness | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | SWE-agent | harness | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | no_human | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| cruise | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-jr | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | continue | harness | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cline | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -584,6 +587,9 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | session-sentinel | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-wise | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | tasktrooper | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| git-coworktree | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| fireworks-branch-killer | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| kovra | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | seanswarm | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-router | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | effort-pilot | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -593,6 +599,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
 | agent-browser | tool | | ✓ | CONDITIONAL | RUN |
+| open-browser | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | KittyBrowser | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | aside-codemode | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | moli | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -705,6 +712,7 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vibe-preflight | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | BriefCheck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | forgescope | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| kerpeten | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | arnold | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | git-cowork | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | planrelay | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1513,10 +1521,10 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 136 | 42 | 6 | 31% |
-| Implement | 433 | 131 | 4 | 30% |
-| Verify | 71 | 23 | 2 | 32% |
-| Review | 191 | 39 | 3 | 20% |
+| Plan | 137 | 42 | 6 | 31% |
+| Implement | 438 | 131 | 4 | 30% |
+| Verify | 72 | 23 | 2 | 32% |
+| Review | 192 | 39 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 132 | 24 | 2 | 18% |
@@ -1525,4 +1533,4 @@ All 1429 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 74 | 19 | 2 | 26% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 67 | 18 | 4 | 27% |
-| **Total** | **1429** | **393** | **34** | **28%** |
+| **Total** | **1437** | **393** | **34** | **27%** |
