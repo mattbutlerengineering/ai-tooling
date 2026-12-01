@@ -53,9 +53,26 @@ mkdir -p "$DEST_DOCS"
 for f in "${WATCHED_FILES[@]}"; do
   cp "$REPO_ROOT/$f" "$DEST_DOCS/$f"
 done
+# mirror_dir SRC/ DEST/ — exact mirror (DEST ends up byte-identical to SRC,
+# including deleting anything DEST has that SRC doesn't). Prefers rsync -a
+# --delete; falls back to a wipe-and-recopy when rsync isn't on PATH (some
+# minimal sandboxes don't ship it and can't reach a package mirror to install
+# it). The fallback is less efficient but produces the same end state, which
+# is all --check compares.
+mirror_dir() {
+  local src="$1" dest="$2"
+  if command -v rsync >/dev/null 2>&1; then
+    rsync -a --delete "$src" "$dest"
+  else
+    rm -rf "$dest"
+    mkdir -p "$dest"
+    cp -a "$src." "$dest"
+  fi
+}
+
 for dir in "${WATCHED_DIRS[@]}"; do
   mkdir -p "$DEST_DOCS/$dir"
-  rsync -a --delete "$REPO_ROOT/$dir/" "$DEST_DOCS/$dir/"
+  mirror_dir "$REPO_ROOT/$dir/" "$DEST_DOCS/$dir/"
 done
 
 # --- Repoint links that leave the bundle (#437) ---
