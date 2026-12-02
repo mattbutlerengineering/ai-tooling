@@ -20,16 +20,46 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-11-30 (this pass's additions — the No AI Slop manifesto confirmed via
-direct fetch of its own GitHub gist; Horthy's "12 Rules" follow-up talk cross-checked via an
-independent transcript-summary tool after YouTube blocked this pass's direct video/caption fetch
-with a bot-check wall — see the dated entries below). This pass also re-checked
-`awslabs/aidlc-workflows` (now tagged v2.11.5, 2026-11-25) and found no structural change since the
-2026-11-04 update note in [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md): the 5-phase/33-stage/
-Operation-phase shape is unchanged, and the README's new "one core, many harnesses" framing and
-added `opencode` support are a rebrand and a harness addition, not a methodology change, so nothing
-was added there. The page was previously verified 2026-11-25 (that pass's additions, confirmed via
-direct fetch — see the dated footnote below). That pass was previously verified 2026-11-23 (that
+**Last verified:** 2026-12-02 (this pass found nothing new — see below for what was checked and
+declined). `youtube.com`, `arxiv.org`, `martinfowler.com`, `github.com`, and
+`raw.githubusercontent.com` were all reachable this pass (no egress wall), and `yt-dlp` ran real
+`ytsearch` queries across all nine of this sweep's scoped topics, but a per-video transcript fetch
+still hit YouTube's own bot-detection wall (`HTTP Error 429` then "Sign in to confirm you're not a
+bot") on the one video this pass tried (Horthy's "12 Rules" talk, already cited below), so that
+citation could not be upgraded from the third-party-transcript-tool read the 2026-11-30 pass
+recorded. `github.com`'s HTTPS git endpoint and `raw.githubusercontent.com` were reachable too, so
+`awslabs/aidlc-workflows` was re-checked directly by cloning `main` read-only: HEAD moved to
+`8a49be4` (2026-12-02), tags now run through `v2.11.6-preview` builds, and
+[`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
+still declares the same 5-phase/33-stage structure [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md)
+already maps — the intervening commits are internal fixes/tests/refactors (config persistence,
+Unit/swarm conflict handling, CLI journeys), not a methodology change, so nothing was added on that
+thread this pass. This pass also checked the software-factory/dark-lit, agentic-SDLC, AI-DLC/ADLC,
+spec-driven-development, context-engineering, harness-engineering, verification-bandwidth, and
+levels-of-autonomy searches the sweep is scoped to and found only re-treatments or vendor content
+with no primary claim beyond what this page already covers, and declined all of them: two more
+entries in the already-deep harness-engineering cluster (Tejas Kumar's "AI Agent Harnesses:
+Building Reliability Around an Unreliable Model," IBM/AI Engineer Europe 2026, and a repeat
+appearance of Jediah Katz's "Is the Agent Harness Dead?," already declined below); GitHub Next's
+"Peli's Agent Factory" blog series (100+ agentic workflows run in `github/gh-aw`), read directly by
+fetch — a product-retrospective announcement with qualitative lessons (specialized agents over one
+monolithic agent, meta-agents watching other agents, cost/quality tradeoffs) and no staged
+pipeline, gate structure, or failure/cost data, short of the bar 8090/AWS set for a
+`methodologies/` doc; and Levi Strauss's Microsoft-partnered "Super Agent" (GitHub Copilot/Copilot
+Studio), a self-reported vendor customer story with no resolvable primary conference talk or
+measured numbers, the same class of lead already declined against Uber's "Managed Software
+Factory" and Cognition's OCBC/Itaú numbers. Berkeley RDI's SAE-inspired autonomy-levels framework
+and the "AI Codebase Maturity Model" (arXiv 2604.09388) both resurfaced again on the
+levels-of-autonomy search and were already declined on no-measurement grounds in the 2026-09-xx
+passes noted below; nothing changes that call. No new arXiv preprint was found this week on context
+engineering, comprehension debt, verification bandwidth, or spec-driven development specifically.
+The page was previously verified 2026-11-30 (that pass's additions — the No AI Slop manifesto
+confirmed via direct fetch of its own GitHub gist; Horthy's "12 Rules" follow-up talk cross-checked
+via an independent transcript-summary tool after YouTube blocked that pass's direct video/caption
+fetch with a bot-check wall; and a re-check of `awslabs/aidlc-workflows`, then tagged v2.11.5,
+finding no structural change since the 2026-11-04 update note — see the dated entries below), and
+before that 2026-11-25 (that pass's additions, confirmed via direct fetch — see the dated footnote
+below). That pass was previously verified 2026-11-23 (that
 pass's addition, confirmed via direct fetch), and before that 2026-11-20 (that pass found nothing new), and
 before that 2026-11-18 (that pass's addition, confirmed via direct fetch), and before that 2026-11-16 (that pass's addition, confirmed via direct fetch), and before that 2026-11-11 (that pass's addition, confirmed via direct fetch), and before that 2026-11-09 (that pass's additions, confirmed via direct fetch), and before that 2026-11-02 (that pass's addition, confirmed via direct fetch), and before that 2026-10-28 (that pass's additions, likewise
 confirmed via direct fetch), and before that 2026-10-26 (that pass's addition, likewise
