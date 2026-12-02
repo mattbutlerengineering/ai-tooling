@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1437 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1446 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -215,6 +215,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | bifrost | tool | ✓ | ✓ | discovery-log | REVIEW |
 | claude-code-staff-engineer | harness | | ✓ | SKIP | REVIEW |
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
+| claude-manager | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | hub (icons8) | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | Chord | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | godbot | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -588,6 +589,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vibe-wise | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | tasktrooper | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | git-coworktree | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| clove | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fireworks-branch-killer | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kovra | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | seanswarm | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -773,6 +775,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | godkiller-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | AgentSeed | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | openrewrite | framework | ✓ | ✓/$ | discovery-log | REVIEW |
+| cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fast-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | cc-safety-net | tool | ✓ | ✓ | discovery-log | REVIEW |
@@ -798,6 +801,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-plugin-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | skill-safety-checker | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | agent-scan | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| redwitness | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | ARTEX-CC | platform | | ✓ | SKIP | SOURCE-ONLY |
 | bounty-guard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | VulnDog | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1045,6 +1049,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | unslop-design | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-rules-books | skill |  | ✓ | CONDITIONAL | REVIEW |
 | doctrine | plugin | | ✓ | discovery-log | SOURCE-ONLY |
+| SeniorMode | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | vercel-labs/agent-skills | skill | | ✓ | discovery-log | REVIEW |
 | android/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | nestjs-agent-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1160,6 +1165,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | attention-control | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-steps | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ui-ux-pro-max | skill | | ✓ | discovery-log | RUN |
+| frontend-design-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-claude-design | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | craft | skill | | ✓ | SKIP | SOURCE-ONLY |
 | super-prototyping | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1223,6 +1229,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | hoist-the-elephant | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
 | filament | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| onebrain-rooms | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | thenwise | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | mem-forge | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | memora | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1350,6 +1357,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | hyperframes | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | fastmcp | framework | | ✓ | ADOPT | RUN |
 | Figma-Context-MCP | MCP server | ✓ | ✓ | discovery-log | REVIEW |
+| screenbench | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | firecrawl-mcp | MCP server | ✓ | ✓/$ | discovery-log | REVIEW |
 | jevcrawl | MCP server | ✓ | ✓/$ | discovery-log | SOURCE-ONLY |
 | github-mcp-server | MCP server | ✓ | ✓ | ADOPT | MEASURED |
@@ -1449,6 +1457,7 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | awesome-harness-evolution | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | awesome-claude-code | reference | | ✓ | CONDITIONAL | RUN |
 | awesome-agent-extensions | reference | | ✓ | discovery-log | SOURCE-ONLY |
+| ai-coders-library | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | awesome-claude-code-subagents | reference | | ✓ | discovery-log | REVIEW |
 | awesome-reverse-engineering | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | ai-agents-for-beginners | reference | | ✓ | discovery-log | REVIEW |
@@ -1522,15 +1531,15 @@ All 1437 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 137 | 42 | 6 | 31% |
-| Implement | 438 | 131 | 4 | 30% |
+| Implement | 440 | 131 | 4 | 30% |
 | Verify | 72 | 23 | 2 | 32% |
-| Review | 192 | 39 | 3 | 20% |
+| Review | 194 | 39 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 132 | 24 | 2 | 18% |
-| Skills & Plugins | 165 | 49 | 4 | 30% |
-| Memory & Context | 112 | 33 | 2 | 29% |
-| MCP Servers | 74 | 19 | 2 | 26% |
+| Skills & Plugins | 167 | 49 | 4 | 29% |
+| Memory & Context | 113 | 33 | 2 | 29% |
+| MCP Servers | 75 | 19 | 2 | 25% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
-| Reference | 67 | 18 | 4 | 27% |
-| **Total** | **1437** | **393** | **34** | **27%** |
+| Reference | 68 | 18 | 4 | 26% |
+| **Total** | **1446** | **393** | **34** | **27%** |

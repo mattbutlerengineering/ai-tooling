@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 1044 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
+The 1053 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 128 distinct values across these 1044 leads (440 have zero overlap pressure; largest tie: 101) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 125 distinct values across these 1053 leads (447 have zero overlap pressure; largest tie: 103) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -10,8 +10,8 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 |------|------------|-------|-----------------------|
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 0 | repoint the link to a successor, or SKIP "archived, no successor" |
-| **P2 challenger** | overlaps a tool already in STACK | 299 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 714 | leave; stamp `**Last triaged:**` only |
+| **P2 challenger** | overlaps a tool already in STACK | 301 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
+| **P3 backlog** | everything else | 721 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 6 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -26,18 +26,18 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | vet | Review | 76.0 | pressure 34, gap 8.0 | `/evaluate-tool vet` |
 | orca | Implement | 65.0 | pressure 29, gap 7.0 | `/evaluate-tool orca` |
 | cognee | Memory & Context | 61.1 | pressure 27, gap 7.1 | `/evaluate-tool cognee` |
-| worktrunk | Ship | 50.8 | pressure 21, gap 8.8 | `/evaluate-tool worktrunk` |
+| worktrunk | Ship | 52.8 | pressure 22, gap 8.8 | `/evaluate-tool worktrunk` |
 | langfuse | Outer Loop | 50.2 | pressure 21, gap 8.2 | `/evaluate-tool langfuse` |
 | mem0 | Memory & Context | 49.1 | pressure 21, gap 7.1 | `/evaluate-tool mem0` |
+| ghostsecurity/skills | Review | 46.0 | pressure 19, gap 8.0 | `/evaluate-tool ghostsecurity/skills` |
 | Understand-Anything | Plan | 44.9 | pressure 19, gap 6.9 | `/evaluate-tool Understand-Anything` |
 | browser-use | Verify | 44.8 | pressure 19, gap 6.8 | `/evaluate-tool browser-use` |
-| ghostsecurity/skills | Review | 44.0 | pressure 18, gap 8.0 | `/evaluate-tool ghostsecurity/skills` |
+| ui-ux-pro-max | Skills & Plugins | 43.1 | pressure 18, gap 7.1 | `/evaluate-tool ui-ux-pro-max` |
 | aider | Implement | 43.0 | pressure 18, gap 7.0 | `/evaluate-tool aider` |
+| agent-scan | Review | 42.0 | pressure 17, gap 8.0 | `/evaluate-tool agent-scan` |
 | claude-octopus | Review | 42.0 | pressure 17, gap 8.0 | `/evaluate-tool claude-octopus` |
 | sandcastle | Implement | 41.0 | pressure 17, gap 7.0 | `/evaluate-tool sandcastle` |
-| agent-scan | Review | 40.0 | pressure 16, gap 8.0 | `/evaluate-tool agent-scan` |
-| impeccable | Skills & Plugins | 39.0 | pressure 16, gap 7.0 | `/evaluate-tool impeccable` |
-| ui-ux-pro-max | Skills & Plugins | 39.0 | pressure 16, gap 7.0 | `/evaluate-tool ui-ux-pro-max` |
+| impeccable | Skills & Plugins | 39.1 | pressure 16, gap 7.1 | `/evaluate-tool impeccable` |
 | claude-code-router | Implement | 39.0 | pressure 16, gap 7.0 | `/evaluate-tool claude-code-router` |
 | goose | Implement | 39.0 | pressure 16, gap 7.0 | `/evaluate-tool goose` |
 | ratchet (itsthecsguy) | Plan | 38.9 | pressure 16, gap 6.9 | `/evaluate-tool ratchet (itsthecsguy)` |
@@ -45,8 +45,8 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | agentmemory | Memory & Context | 37.1 | pressure 15, gap 7.1 | `/evaluate-tool agentmemory` |
 | OpenHands | Implement | 37.0 | pressure 15, gap 7.0 | `/evaluate-tool OpenHands` |
 | gastown | Implement | 37.0 | pressure 15, gap 7.0 | `/evaluate-tool gastown` |
-| awesome-agent-skills | Reference | 35.3 | pressure 13, gap 7.3 | `/evaluate-tool awesome-agent-skills` |
-| awesome-agent-skills (libukai) | Reference | 35.3 | pressure 13, gap 7.3 | `/evaluate-tool awesome-agent-skills (libukai)` |
+| awesome-agent-skills | Reference | 35.4 | pressure 13, gap 7.4 | `/evaluate-tool awesome-agent-skills` |
+| awesome-agent-skills (libukai) | Reference | 35.4 | pressure 13, gap 7.4 | `/evaluate-tool awesome-agent-skills (libukai)` |
 | supermemory | Memory & Context | 35.1 | pressure 13, gap 7.1 | `/evaluate-tool supermemory` |
 
 ## P1 successor-check — 0 leads
@@ -55,11 +55,11 @@ _repoint the link to a successor, or SKIP "archived, no successor"._
 
 _(none)_
 
-## P2 challenger — 299 leads
+## P2 challenger — 301 leads
 
 _SKIP "redundant with `<incumbent>`", or leave at discovery-log._
 
-_Listing 12 of 299 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 301 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
@@ -68,31 +68,31 @@ _Listing 12 of 299 — rerun `python3 triage.py` and read the source for the tai
 | foreman (ilkemerol) | Implement | 29.0 | challenges claude-squad · pressure 11, gap 7.0 | `/triage-lead foreman (ilkemerol)` |
 | Foreman | Plan | 28.9 | challenges GSD · pressure 11, gap 6.9 | `/triage-lead Foreman` |
 | agnix | Review | 28.0 | challenges SkillSpector · pressure 9, gap 8.0 | `/triage-lead agnix` |
-| mcp-context-forge | MCP Servers | 27.4 | challenges fastmcp · pressure 9, gap 7.4 | `/triage-lead mcp-context-forge` |
+| mcp-context-forge | MCP Servers | 27.5 | challenges fastmcp · pressure 9, gap 7.5 | `/triage-lead mcp-context-forge` |
 | ACE (agentic-context-engine) | Memory & Context | 27.1 | challenges claude-reflect · pressure 10, gap 7.1 | `/triage-lead ACE (agentic-context-engine)` |
 | engram | Memory & Context | 27.1 | challenges claude-mem · pressure 10, gap 7.1 | `/triage-lead engram` |
-| openskills | Skills & Plugins | 27.0 | challenges skill-creator · pressure 9, gap 7.0 | `/triage-lead openskills` |
+| openskills | Skills & Plugins | 27.1 | challenges skill-creator · pressure 9, gap 7.1 | `/triage-lead openskills` |
 | claude-super-sidebar | Outer Loop | 26.2 | challenges abtop · pressure 9, gap 8.2 | `/triage-lead claude-super-sidebar` |
 | agentshield | Review | 26.0 | challenges SkillSpector · pressure 9, gap 8.0 | `/triage-lead agentshield` |
 | gap-trap | Review | 26.0 | challenges stryker-js · pressure 9, gap 8.0 | `/triage-lead gap-trap` |
 
-## P3 backlog — 714 leads
+## P3 backlog — 721 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 714 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 721 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
 | deadeye-cc | Implement | 35.0 | pressure 14, gap 7.0 | `/triage-lead deadeye-cc` |
 | ralph-claude-code | Implement | 35.0 | pressure 14, gap 7.0 | `/triage-lead ralph-claude-code` |
+| CLIProxyAPI | Implement | 33.0 | pressure 13, gap 7.0 | `/triage-lead CLIProxyAPI` |
 | gstack | Implement | 33.0 | pressure 12, gap 7.0 | `/triage-lead gstack` |
 | OpenSpec | Plan | 32.9 | pressure 13, gap 6.9 | `/triage-lead OpenSpec` |
+| buildwithclaude | Reference | 31.4 | pressure 11, gap 7.4 | `/triage-lead buildwithclaude` |
 | MemOS | Memory & Context | 31.1 | pressure 12, gap 7.1 | `/triage-lead MemOS` |
-| CLIProxyAPI | Implement | 31.0 | pressure 12, gap 7.0 | `/triage-lead CLIProxyAPI` |
 | opik | Outer Loop | 30.2 | pressure 11, gap 8.2 | `/triage-lead opik` |
 | cc-safety-net | Review | 30.0 | pressure 10, gap 8.0 | `/triage-lead cc-safety-net` |
-| buildwithclaude | Reference | 29.3 | pressure 10, gap 7.3 | `/triage-lead buildwithclaude` |
 | gptme | Implement | 29.0 | pressure 10, gap 7.0 | `/triage-lead gptme` |
 | qwen-code | Implement | 29.0 | pressure 10, gap 7.0 | `/triage-lead qwen-code` |
 | ruflo | Implement | 29.0 | pressure 10, gap 7.0 | `/triage-lead ruflo` |
@@ -110,10 +110,10 @@ _settle the container, or SKIP "ships inside `<container>`" — never an indepen
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
 | webapp-testing | Verify | 18.8 | ships inside `anthropics/skills` · pressure 5, gap 6.8 | `/triage-lead webapp-testing` |
-| prisma | MCP Servers | 17.4 | ships inside `prisma/prisma` · pressure 4, gap 7.4 | `/triage-lead prisma` |
-| confluence | MCP Servers | 9.4 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.4 | `/triage-lead confluence` |
-| jira | MCP Servers | 9.4 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.4 | `/triage-lead jira` |
-| typescript-mcp-server-generator | Skills & Plugins | 9.0 | ships inside `github/awesome-copilot` · pressure 0, gap 7.0 | `/triage-lead typescript-mcp-server-generator` |
-| presentation-creator | Skills & Plugins | 7.0 | ships inside `getsentry/skills` · pressure 0, gap 7.0 | `/triage-lead presentation-creator` |
+| prisma | MCP Servers | 17.5 | ships inside `prisma/prisma` · pressure 4, gap 7.5 | `/triage-lead prisma` |
+| confluence | MCP Servers | 9.5 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.5 | `/triage-lead confluence` |
+| jira | MCP Servers | 9.5 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.5 | `/triage-lead jira` |
+| typescript-mcp-server-generator | Skills & Plugins | 9.1 | ships inside `github/awesome-copilot` · pressure 0, gap 7.1 | `/triage-lead typescript-mcp-server-generator` |
+| presentation-creator | Skills & Plugins | 7.1 | ships inside `getsentry/skills` · pressure 0, gap 7.1 | `/triage-lead presentation-creator` |
 
 <!-- NEXT-EVALS:END -->
