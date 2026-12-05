@@ -803,7 +803,7 @@ All 1455 tools from CATALOG.md with dev loop stage, automation capability, prici
 | skill-quality-suite | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-plugin-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | skill-safety-checker | plugin | | ✓ | SKIP | SOURCE-ONLY |
-| agent-scan | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agent-scan | tool | ✓ | ✓ | discovery-log | RUN |
 | redwitness | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | ARTEX-CC | platform | | ✓ | SKIP | SOURCE-ONLY |
 | bounty-guard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
