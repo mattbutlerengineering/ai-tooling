@@ -3,7 +3,7 @@
 **Repo:** [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)
 **Stars:** ~37,000 | **Last updated:** 2026-06-18 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (GUI agent stack)
 **Layer:** Tooling
 
@@ -71,6 +71,12 @@ The Safety surface is the real item: a vision agent driving your actual mouse, k
 needs supervision or isolation, and the eval says so. That is a condition, not a disposal.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-07 by the daily discovery-and-triage pass (5-oldest-untriaged):** no change —
+still adjacent (Verify-stage GUI/browser automation) rather than out of scope, and none of
+`nanobrowser`/`agent-browser`/`chrome-devtools-mcp`/`eigent` is a STACK pick. The Safety surface
+(vision-driven control of a real mouse/keyboard/browser) is still a condition, not a disposal. Left
+at `discovery-log`.
 
 ## Catalog entry
 

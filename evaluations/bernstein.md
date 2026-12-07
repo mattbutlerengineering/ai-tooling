@@ -3,7 +3,7 @@
 **Repo:** [sipyourdrink-ltd/bernstein](https://github.com/sipyourdrink-ltd/bernstein)
 **Stars:** 788 | **Last updated:** 2026-08-04 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-08-04
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
 **Dev loop stage:** Ship (auditable orchestration)
 **Layer:** Infrastructure
 
@@ -44,6 +44,11 @@ Apache-2.0, ★788, pushed today. What a real read has to test is the determinis
 the same task set twice and diff the worktrees — because everything else it offers rests on it.
 
 _Triaged 2026-08-04 by the P2 challenger band ([#267](https://github.com/mattbutlerengineering/ai-tooling/issues/267))._
+
+**Re-triaged 2026-12-07 by the P2 challenger band (5-oldest-untriaged):** no change — `superpowers`
+is still a process/discipline layer and bernstein is still a determinism-first orchestrator; the two
+remain complements, not substitutes. The determinism claim (byte-identical worktree replay) is still
+unverified and still the thing a real eval would need to test first. Left at `discovery-log`.
 
 ## Catalog entry
 
