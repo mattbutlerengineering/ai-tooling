@@ -20,40 +20,49 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-02 (this pass found nothing new — see below for what was checked and
-declined). `youtube.com`, `arxiv.org`, `martinfowler.com`, `github.com`, and
-`raw.githubusercontent.com` were all reachable this pass (no egress wall), and `yt-dlp` ran real
-`ytsearch` queries across all nine of this sweep's scoped topics, but a per-video transcript fetch
-still hit YouTube's own bot-detection wall (`HTTP Error 429` then "Sign in to confirm you're not a
-bot") on the one video this pass tried (Horthy's "12 Rules" talk, already cited below), so that
-citation could not be upgraded from the third-party-transcript-tool read the 2026-11-30 pass
-recorded. `github.com`'s HTTPS git endpoint and `raw.githubusercontent.com` were reachable too, so
-`awslabs/aidlc-workflows` was re-checked directly by cloning `main` read-only: HEAD moved to
-`8a49be4` (2026-12-02), tags now run through `v2.11.6-preview` builds, and
+**Last verified:** 2026-12-07 (three new entries this pass — see below). `youtube.com`, `arxiv.org`,
+`github.com`, and `newsletter.pragmaticengineer.com` were all reachable this pass (no egress wall),
+and `yt-dlp` ran real `ytsearch` queries across all twelve of this sweep's scoped topics (software
+factories dark/lit, agentic SDLC, AWS AI-DLC, ADLC, AI developer workflows, agentic engineering,
+spec-driven development, context engineering, harness engineering, verification bandwidth/back
+pressure, comprehension debt, levels of autonomy) and returned real, dated results. Per-video
+metadata/subtitle fetches hit the same YouTube bot-detection wall noted on every pass since
+2026-10-07 ("Sign in to confirm you're not a bot") on the three IDs this pass tried, so the two
+Stanford lectures added below are cited from their flat-playlist listing (title/channel/view-count,
+confirmed real) rather than a transcript read. `github.com`'s HTTPS endpoint was reachable, so
+`awslabs/aidlc-workflows` was re-checked by cloning `main` read-only and diffing against the
+`8a49be4` commit noted 2026-12-02: HEAD moved to `c391b762` (2026-12-07, same-day), the newest
+stable release is still `v2.11.5` (only preview tags run past it, through
+`v2.11.6-preview.20261206.1`), and the ~34 intervening commits are internal fixes (opencode/Kiro
+integration, intent/unit bookkeeping, config and plugin-sync edge cases) with
 [`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
-still declares the same 5-phase/33-stage structure [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md)
-already maps — the intervening commits are internal fixes/tests/refactors (config persistence,
-Unit/swarm conflict handling, CLI journeys), not a methodology change, so nothing was added on that
-thread this pass. This pass also checked the software-factory/dark-lit, agentic-SDLC, AI-DLC/ADLC,
-spec-driven-development, context-engineering, harness-engineering, verification-bandwidth, and
-levels-of-autonomy searches the sweep is scoped to and found only re-treatments or vendor content
-with no primary claim beyond what this page already covers, and declined all of them: two more
-entries in the already-deep harness-engineering cluster (Tejas Kumar's "AI Agent Harnesses:
-Building Reliability Around an Unreliable Model," IBM/AI Engineer Europe 2026, and a repeat
-appearance of Jediah Katz's "Is the Agent Harness Dead?," already declined below); GitHub Next's
-"Peli's Agent Factory" blog series (100+ agentic workflows run in `github/gh-aw`), read directly by
-fetch — a product-retrospective announcement with qualitative lessons (specialized agents over one
-monolithic agent, meta-agents watching other agents, cost/quality tradeoffs) and no staged
-pipeline, gate structure, or failure/cost data, short of the bar 8090/AWS set for a
-`methodologies/` doc; and Levi Strauss's Microsoft-partnered "Super Agent" (GitHub Copilot/Copilot
-Studio), a self-reported vendor customer story with no resolvable primary conference talk or
-measured numbers, the same class of lead already declined against Uber's "Managed Software
-Factory" and Cognition's OCBC/Itaú numbers. Berkeley RDI's SAE-inspired autonomy-levels framework
-and the "AI Codebase Maturity Model" (arXiv 2604.09388) both resurfaced again on the
-levels-of-autonomy search and were already declined on no-measurement grounds in the 2026-09-xx
-passes noted below; nothing changes that call. No new arXiv preprint was found this week on context
-engineering, comprehension debt, verification bandwidth, or spec-driven development specifically.
-The page was previously verified 2026-11-30 (that pass's additions — the No AI Slop manifesto
+still opening on the identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps,
+*"The AI-DLC lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to
+that file this pass.
+
+Several near-misses were checked and declined. Hedwig (arXiv 2605.11495, accepted to the ACM CAIS
+2026 demo track), surfaced on the levels-of-autonomy search and read directly, is a CLI agent that
+adapts its own autonomy from developer feedback, informed by a 21-engineer formative survey — but it
+is a system/demo paper with no quantitative evaluation of the system itself, declined on the same
+no-measurement grounds already applied to the Berkeley RDI framing and the "AI Codebase Maturity
+Model" (arXiv 2604.09388) elsewhere on this page. Simon Willison's "Agentic Engineering Patterns"
+guide (read directly) is, by its own author's description, "very much a work in progress" — a loose,
+ungated collection of topical patterns rather than a named staged methodology, with no measured data
+— declined on the same bar 8090/AWS set rather than added as this page's first Willison citation. A
+cluster of "software factory"/"dark factory" vendor and analyst write-ups surfaced on this pass's
+search (Qodo, BCG Platinion, Augment Code, Mindstudio, a HackerNoon "dark factory pattern" piece),
+checked at summary level, all repeat the light-vs-dark framing Osmani's essay and Horthy's talks
+already on this page cover with no new measured claim, and a repeat AWS AI-DLC YouTube cluster (an
+AWS re:Invent 2025 DVT214 session, an AWS Humans In The Loop Podcast episode) adds nothing beyond
+this page's own repo-tracking above. Three genuine finds earned a place: a CMU staggered-difference-
+in-differences study measuring a sustained quality cost from agent adoption in real open-source
+repositories — the counter-evidence this sweep is scoped to prefer; a Dex Horthy piece distinct from
+the factory-postmortem and slop-bench talks already here, giving practitioner context-engineering
+heuristics instead; and a new academic resource, two lectures from Stanford's first offering of
+CS329Z ("Engineering AI Agents"). See the dated entries below.
+The page was previously verified 2026-12-02 (that pass found nothing new — `awslabs/aidlc-workflows`
+rechecked at `8a49be4`, still 5 phases/33 stages; see the dated footnote below for what else was
+checked and declined), and before that 2026-11-30 (that pass's additions — the No AI Slop manifesto
 confirmed via direct fetch of its own GitHub gist; Horthy's "12 Rules" follow-up talk cross-checked
 via an independent transcript-summary tool after YouTube blocked that pass's direct video/caption
 fetch with a bot-check wall; and a re-check of `awslabs/aidlc-workflows`, then tagged v2.11.5,
@@ -1352,6 +1361,16 @@ parallel agents rather than fifty, worktrees for real parallelism, and an honest
 30–60% productivity number instead of a 5× claim. Skeptical by default of
 methodology branding that hasn't survived three to four months.
 - [The Agentic Engineer Workflow You Need In 2026](https://www.youtube.com/watch?v=ElYxdpYi4U0)
+
+### [Stanford CS329Z — Engineering AI Agents](https://cs329z.stanford.edu/)
+Stanford's first offering (Fall 2026) of a course dedicated to building AI agents
+end to end, taught by Diyi Yang, Michael Ryan, and John Yang — the last already
+cited on this page as a co-author of "Humans are Missing from AI Coding Agent
+Research" below. Lectures are public on the Stanford Online YouTube channel;
+confirmed real via `yt-dlp` listing (title/channel/view-count), not a transcript
+read — see the top-of-page note.
+- [LLMs for Agent Builders: Context Engineering — Michael Ryan, Lecture 2](https://www.youtube.com/watch?v=Vr1NzH8bT44)
+- [How Coding Agents Work: SWE-agent & Claude Code — John Yang, Lecture 15](https://www.youtube.com/watch?v=kx6314HoVPI)
 
 ---
 
@@ -2945,6 +2964,36 @@ we may stop reading most of the code. We may still review a plan, design, or res
 don't, we just get the same output as everyone else."* Credits 17 named contributors (including
 Philip Kiely, Swyx, and Kent C. Dodds) in the gist itself; a values statement with no claimed
 methodology or measurement, and it does not present itself as either.
+
+### [AI IDEs or Autonomous Agents? Measuring the Impact of Coding Agents on Software Development](https://arxiv.org/abs/2601.13597) — Shyam Agarwal, Hao He, Bogdan Vasilescu (CMU; arXiv, 2026-01-20, rev. 2026-01-27)
+Counter-evidence on the quality side of the software-factory pitch, from the same CMU group
+already on this page for "Speed at the Cost of Quality" and the "AI Writes Faster Than Humans Can
+Review" 2× mandate study above. A staggered difference-in-differences design with matched controls
+over the AIDev dataset of open-source repositories, keyed on each repo's first agent-authored pull
+request as the adoption event, measuring velocity (commits, lines added) and quality (static-
+analysis warnings, cognitive complexity, duplication, comment density) monthly at the repo level.
+Finding: large, front-loaded velocity gains appear only where an autonomous coding agent is the
+*first* AI tool a repo adopts — repos with prior AI-IDE usage see little or short-lived throughput
+gain — while the quality cost is not front-loaded and does not fade: static-analysis warnings and
+cognitive complexity rise by roughly 18% and 39% respectively across both settings, read by the
+authors as sustained agent-induced technical debt rather than a one-time cost of ramping up.
+Confirmed via direct fetch of the arXiv abstract page.
+
+### [Context engineering with Dex Horthy](https://newsletter.pragmaticengineer.com/p/context-engineering-with-dex-horthy) — Gergely Orosz, The Pragmatic Engineer (2026-07-15)
+A distinct Horthy piece from the factory-postmortem and "12 Rules"/slop-bench talks already on this
+page — practitioner heuristics for managing context rather than an argument about factories. States
+a concrete "dumb zone" ceiling: output quality degrades past roughly 300–400K tokens of a 1M-token
+window (less for smaller models), tied to the quadratic cost of self-attention rather than the
+marketed window size — bigger windows don't make a model smarter, only how well it selects relevant
+context does. Its most specific technique is staged, intentional compaction by handoff artifact
+rather than ad hoc summarization: a research session reads code and writes a findings document, a
+design session turns tickets plus that document into a design document, a planning session combines
+both into an implementation plan — with human review concentrated on the design stage, which Horthy
+calls the model's weakest point. Also names "trajectory poisoning" as a restart signal: once a model
+says something like "you're completely right" after an error, autoregression keeps extending the
+mistake, so the fix is a fresh session rather than a correction inside the same one. Confirmed via
+direct fetch of the newsletter page; the same interview also circulates as a YouTube episode, which
+this pass's sandbox could not fetch past YouTube's bot-detection wall (see the top-of-page note).
 
 ---
 
