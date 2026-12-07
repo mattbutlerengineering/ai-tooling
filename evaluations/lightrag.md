@@ -3,7 +3,7 @@
 **Repo:** [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)
 **Stars:** ~36,800 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (retrieval / Memory & Context)
 **Layer:** Infrastructure
 
@@ -73,6 +73,11 @@ connected enough to earn the graph" — a measurable question on a representativ
 left.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-07 by the daily discovery-and-triage pass (5-oldest-untriaged):** no change —
+none of `PageIndex`/`cognee`/`memU`/`ragas` is a STACK pick, so this stays off the P2 mechanism; the
+graph-extraction-cost-vs-flat-vector-RAG promotion question is still P0 work, not this lane's to
+settle. Left at `discovery-log`.
 
 ## Catalog entry
 

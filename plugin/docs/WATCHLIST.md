@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (215 stale)
+## 3. Stale / undated evals (219 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -166,6 +166,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | logfire | platform | 2026-06-22 | 120 |
 | longhand | MCP server | 2026-06-22 | 120 |
 | mastra | framework | 2026-06-22 | 120 |
+| mcp-atlassian | MCP server | 2026-08-08 | 120 |
 | mcp-context-forge | MCP server | 2026-06-22 | 120 |
 | mcp-toolbox | MCP server | 2026-06-22 | 120 |
 | mcp-ui | framework | 2026-08-04 | 120 |
@@ -178,6 +179,8 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | mimo-code | platform | 2026-06-22 | 120 |
 | mindshub | platform | 2026-08-04 | 120 |
 | minecontext | platform | 2026-06-22 | 120 |
+| mintlify-index | MCP server | 2026-08-08 | 120 |
+| modelcontextprotocol-servers | MCP server | 2026-08-08 | 120 |
 | nanobot | harness | 2026-06-22 | 120 |
 | nanoclaw | platform | 2026-06-22 | 120 |
 | nimbalyst | platform | 2026-06-22 | 120 |
@@ -201,6 +204,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | pezzo | platform | 2026-06-22 | 120 |
 | pg-aiguide | MCP server | 2026-06-22 | 120 |
 | phantom | platform | 2026-06-22 | 120 |
+| phi | harness | 2026-08-08 | 120 |
 | phoenix | platform | 2026-06-22 | 120 |
 | pi-earendil | harness | 2026-08-04 | 120 |
 | plandex | platform | 2026-06-22 | 120 |

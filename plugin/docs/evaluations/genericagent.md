@@ -3,7 +3,7 @@
 **Repo:** [lsdefine/GenericAgent](https://github.com/lsdefine/GenericAgent)
 **Stars:** ~13,000 | **Last updated:** 2026-06-20 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -70,6 +70,10 @@ The 6× token-efficiency claim is unverified and is exactly the shape detector `
 tracks.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-07 by the daily discovery-and-triage pass (5-oldest-untriaged):** no change —
+still none of `gptme`/`ACE`/`evolver`/`oh-my-pi` is a STACK pick, so this stays off the P2 mechanism;
+the self-evolution safety note and the unverified 6× token claim still stand. Left at `discovery-log`.
 
 ## Catalog entry
 

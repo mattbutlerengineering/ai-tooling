@@ -3,7 +3,7 @@
 **Repo:** [MemoriLabs/Memori](https://github.com/MemoriLabs/Memori)
 **Stars:** 15,333 | **Last updated:** 2026-06-15 (pushed; created 2025-07-24) | **License:** Apache-2.0 (GitHub classifies as "Other"/NOASSERTION, but the LICENSE file is verbatim Apache 2.0) | **Releases:** 30
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory layer for agents across sessions)
 **Layer:** Infrastructure (LLM/datastore/framework-agnostic; TypeScript + Python SDKs; Memori Cloud or self-host)
 
@@ -86,6 +86,11 @@ Weigh at promotion: the headline path leans on Memori Cloud, and auto-recall opa
 easily see why something was surfaced.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-07 by the daily discovery-and-triage pass (5-oldest-untriaged):** no change —
+`mem0`, `cognee`, and `MemOS` are still unresolved P0 leads themselves, not STACK picks, so ranking
+Memori against them is still the measured-recall-comparison work P0 exists to do, not this lane's.
+`NOASSERTION`-vs-actual-Apache-2.0 correction still stands. Left at `discovery-log`.
 
 ## Catalog entry
 
