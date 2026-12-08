@@ -3,7 +3,7 @@
 **Repo:** [Gentleman-Programming/engram](https://github.com/Gentleman-Programming/engram)
 **Stars:** 5,850 | **Last updated:** 2026-07-30 | **License:** MIT
 **Last verified:** 2026-10-19
-**Last triaged:** 2026-10-19  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-08  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect
 **Layer:** Infrastructure
 
@@ -101,6 +101,9 @@ Re-examined 2026-10-14 (5-oldest-untriaged pass): reasoning still holds, not new
 by a STACK incumbent.
 
 Measured 2026-10-19 by the eval-runner lane (see How we tested it): left at `discovery-log` — no head-to-head against claude-mem, so neither SKIP nor promotion is supported.
+
+**Re-triaged 2026-12-08 (5-oldest-untriaged pass):** no change — still no head-to-head against
+`claude-mem` exists, so neither SKIP nor promotion is supported; left at `discovery-log`.
 
 _Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264)); re-stamped 2026-09-16, 2026-09-21, 2026-09-25, 2026-10-02, 2026-10-14._
 
