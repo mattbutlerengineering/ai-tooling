@@ -2,8 +2,8 @@
 
 **Repo:** [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
 **Stars:** 28,780 | **Last updated:** 2026-08-05 (pushed) | **License:** MIT | **Packages:** npm `supermemory`, PyPI `supermemory`
-**Last verified:** 2026-11-28
-**Last triaged:** 2026-11-28  <!-- triaged: bulk -->
+**Last verified:** 2026-12-08
+**Last triaged:** 2026-12-08  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory + context layer for AI apps and agents)
 **Layer:** Infrastructure (memory/context engine + hosted app; cloud API or fully self-hostable)
 
@@ -93,6 +93,18 @@ HOME=/tmp/eval-supermemory/home SUPERMEMORY_NO_START=1 SUPERMEMORY_NO_PROMPT=1 b
 curl -sS -o /dev/null -w '%{http_code}' -L https://github.com/supermemoryai/supermemory/releases/latest   # -> 403
 curl -s .../supermemoryai/supermemory/main/README.md | grep -n container_tag   # -> lines 231, 234 (still the keyword form)
 v/bin/python t.py   # add/search/profile with positional namespace ok; README keyword form -> TypeError on add() and profile()
+# seventh pass 2026-12-08: same routes; the README changed
+v/bin/pip install supermemory   # -> supermemory 5.0.1 (unchanged)
+HOME=/tmp/eval-supermemory/home SUPERMEMORY_NO_START=1 SUPERMEMORY_NO_PROMPT=1 bash install.sh
+  -> Platform: linux-x64
+  -> curl: (22) The requested URL returned error: 403
+curl -sS -o /dev/null -w '%{http_code}' -L https://github.com/supermemoryai/supermemory/releases/latest   # -> 403
+curl -s .../supermemoryai/supermemory/main/README.md | grep -n container_tag   # -> no match; README line 202 now "Every call takes the namespace first"
+v/bin/python q.py   # the README Python quickstart, verbatim, against the stub on 127.0.0.1:6767
+  stub /ns/user_123/document {"content":"User loves TypeScript and prefers functional patterns","id":"conv_1"}
+  stub /ns/user_123/profile {}
+  stub /ns/user_123/search {"query":"programming style"}
+  [] [] []
 ```
 
 ## Test design
@@ -104,6 +116,8 @@ v/bin/python t.py   # add/search/profile with positional namespace ok; README ke
 
 ## What worked
 
+- **Seventh pass (2026-12-08): the README quickstart now runs against SDK 5.0.1.** Upstream rewrote it to the namespace-first form, `client.add("user_123", content=..., id=...)`, and the verbatim snippet issues `POST /ns/user_123/document|profile|search` against the stub with no `TypeError`. The mismatch recorded in passes one to six is closed on `main`.
+
 - **Benchmark-leading positioning.** Claiming #1 on LongMemEval/LoCoMo/ConvoMem (the standard AI-memory benchmarks) is a stronger, more falsifiable differentiator than most memory libraries offer — even if self-reported.
 - **Whole context stack, not just storage.** Fact extraction + user profiles + hybrid RAG + connectors + multimodal extractors in one ontology is broader than a key-value or pure-vector memory layer.
 - **Real product surface.** TS + Python SDKs, hosted console, documented connectors and self-hosting — adoptable today, MIT-licensed.
@@ -111,7 +125,7 @@ v/bin/python t.py   # add/search/profile with positional namespace ok; README ke
 
 ## What didn't work or surprised us
 
-- **The README's Python quickstart does not run against the released SDK.** It passes `container_tag=` to `add()` and `profile()`; `supermemory` 5.0.0 on PyPI takes a positional `namespace` and raises `TypeError` on the README form. The SDK posts to `/ns/<namespace>/document|search|profile`, and `search` is a method taking `query=`, not the README's `client.search.documents()` table entry. A newcomer's first copy-paste fails.
+- **(Fixed upstream by 2026-12-08, see seventh pass.) The README's Python quickstart did not run against the released SDK.** It passes `container_tag=` to `add()` and `profile()`; `supermemory` 5.0.0 on PyPI takes a positional `namespace` and raises `TypeError` on the README form. The SDK posts to `/ns/<namespace>/document|search|profile`, and `search` is a method taking `query=`, not the README's `client.search.documents()` table entry. A newcomer's first copy-paste fails.
 - **The npm CLI (5.0.2) and the PyPI SDK (5.0.0) emit the same `/ns/<namespace>/document|search|profile` paths** against the stub, so the CLI surface is consistent with the SDK; the CLI also issues a `GET /v3/session` first. This is still a request-shape check only.
 - **Fourth pass (2026-11-05): SDK 5.0.1 shipped, and the README quickstart (`main`, lines 224-234, still `container_tag=`) fails identically** — `TypeError` on both `add()` and `profile()`; the namespace-positional calls and request paths are unchanged. The engine was not re-attempted, since the earlier passes' installer route is blocked by the sandbox and a direct binary fetch would be the same refused action.
 - **Fifth pass (2026-11-17): the installer script now executes, but its binary download is the block.** The script resolves `linux-x64`, then the release asset fetch from `github.com/supermemoryai/supermemory/releases` answers HTTP 403 from the sandbox proxy (git clones are served, release downloads are not). The cloned tree holds the SDKs, MCP server, docs and playgrounds, with no source for the `supermemory-server` engine, so there is no build-from-source route either. SDK is still 5.0.1 and the README quickstart still fails with `TypeError` on `container_tag=`. Nothing about the engine was measured.
@@ -138,7 +152,7 @@ v/bin/python t.py   # add/search/profile with positional namespace ok; README ke
 
 ## Verdict
 
-**discovery-log — tentative read** — the engine could not be run here (installer execution refused on three passes, then on a fifth the installer ran and its release-binary download answered HTTP 403; no vendor key; the engine ships only as a release binary or image; passes four and five re-confirmed only the README-vs-SDK mismatch on SDK 5.0.1); only the Python client was exercised, and the README's Python quickstart fails with `TypeError` on SDK 5.0.0. Prior read, unchanged by this pass: supermemory is one of the most capable memory+context engines in this catalog: a benchmark-leading (self-reported), full-stack system with fact extraction, user profiles, hybrid RAG, connectors, and multimodal ingestion, MIT-licensed with TS/Python SDKs. Adopt it when you're **building an AI app or a personal/company "brain"** that needs the whole context stack — not just session memory. For a solo developer whose goal is Claude Code continuity, it's heavier and largely redundant with claude-mem + OMEGA, and the headline path leans on the hosted cloud. Pilot on your own data, confirm the self-host scope, and measure recall quality before depending on it.
+**discovery-log — tentative read** — the engine could not be run here (seventh pass 2026-12-08: installer still stops at the release-binary HTTP 403; the README quickstart now matches SDK 5.0.1 and runs against the stub, so the SDK-vs-README mismatch below is resolved; installer execution refused on three passes, then on a fifth the installer ran and its release-binary download answered HTTP 403; no vendor key; the engine ships only as a release binary or image; passes four and five re-confirmed only the README-vs-SDK mismatch on SDK 5.0.1); only the Python client was exercised, and the README's Python quickstart fails with `TypeError` on SDK 5.0.0. Prior read, unchanged by this pass: supermemory is one of the most capable memory+context engines in this catalog: a benchmark-leading (self-reported), full-stack system with fact extraction, user profiles, hybrid RAG, connectors, and multimodal ingestion, MIT-licensed with TS/Python SDKs. Adopt it when you're **building an AI app or a personal/company "brain"** that needs the whole context stack — not just session memory. For a solo developer whose goal is Claude Code continuity, it's heavier and largely redundant with claude-mem + OMEGA, and the headline path leans on the hosted cloud. Pilot on your own data, confirm the self-host scope, and measure recall quality before depending on it.
 
 Compared to neighbors: **mem0** is the broad universal memory layer; **cognee** a self-hosted knowledge-graph memory; **MemOS** a self-evolving "memory OS" with policy/skill layers; **Memori** drop-in production memory with multi-tenant attribution; **memsearch** a Milvus-backed shared layer. supermemory's distinguishing pitch is **benchmark-topping breadth — memory + profiles + RAG + connectors + multimodal in one engine** — closer to a context platform than a memory library.
 
