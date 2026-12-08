@@ -3,7 +3,7 @@
 **Repo:** [frankbria/ralph-claude-code](https://github.com/frankbria/ralph-claude-code)
 **Stars:** 9,584 | **Last updated:** 2026-07-18 | **License:** MIT
 **Last verified:** 2026-10-16
-**Last triaged:** 2026-10-16  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-08  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (autonomous)
 **Layer:** Tooling
 
@@ -88,6 +88,9 @@ establish is whether exit detection actually fires correctly on a task that *can
 autonomous loops fail expensively in exactly that case.
 
 _Triaged 2026-08-04 by the P2 challenger band ([#262](https://github.com/mattbutlerengineering/ai-tooling/issues/262))._
+
+**Re-triaged 2026-12-08 (5-oldest-untriaged pass):** no change — still a complementary autonomy
+layer rather than redundant with the discipline layer (superpowers/GSD); left at `discovery-log`.
 
 ## Catalog entry
 

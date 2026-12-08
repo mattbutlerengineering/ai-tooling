@@ -28,11 +28,11 @@ This gives you five skills:
 
 - [PLAYBOOK.md](PLAYBOOK.md) — **start here**: how to use AI for development in one page — what to install, how to work, what to watch
 - [WORKFLOW.md](WORKFLOW.md) — the dev loop (inner + outer), tools per stage, quality signals, adoption guide
-- [CATALOG.md](CATALOG.md) — flat inventory of 1472 tools with definitions, problem statements, and overlap markers
+- [CATALOG.md](CATALOG.md) — flat inventory of 1482 tools with definitions, problem statements, and overlap markers
 - [COMPARISON.md](COMPARISON.md) — all tools at a glance with evaluation status by dev loop stage
-- [STACK.md](STACK.md) — the 30 tools worth installing, distilled from 1502 evaluations
+- [STACK.md](STACK.md) — the 30 tools worth installing, distilled from 1511 evaluations
 - [LEARNING.md](LEARNING.md) — curated AI/AI-coding learning resources: YouTube channels, talks, and web references (passive learning, not catalogued tools)
-- [evaluations/](evaluations/) — 1502 evaluation files: 402 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 427 still at `discovery-log` — leads, not verdicts — and 673 stubs and comparison documents
+- [evaluations/](evaluations/) — 1511 evaluation files: 402 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 427 still at `discovery-log` — leads, not verdicts — and 682 stubs and comparison documents
 
 ## Integrity
 

@@ -3,7 +3,7 @@
 **Repo:** [affaan-m/agentshield](https://github.com/affaan-m/agentshield)
 **Stars:** 1.2K | **Last updated:** 2026-09-10 (pushed) | **License:** MIT
 **Last verified:** 2026-09-10
-**Last triaged:** 2026-09-10  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-08  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 
@@ -38,6 +38,11 @@ rather than a one-off. Worth a real hands-on look rather than a redundancy call 
 the outside.
 
 _Triaged 2026-09-10 by the P2 challenger band._
+
+**Re-triaged 2026-12-08 (5-oldest-untriaged pass):** no change — agentshield still audits a live
+Claude Code *setup* (configs, hooks, MCP servers, tool-permission grants), a different surface
+than SkillSpector's skill-package scanning; not newly dominated by a STACK incumbent. Left at
+`discovery-log`.
 
 ## Catalog entry
 
