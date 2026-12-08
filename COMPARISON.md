@@ -493,7 +493,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | pi-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | FrontierAgent | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | Jixu | harness | | ✓ | discovery-log | SOURCE-ONLY |
-| Ratchet (manobhisriram) | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| Ratchet (manobhisriram) | harness | ✓ | ✓ | discovery-log | MEASURED |
 | acryl | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | LocalAI | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codex | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
