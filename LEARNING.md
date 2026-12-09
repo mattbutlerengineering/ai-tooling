@@ -20,7 +20,44 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-07 (three new entries this pass — see below). `youtube.com`, `arxiv.org`,
+**Last verified:** 2026-12-09 (one new entry this pass — see below). `arxiv.org`, `github.com`, and
+`ai.engineer` were all reachable this pass via direct fetch, and `yt-dlp` ran real `ytsearch6`
+queries across nine of this sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS
+AI-DLC, spec-driven development, context engineering, harness engineering, verification
+bandwidth/back pressure, comprehension debt, levels of autonomy) and returned real, dated results
+for the on-topic queries; as on every pass since 2026-10-07, per-video metadata and caption fetches
+hit YouTube's bot-detection wall ("Sign in to confirm you're not a bot"), so no transcript was read
+and search-listing metadata stood in for it. The verification-bandwidth/back-pressure and
+levels-of-autonomy queries returned entirely off-topic noise (networking-bandwidth and MRI
+explainers for the former, vehicle-autonomy-level videos for the latter) rather than anything about
+coding agents — the same weak-query problem prior passes have noted for these two terms specifically.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved from `c391b762` (2026-12-07) to `b3f9111` (2026-12-09, same-day), the
+newest stable release is still `v2.11.5` (only preview tags run past it, through
+`v2.11.6-preview.20261208.1`), and
+[`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
+still opens on the identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps,
+*"The AI-DLC lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to
+that file this pass.
+
+One near-miss was checked in detail and declined: Philipp Schmid's (Google DeepMind) AI Engineer
+CODE 2026 talk ["I deleted 90% of my harness (And It Got Better)"](https://ai.engineer/code/2026/talks/philipp-schmid),
+surfaced on the harness-engineering search, compares four harness configurations (a bash-only tool
+set against structured file-system tools) across roughly 350 coding/terminal/office tasks, reporting
+scores within about six points of each other while token cost differs substantially (the bash-only
+configuration reportedly near 2x cheaper, with a higher cache-hit rate) — but each task ran once, and
+Schmid himself flagged on the talk page that the score gap may be noise rather than signal. That is
+the same argued-claim-with-thin-validation shape this page's harness-engineering cluster has already
+declined twice before (the 2026-11-09 Arjmandi/"Agentic Harness Engineering" entries and the
+2026-11-25 Zhong & Zhu entry), checked via the talk's own `ai.engineer` page plus two independent
+secondary write-ups (a DEV Community post and a StartupHub.ai critique arguing the same thin-evidence
+point). A repeat cluster of channels/talks this page already covers in substance was also declined
+without a detailed note: Greg Isenberg's "Software Factory" course, Port's "Dark Factories Lit at the
+Edges" talk, a repeat AWS re:Invent 2025/Humans-in-the-Loop AI-DLC cluster, and IBM
+Technology/Google Cloud Tech context-engineering explainers. One genuine find earned a place — see
+below.
+
+The page was previously verified 2026-12-07 (three new entries that pass — see below). `youtube.com`, `arxiv.org`,
 `github.com`, and `newsletter.pragmaticengineer.com` were all reachable this pass (no egress wall),
 and `yt-dlp` ran real `ytsearch` queries across all twelve of this sweep's scoped topics (software
 factories dark/lit, agentic SDLC, AWS AI-DLC, ADLC, AI developer workflows, agentic engineering,
@@ -2994,6 +3031,28 @@ says something like "you're completely right" after an error, autoregression kee
 mistake, so the fix is a fresh session rather than a correction inside the same one. Confirmed via
 direct fetch of the newsletter page; the same interview also circulates as a YouTube episode, which
 this pass's sandbox could not fetch past YouTube's bot-detection wall (see the top-of-page note).
+
+### [How I deleted 95% of my agent skills and got better results](https://ai.engineer/talks/vy7o1g2iHY8-pruning-agent-skills) — Nick Nisi, WorkOS (AI Engineer Europe 2026, London, 2026-04-08–10)
+A practitioner counter-example to "more skill content helps," surfaced on this pass's
+harness-engineering search. Building the WorkOS CLI's integration with TanStack Start, Nisi
+generated 10,000+ lines of Agent Skills from WorkOS's own docs, then measured one task with and
+without a generated skill: 97% success with no skill against 77% with it — the skill actively hurt
+rather than merely failing to help. He replaced the generated skills with 553 handwritten lines of
+specific failure-mode notes ("gotchas" caught from real runs — e.g. an undocumented implicit export
+contract in TanStack Start's `start.ts`), which cut his eval turnaround from 68 minutes to 6. This
+lands squarely on this repo's own skill-evidence bar: `TEMPLATE.md`'s required "Test design —
+skills" section and detector S (`--skill-design`) exist precisely to force a with-skill-vs-baseline
+A/B rather than trust that more `SKILL.md` content helps, and this talk is independent practitioner
+confirmation that the comparison catches a real, large effect rather than a theoretical one. His
+broader harness, "Case," enforces evidence (test-output hashes, before/after video) before a task
+can be marked closed, and routes failures into scoped Markdown memory via a retrospective agent —
+one more instance of this page's harness-engineering cluster's "guardrails, not instructions"
+argument. Confirmed via direct fetch of the talk's own `ai.engineer` page, corroborated by two
+independent secondary write-ups; the YouTube video (id `vy7o1g2iHY8`) hit the same per-video
+metadata/caption bot-detection wall noted on every pass since 2026-10-07, so the numbers above are
+as stated on the talk page rather than quoted from a transcript. The talk itself is eight months old
+and had not surfaced on any prior pass's harness-engineering/skills searches — it took a
+`--skill-design`-shaped query to find a `--skill-design`-shaped result.
 
 ---
 
