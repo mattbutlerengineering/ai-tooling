@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1482 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1492 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -189,6 +189,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | flopwire | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | myco | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | omux | tool | | ✓ | SKIP | SOURCE-ONLY |
+| agentmux | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | aster | harness | | ✓ | SKIP | SOURCE-ONLY |
 | agent-harness | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
@@ -261,6 +262,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cross-harness | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Parallax | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | poo | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| fullstop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | walle | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | overseer | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | crewyard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -293,6 +295,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | tokenflux | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | usagetrim | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codex-kit | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| ohmyrust | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | HolyClaude | platform | ✓ | ✓ | discovery-log | REVIEW |
 | Nimbalyst | platform | | ✓ | SKIP | REVIEW |
 | agent-of-empires | tool | | ✓ | SKIP | REVIEW |
@@ -757,6 +760,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | tdd-guard | plugin | ✓ | ✓ | CONDITIONAL | RUN |
 | ratchet | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | doneguard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| chalko | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pstack | skill | | ✓ | SKIP | SOURCE-ONLY |
 | abide | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | zodchiy | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1000,6 +1004,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | codeburn | tool | | ✓ | ADOPT | MEASURED |
 | trigger.dev | platform | | ✓ | SKIP | REVIEW |
 | scorecard | tool | ✓ | ✓ | discovery-log | REVIEW |
+| mekiki | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | sentrux | tool | ✓ | ✓ | discovery-log | REVIEW |
 | claude-fleet | tool | | ✓ | SKIP | REVIEW |
 | agentsview | tool | ✓ | ✓ | discovery-log | REVIEW |
@@ -1027,6 +1032,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-code-hooks-multi-agent-observability | tool | ✓ | ✓ | SKIP | REVIEW |
 | multi-agent-workflow-lab | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-agent-monitor | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agent-plugins | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rogue | tool | ✓ | ✓/$ | discovery-log | REVIEW |
 | giskard-oss | tool | ✓ | ✓ | discovery-log | REVIEW |
 | opik | platform | ✓ | ✓ | discovery-log | RUN |
@@ -1256,6 +1262,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
 | cluede | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | brain-recall | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| eling | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | harbor (gethrbr) | tool | | ✓ | SKIP | SOURCE-ONLY |
 | filament | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | onebrain-rooms | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1269,6 +1276,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | varve | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | daidocs | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | capsa | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| mirabase | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | OpenLtm | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | agentic-stack-desktop | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-db | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -1386,6 +1394,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | exa-mcp-server | MCP server | ✓ | ✓/$ | discovery-log | REVIEW |
 | search-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | mcp-github-trending | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| gh-trending-calc | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | fal-ai-mcp-server | MCP server | ✓ | ✓/$ | SKIP | REVIEW |
 | hyperframes | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | fastmcp | framework | | ✓ | ADOPT | RUN |
@@ -1432,6 +1441,7 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | DesktopCommanderMCP | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | mac-developer-bridge | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | GemBridge | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| gemini-local-master-hub | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | DebugMCP | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | google-workspace-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | mcp-context-forge | MCP server | ✓ | ✓ | discovery-log | REVIEW |
@@ -1567,15 +1577,15 @@ All 1482 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 140 | 42 | 6 | 30% |
-| Implement | 451 | 131 | 4 | 29% |
+| Implement | 454 | 131 | 4 | 29% |
 | Verify | 72 | 23 | 2 | 32% |
-| Review | 200 | 40 | 3 | 20% |
+| Review | 201 | 40 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 136 | 24 | 2 | 18% |
+| Outer Loop | 138 | 24 | 2 | 17% |
 | Skills & Plugins | 169 | 49 | 4 | 29% |
-| Memory & Context | 119 | 34 | 2 | 29% |
-| MCP Servers | 78 | 19 | 2 | 24% |
+| Memory & Context | 121 | 34 | 2 | 28% |
+| MCP Servers | 80 | 19 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 69 | 18 | 4 | 26% |
-| **Total** | **1482** | **395** | **34** | **27%** |
+| **Total** | **1492** | **395** | **34** | **26%** |

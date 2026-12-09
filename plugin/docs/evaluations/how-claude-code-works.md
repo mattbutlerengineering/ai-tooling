@@ -3,7 +3,7 @@
 **Repo:** [Windy3f3f3f3f/how-claude-code-works](https://github.com/Windy3f3f3f3f/how-claude-code-works)
 **Stars:** 2,680 | **Last updated:** 2026-05-05 (pushed; created 2026-03-31) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-09  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect / Reference (understanding the tool you build with; not part of the edit-test loop)
 **Layer:** Reference (documentation — 15 chapters + online docs site, bilingual 中文/English)
 
@@ -72,7 +72,11 @@ The caveats are inherent to the genre rather than defects: it is community rever
 codebase that keeps moving (treat specifics as point-in-time), and it is primarily in Chinese. Pair
 specifics with official docs before relying on them.
 
-_Triaged 2026-08-04 by the P2 challenger band ([#267](https://github.com/mattbutlerengineering/ai-tooling/issues/267))._
+Re-examined 2026-12-09 (5-oldest-untriaged pass): still a reference/study, not an installable
+registry entry — the category error the banding makes is unchanged, and `claude-plugins-official`
+remains a plugin marketplace, not a competing book. Reasoning still holds.
+
+_Triaged 2026-08-04 by the P2 challenger band ([#267](https://github.com/mattbutlerengineering/ai-tooling/issues/267)); re-stamped 2026-12-09._
 
 ## Catalog entry
 
