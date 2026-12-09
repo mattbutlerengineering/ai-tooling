@@ -3,7 +3,7 @@
 **Repo:** [Wynelson94/longhand](https://github.com/Wynelson94/longhand)
 **Stars:** 10 | **Last updated:** 2026-06-19 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-09  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect
 **Layer:** Infrastructure
 
@@ -84,7 +84,11 @@ retrieval that summary-based tools "structurally cannot replicate".
 
 Eleven stars, so this is early and unproven; that argues for measuring it, not for skipping it.
 
-_Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264))._
+Re-examined 2026-12-09 (5-oldest-untriaged pass): `claude-mem` is unchanged in STACK.md; longhand's
+verbatim/lossless recall is still additive to its semantic-summary approach, not a substitute.
+Reasoning still holds.
+
+_Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264)); re-stamped 2026-12-09._
 
 ## Catalog entry
 

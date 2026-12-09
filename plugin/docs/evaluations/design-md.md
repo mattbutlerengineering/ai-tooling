@@ -3,7 +3,7 @@
 **Repo:** [google-labs-code/design.md](https://github.com/google-labs-code/design.md)
 **Stars:** 25,534 | **Last updated:** 2026-07-01 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-08-04
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-09  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Process
 
@@ -38,4 +38,7 @@ Labs, Apache-2.0, 25K stars. The real question for a real evaluation is whether 
 actually changes agent output on frontend work, which is a with/without measurement
 (`evaluations/measurement-protocols.md`), not a triage call.
 
-_Triaged 2026-08-04 by the P2 challenger band ([#265](https://github.com/mattbutlerengineering/ai-tooling/issues/265))._
+Re-examined 2026-12-09 (5-oldest-untriaged pass): `documentation-and-adrs` is unchanged in
+STACK.md and still answers decisions/rationale, not design-system facts. Reasoning still holds.
+
+_Triaged 2026-08-04 by the P2 challenger band ([#265](https://github.com/mattbutlerengineering/ai-tooling/issues/265)); re-stamped 2026-12-09._

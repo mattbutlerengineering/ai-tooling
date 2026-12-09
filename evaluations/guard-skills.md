@@ -3,7 +3,7 @@
 **Repo:** [amElnagdy/guard-skills](https://github.com/amElnagdy/guard-skills)
 **Stars:** 827 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-09  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 
@@ -76,7 +76,11 @@ Small (978 stars) and unverified, so whether those imperatives actually change r
 exactly the with-skill-vs-baseline A/B that [#38](https://github.com/mattbutlerengineering/ai-tooling/issues/38)
 is about. P0 work, not a bulk SKIP.
 
-_Triaged 2026-08-04 by the P2 challenger band ([#263](https://github.com/mattbutlerengineering/ai-tooling/issues/263))._
+Re-examined 2026-12-09 (5-oldest-untriaged pass): `code-review`/`pr-review-toolkit` are
+unchanged in STACK.md; the AI-specific failure-mode layer (imperatives 15-22) this row occupies
+is still not something either produces. Reasoning still holds.
+
+_Triaged 2026-08-04 by the P2 challenger band ([#263](https://github.com/mattbutlerengineering/ai-tooling/issues/263)); re-stamped 2026-12-09._
 
 ## Catalog entry
 

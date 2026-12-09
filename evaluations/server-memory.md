@@ -3,7 +3,7 @@
 **Repo:** [modelcontextprotocol/servers — src/memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)
 **Stars:** 87,453 (monorepo) | **Last updated:** 2026-06-17 (pushed; monorepo created 2024-11-19) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-09  <!-- triaged: bulk -->
 **Dev loop stage:** Outer-loop **Reflect** / cross-session continuity — it is the persistence substrate an agent reads at task start and writes at task end, not a stage that produces code.
 **Layer:** Infrastructure (a stdio MCP server process holding a knowledge graph; the agent is the only client and decides what to store)
 
@@ -73,7 +73,12 @@ SKIPping the reference implementation that most tools in this band borrow from w
 baseline the rest are judged against. It wins on legibility, safety, and zero-dependency
 portability; it is the floor, not the ceiling, and the floor is worth keeping.
 
-_Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264))._
+Re-examined 2026-12-09 (5-oldest-untriaged pass): still the reference knowledge-graph specimen
+other memory tools in this band borrow their vocabulary from; its `Ships inside` cell is empty
+(the subpath publishes its own package — detector AF), so this is an ordinary P2 lead, not a
+contained one. Reasoning still holds.
+
+_Triaged 2026-08-04 by the P2 challenger band ([#264](https://github.com/mattbutlerengineering/ai-tooling/issues/264)); re-stamped 2026-12-09._
 
 ## Catalog entry
 
