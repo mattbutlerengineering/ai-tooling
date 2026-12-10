@@ -47,7 +47,7 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | ralph-claude-code | Implement | 37.1 | pressure 15, gap 7.1 | `/evaluate-tool ralph-claude-code` |
 | AgentMemory (hsuanshao) | Memory & Context | 37.1 | pressure 15, gap 7.1 | `/evaluate-tool AgentMemory (hsuanshao)` |
 | agentmemory | Memory & Context | 37.1 | pressure 15, gap 7.1 | `/evaluate-tool agentmemory` |
-| cc-safety-net | Review | 36.0 | pressure 13, gap 8.0 | `/evaluate-tool cc-safety-net` |
+| awesome-agent-skills | Reference | 35.4 | pressure 13, gap 7.4 | `/evaluate-tool awesome-agent-skills` |
 
 ## P1 successor-check — 0 leads
 
