@@ -806,7 +806,7 @@ All 1501 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fast-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| cc-safety-net | tool | ✓ | ✓ | discovery-log | REVIEW |
+| cc-safety-net | tool | ✓ | ✓ | discovery-log | MEASURED |
 | your-cto-jev | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vps-forge | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | secretguard-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
