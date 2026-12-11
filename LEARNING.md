@@ -20,7 +20,35 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-09 (one new entry this pass — see below). `arxiv.org`, `github.com`, and
+**Last verified:** 2026-12-11 (two new entries this pass — see below). `arxiv.org` and `github.com`
+were reachable via direct fetch this pass; `yt-dlp` ran real `ytsearch8` queries across eight of this
+sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven
+development, context engineering, harness engineering, levels of autonomy, comprehension debt) and
+returned real, titled results, but the one per-video caption fetch this pass tried hit YouTube's
+bot-detection wall ("Sign in to confirm you're not a bot"), continuing the run every pass has hit
+since 2026-10-07 — so, as before, no transcript was read and search-listing metadata stood in for it.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved to `83a30052` (2026-12-11, same-day), and
+[`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
+still opens on the identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps,
+*"The AI-DLC lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to
+that file this pass.
+
+One near-miss was checked and declined: The New Stack's
+["AI coding agent autonomy"](https://thenewstack.io/ai-coding-agent-autonomy/) (2026-12-09),
+surfaced on the levels-of-autonomy search, argues the dividing line between autonomy levels is
+whether something outside the agent's control can verify its output, not how much work it does
+unsupervised — but the page returned HTTP 403 to direct fetch, and the framing itself (verification,
+not scope, as the real axis) is the same claim this page's existing Osmani/Berkeley-RDI/Swarmia
+autonomy-levels material already makes, which prior passes have repeatedly declined to re-add in new
+vendor dress. Declined here on the same grounds, with no primary-source quote to add since the
+article itself could not be fetched. Two genuine finds earned a place: a controlled crossover
+experiment measuring a direct comprehension gap between LLM-generated and self-written code, and a
+small audit-trail case study of a gated spec-driven Claude Code workflow whose sharpest finding is
+that the workflow's own self-judging orchestrator — not the externally-scoped executor it watches —
+was the weak point. See the dated entries below.
+
+The page was previously verified 2026-12-09 (one new entry that pass — see below). `arxiv.org`, `github.com`, and
 `ai.engineer` were all reachable this pass via direct fetch, and `yt-dlp` ran real `ytsearch6`
 queries across nine of this sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS
 AI-DLC, spec-driven development, context engineering, harness engineering, verification
@@ -3053,6 +3081,39 @@ metadata/caption bot-detection wall noted on every pass since 2026-10-07, so the
 as stated on the talk page rather than quoted from a transcript. The talk itself is eight months old
 and had not surfaced on any prior pass's harness-engineering/skills searches — it took a
 `--skill-design`-shaped query to find a `--skill-design`-shaped result.
+
+### [The Comprehension Gap in LLM-Assisted Software Development: An Experiment](https://arxiv.org/abs/2611.24216) — Julian Oertel, Jil Klünder, Regina Hebig (arXiv, 2026-11-18)
+A controlled crossover experiment, surfaced on this pass's comprehension-debt search and read
+directly, with 35 participants (students, academic staff, and professional developers) who each
+worked with self-written code, LLM-generated code, and code they had not seen before, then located
+planted mutations in it. Finding: participants solved the comprehension task 20% faster on their own
+code than on LLM-generated code and found 11% more mutations in it — a measured comprehension
+deficit specific to generated code, complementing the self-reported "comprehension debt" framing
+already on this page (Osmani's essay; the Karlstad University diary study) with a mutation-testing
+measurement of the gap itself. Heavy reliance on the LLM chat combined with low task engagement
+predicted significantly lower comprehension, even though LLM use shortened task completion time
+overall. The authors frame the risk as "cognitive debt" and call for replication at larger-system
+scale. Confirmed via direct fetch of the arXiv abstract page.
+
+### [A Gated Spec-Driven Workflow: An Audit-Trail Study of Coding-Agent Work](https://arxiv.org/abs/2611.05094) — Rodrigo Figueiredo Abdo, Pedro Carvalho Brom (arXiv, 2026-11-03)
+Surfaced on this pass's spec-driven-development search and read directly. The workflow it studies —
+public at [rfa-rodrigo/SDD---Template](https://github.com/rfa-rodrigo/SDD---Template), named here for
+the discovery lane rather than catalogued on this page — runs Claude Code through six user-approved
+stages (PDR, SPEC, PLAN, TASKS, EXECUTE, ARCHIVE): a read-only reviewer subagent checks each artifact
+against a closed defect list, an executor subagent may touch only its task's declared files, and the
+orchestrator runs a file-inventory "block check" after every task to catch undeclared changes. Across
+a small self-run census of nine features over seven projects (four reached ARCHIVE), the externally-
+scoped executor left exactly one undeclared change, which the block check caught — but the
+orchestrator, which both runs and judges its own check, recorded undeclared changes in only 11 of 247
+block checks and stopped work in just four of those, and the paper notes its own verdicts "cannot be
+recomputed independently" since only round-level inventories were kept. The authors' own framing:
+*"The weak point was the orchestrator, which runs and judges its own checks."* This is a small,
+self-run case study (n=9, run by the paper's own two authors) rather than a measured claim at this
+page's usual bar, but the specific failure mode — a self-judging verifier, not the externally-scoped
+executor it watches, is where a gated workflow actually breaks — lands directly on this repo's own
+detector design (`CLAUDE.md`'s repeated "coverage never reaches `rc`" rule, and its insistence on
+pinning gate behavior in both directions rather than trusting a detector to grade itself). Confirmed
+via direct fetch of the arXiv abstract and HTML pages.
 
 ---
 
