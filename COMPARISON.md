@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1511 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1520 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -347,6 +347,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gastown | tool | | ✓ | discovery-log | RUN |
 | claude-codex-coop | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | gemlatch | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| geminidock | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | duo | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | cline-pilot | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | bricks | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -636,6 +637,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | browser-use | framework | | ✓ | discovery-log | MEASURED |
 | browserr | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | groundhog | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| trumanbox | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | nanobrowser | tool | | ✓ | SKIP | REVIEW |
 | page-agent | tool | ✓ | ✓ | SKIP | REVIEW |
 | CloakBrowser | tool | | ✓ | SKIP | REVIEW |
@@ -656,6 +658,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | otpkit | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | autologin-mcp | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | playwright | MCP server | | ✓ | ADOPT | RUN |
+| web2cli | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | turbo-browser-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | browser-hands | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Antigravity-Chrome | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -857,6 +860,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cve-monitor | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | crowbar | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | ida-pro-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
+| TypePatchLLM | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | revelix | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Corvus | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | exoproc | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1276,9 +1280,10 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | obsidian-second-brain | skill | ✓ | ✓ | discovery-log | REVIEW |
 | hoist-the-elephant | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
+| cocomem | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cluede | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | brain-recall | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| pm-handoff | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| pm-handoff | tool | | ✓ | SKIP | SOURCE-ONLY |
 | eling | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | harbor (gethrbr) | tool | | ✓ | SKIP | SOURCE-ONLY |
 | filament | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1393,6 +1398,8 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | awslabs/mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | antigravity-codex-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | nuphus-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| openuse | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| deskuse | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | open-computeruse | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | mcp-remote | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | web-mcp-bridge | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1400,6 +1407,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | blender-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | unity-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | oh-my-android | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| trail | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codebase-memory-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | fastapi_mcp | framework | | ✓ | discovery-log | REVIEW |
 | nestjs/mcp | framework | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1436,6 +1444,7 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | watchtower | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | slack-skills-plugin | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | server-filesystem | MCP server | ✓ | ✓ | SKIP | REVIEW |
+| mcpfs | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | server-github | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | supabase | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | token-optimizer-mcp | MCP server | ✓ | ✓ | CONDITIONAL | REVIEW |
@@ -1596,15 +1605,15 @@ All 1511 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 141 | 42 | 6 | 30% |
-| Implement | 459 | 131 | 4 | 29% |
-| Verify | 74 | 24 | 2 | 32% |
-| Review | 204 | 40 | 3 | 20% |
+| Implement | 460 | 131 | 4 | 28% |
+| Verify | 76 | 24 | 2 | 32% |
+| Review | 205 | 40 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 141 | 24 | 2 | 17% |
 | Skills & Plugins | 171 | 50 | 4 | 29% |
-| Memory & Context | 122 | 35 | 2 | 29% |
-| MCP Servers | 81 | 19 | 2 | 23% |
+| Memory & Context | 123 | 37 | 2 | 30% |
+| MCP Servers | 85 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 70 | 18 | 4 | 26% |
-| **Total** | **1511** | **398** | **34** | **26%** |
+| **Total** | **1520** | **400** | **34** | **26%** |
