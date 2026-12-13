@@ -3,7 +3,7 @@
 **Repo:** [supermemoryai/supermemory](https://github.com/supermemoryai/supermemory)
 **Stars:** 28,780 | **Last updated:** 2026-08-05 (pushed) | **License:** MIT | **Packages:** npm `supermemory`, PyPI `supermemory`
 **Last verified:** 2026-12-08
-**Last triaged:** 2026-12-08  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-13  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory + context layer for AI apps and agents)
 **Layer:** Infrastructure (memory/context engine + hosted app; cloud API or fully self-hostable)
 
@@ -159,6 +159,8 @@ Compared to neighbors: **mem0** is the broad universal memory layer; **cognee** 
 ## Triage note
 
 Cites claude-mem (STACK ADOPT) in Overlaps with, but the eval's own comparison already draws the line: this is a benchmark-topping cross-cutting context platform (memory + RAG + connectors + multimodal), not a redundant re-implementation of claude-mem's Claude Code-only auto-capture. ★28.8K, MIT, actively pushed. Left for a real hands-on eval rather than a mechanical SKIP.
+
+_Re-checked 2026-12-13 by the daily discovery-and-triage routine — no change; the installer-access blocker and the redundancy read both stand._
 
 ## Catalog entry
 
