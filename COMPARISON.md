@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1520 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1529 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -80,6 +80,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opensrc | tool | | ✓ | discovery-log | REVIEW |
 | planning-with-files | skill | | ✓ | SKIP | REVIEW |
 | reporails/cli | tool | | $ | discovery-log | SOURCE-ONLY |
+| agentcop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | ratchet (itsthecsguy) | tool | | ✓ | discovery-log | MEASURED |
 | GoodCode | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ubench | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -261,6 +262,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | tucano | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-dispatcher | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | cedr | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| crewchief | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | cospan | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | openfabriq | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | diri | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -374,6 +376,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | pithio | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | tokensafe | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | context-hygiene | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| fresh-context | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | billion-context | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | jCodeMunch-MCP | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | compact-adviser | plugin | ✓ | ✓/$ | discovery-log | SOURCE-ONLY |
@@ -635,6 +638,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opencli | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-chrome-relay | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | browser-use | framework | | ✓ | discovery-log | MEASURED |
+| tandem | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | browserr | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | groundhog | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | trumanbox | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -651,6 +655,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | aimock | tool | ✓ | ✓ | discovery-log | REVIEW |
 | keploy | tool | ✓ | ✓ | discovery-log | REVIEW |
 | agentic-playwright | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| web-agent-testers | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | midscene | tool | ✓ | ✓ | discovery-log | REVIEW |
 | SceneProof | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | crossmatch | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -677,6 +682,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-skill-playwright-browser | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-show-your-work | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pixelpact | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| design-system-audit | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-breakpoint | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | gridlines | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | arguseye | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -892,6 +898,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ship-it | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | phyll | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | unslopovich | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| slopsight | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | openreview | tool | ✓ | ✓ | SKIP | REVIEW |
 | pullfrog | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | farol | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1367,6 +1374,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | hivemind | tool | ✓ | ✓ | SKIP | REVIEW |
 | Penelopa.ai | tool | | ✓ | SKIP | SOURCE-ONLY |
 | AgentRecall-MCP | MCP server | ✓ | ✓ | discovery-log | REVIEW |
+| make-no-mistakes-twice | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | getspecstory | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | mex | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | opencontext | MCP server | | ✓ | SKIP | SOURCE-ONLY |
@@ -1557,6 +1565,7 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-plugins-official | reference | | ✓ | KEEP | REVIEW |
 | dictionary-of-ai-coding | reference | | ✓ | ADOPT | REVIEW |
 | ossrules | reference | | ✓ | discovery-log | SOURCE-ONLY |
+| prompt-and-agent-engineering | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | Fabric | framework | | ✓ | SKIP | REVIEW |
 | learn-claude-code | reference | | ✓ | discovery-log | REVIEW |
 | awesome-harness-engineering | reference | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1604,16 +1613,16 @@ All 1520 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 141 | 42 | 6 | 30% |
-| Implement | 460 | 131 | 4 | 28% |
-| Verify | 76 | 24 | 2 | 32% |
-| Review | 205 | 40 | 3 | 20% |
+| Plan | 142 | 42 | 6 | 30% |
+| Implement | 462 | 131 | 4 | 28% |
+| Verify | 79 | 24 | 2 | 30% |
+| Review | 206 | 40 | 3 | 19% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 141 | 24 | 2 | 17% |
 | Skills & Plugins | 171 | 50 | 4 | 29% |
-| Memory & Context | 123 | 37 | 2 | 30% |
+| Memory & Context | 124 | 38 | 2 | 31% |
 | MCP Servers | 85 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
-| Reference | 70 | 18 | 4 | 26% |
-| **Total** | **1520** | **400** | **34** | **26%** |
+| Reference | 71 | 18 | 4 | 25% |
+| **Total** | **1529** | **401** | **34** | **26%** |

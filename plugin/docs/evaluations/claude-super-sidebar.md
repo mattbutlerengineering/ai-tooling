@@ -3,7 +3,7 @@
 **Repo:** [Zafer-Liu/claude-super-sidebar](https://github.com/Zafer-Liu/claude-super-sidebar)
 **Stars:** 86 | **Last updated:** 2026-10-20 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-10-22
-**Last triaged:** 2026-10-22  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-13  <!-- triaged: bulk -->
 **Dev loop stage:** Outer Loop
 **Layer:** Tooling
 
@@ -30,8 +30,8 @@ while this is a visual agent-tree/task-flow sidebar for a single session's struc
 worth a mechanical SKIP on that basis. No archived flag, no disqualifying license, no
 `Ships inside` container. Left at `discovery-log` for a real hands-on eval.
 
-_Triaged 2026-10-22 by the daily discovery-and-triage routine (bulk, eliminate-only).
-Left, not SKIPped._
+_Triaged 2026-10-22, re-checked 2026-12-13, by the daily discovery-and-triage routine
+(bulk, eliminate-only). Left, not SKIPped; no change._
 
 ## Catalog entry
 
