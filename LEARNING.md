@@ -20,7 +20,43 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-11 (two new entries this pass — see below). `arxiv.org` and `github.com`
+**Last verified:** 2026-12-14 (two new entries this pass — see below). `arxiv.org`,
+`newsletter.pragmaticengineer.com`, and `github.com` were all reachable via direct fetch this pass;
+`yt-dlp` (freshly installed, v2026.12.12) ran real `ytsearch6` queries across eight of this sweep's
+scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven development,
+context engineering, harness engineering, comprehension debt, levels of autonomy) and returned real,
+titled results; no per-video caption fetch was attempted this pass; every candidate the listings and
+web search turned up either resolved by reading the channel/title/view-count alone or by a direct
+page fetch, so the YouTube bot-detection wall noted on every pass since 2026-10-07 was not re-tested.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved to `f810e802` (2026-12-14, same-day), and
+[`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
+still opens on the identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps,
+*"The AI-DLC lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to
+that file this pass.
+
+Several near-misses were checked and declined. Philipp Schmid's "I deleted 90% of my harness"
+AI Engineer CODE talk resurfaced on this pass's harness-engineering search but was already checked
+in detail and declined by the 2026-12-11 pass below — not re-litigated. GitHub's customer-story
+video "17 agents, one SDLC: How Levi Strauss reimagined development" reports vendor-sourced
+percentage gains (delivery time, throughput, quality-pass rate) with no disclosed controlled
+methodology — the same vendor-throughput-claim shape `aws-ai-dlc.md` already declines to adopt at
+face value for AWS's own numbers, declined here on the same grounds rather than added as a case
+study. AWS's re:Invent 2026 announcements (Kiro moving to team-wide shared "Crew" context/memory,
+the "Amplify" agent-hosting service, and "Project C2," a neurosymbolic bug-finder AWS says caught
+800+ bugs across 22 open-source repos) are product-feature news rather than a structural change to
+the AI-DLC methodology `aws-ai-dlc.md` maps — none alters the phase/stage pipeline, so none earned an
+update there; Project C2 in particular looks catalog-worthy and is named in this PR's body for the
+discovery lane rather than added here. A repeat cluster of "software factory"/"dark factory" vendor
+explainers and AWS AI-DLC YouTube videos surfaced again and was declined on the same repeat-coverage
+grounds as prior passes. Two genuine finds earned a place: an arXiv case study proposing boundary
+criteria for which layer (agent harness, factory harness, or domain) a given mechanism or failure
+belongs to, with measured inter-rater agreement on its own classification scheme; and a Pragmatic
+Engineer piece giving the "software factory" term's actual history (coined 1968, mostly-failed
+1970s–80s attempts) as counter-evidence to its 2026 framing as something new. See the dated entries
+below.
+
+The page was previously verified 2026-12-11 (two new entries that pass — see below). `arxiv.org` and `github.com`
 were reachable via direct fetch this pass; `yt-dlp` ran real `ytsearch8` queries across eight of this
 sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven
 development, context engineering, harness engineering, levels of autonomy, comprehension debt) and
@@ -3114,6 +3150,52 @@ executor it watches, is where a gated workflow actually breaks — lands directl
 detector design (`CLAUDE.md`'s repeated "coverage never reaches `rc`" rule, and its insistence on
 pinning gate behavior in both directions rather than trusting a detector to grade itself). Confirmed
 via direct fetch of the arXiv abstract and HTML pages.
+
+### [Beyond the Agent Harness: Boundary Criteria for Software-Factory Orchestration — A Single-Operator Case Study](https://arxiv.org/abs/2611.06946) — Lei Hua (arXiv, 2026-11-03)
+Surfaced on this pass's harness-engineering search and read directly. Where this page's existing
+harness-engineering cluster mostly measures cost or correctness within an agreed frame, this paper
+asks a prior question: when an orchestration layer sits above the agent harness, running many agent
+runs as continuous delivery — exactly this page's "software factory" framing — which layer does a
+given mechanism, or a given failure, actually belong to? Its boundary criteria: a mechanism confined
+to one run belongs to the agent harness; one that coordinates runs, passes state between them, or
+updates based on run outcomes belongs to a factory harness; one that must change with the
+application domain belongs to a separate domain layer; two residual tests assign infrastructure and
+model causes. Each incident is coded on three separate fields — where the defect originated, which
+control failed to stop it, and where it was fixed — with attribution to "the environment" requiring
+positive evidence rather than serving as a default bucket. Developed from one operator's documented
+failures across six projects plus 26 components from three published systems, then frozen and
+applied by two model coders to 46 held-out units: full agreement on all 26 mechanism-layer
+assignments, substantial but imperfect agreement on incident fields (κ 0.86–0.93, dropping to
+0.78–0.93 on a sensitivity re-coding), and — the honest part — both coders left 8–13 of 20 incident
+fields per case undetermined or unrecorded and flagged roughly half the units ambiguous, mostly for
+missing information. The author states plainly that agreement is not the same as accuracy or
+usefulness, that human coders have not been tested, and that the case evidence and seven hypotheses
+are preliminary — the same single-operator-anecdote shape this page has declined before (the
+2026-10-14 "Meta-Engineering Harnesses" entry), earning a place here instead because it measures
+inter-rater agreement on its own classification scheme rather than merely asserting one. The
+question it asks — which layer owns a given failure — is a sharper version of the layer model this
+repo's own `CLAUDE.md` already assumes (process/tooling/infrastructure) and that detector AI
+(`--layer-drift`) checks eval headers against; worth a re-read if this repo ever tries to make that
+assumption checkable at the mechanism-and-failure level rather than the tool-label level. Confirmed
+via direct fetch of the arXiv abstract page.
+
+### [What is a software factory?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory) — Gergely Orosz, The Pragmatic Engineer (2026-12-08)
+Surfaced on this pass's software-factory search. A distinct angle from the Osmani "Light and Dark"
+essay and the Horthy talks already on this page: historical grounding rather than a taxonomy. Orosz
+traces "software factory" to Bob Bemer in 1968, through Hitachi's and SDC's factory-style software
+production efforts in the 1970s–80s — attempts that mostly struggled, with the ones that worked
+leaning on engineering rigor and trained people rather than automation — and argues that by 2020,
+CI/CD and automated testing had quietly delivered most of those early goals without anyone calling
+it a "factory." That historical framing is confirmed by direct fetch of the piece's own
+(non-paywalled) opening sections. The piece goes on, per a secondary summary only (the primary page
+paywalls before this point, so treat this part as unconfirmed against the primary text), to read the
+2026 wave of company-published "software factories" (OpenAI, Ramp, Stripe, Uber, and vendors like
+Factory and Warp) as mostly rebranded developer tooling, cite an engineer arguing the label itself
+should be retired, and recommend against building a "dark factory" in favor of adding narrow,
+targeted automation to specific loops instead — closer in spirit to this repo's own eliminate-only,
+eval-before-ADOPT posture than the framing it criticizes, but cited here only as a direction, not a
+verbatim claim. Counter-evidence to the "software factory" framing's novelty specifically, in the
+confirmed half; the unconfirmed half is noted rather than quoted.
 
 ---
 
