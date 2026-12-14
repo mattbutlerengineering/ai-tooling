@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1529 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1534 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -805,6 +805,8 @@ All 1529 tools from CATALOG.md with dev loop stage, automation capability, prici
 | repro-lens | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | gap-trap | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-quality | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| p25-verify | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| cervello-cli | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vstack | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | Hill-Climb | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pinwall | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -886,6 +888,7 @@ All 1529 tools from CATALOG.md with dev loop stage, automation capability, prici
 | buried-injections | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-vault | tool | | ✓ | discovery-log | REVIEW |
 | keyhandoff | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agent-secrets-hooks | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | envlatch | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kru | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | brooks-lint | skill | | ✓ | CONDITIONAL | MEASURED |
@@ -955,6 +958,7 @@ All 1529 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ACMM | framework | | ✓ | discovery-log | REVIEW |
 | open-factory-spec | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | setupscore | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| auto-hillclimb | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fde-gym | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ademark | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | abtop | tool | | ✓ | CONDITIONAL | MEASURED |
@@ -995,6 +999,7 @@ All 1529 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opencode-cache-stats | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | peek | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | bar-observatory | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| idid | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | shoulder | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-checklist | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | rexpad | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1616,13 +1621,13 @@ All 1529 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Plan | 142 | 42 | 6 | 30% |
 | Implement | 462 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 206 | 40 | 3 | 19% |
+| Review | 209 | 40 | 3 | 19% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 141 | 24 | 2 | 17% |
+| Outer Loop | 143 | 24 | 2 | 17% |
 | Skills & Plugins | 171 | 50 | 4 | 29% |
 | Memory & Context | 124 | 38 | 2 | 31% |
 | MCP Servers | 85 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1529** | **401** | **34** | **26%** |
+| **Total** | **1534** | **401** | **34** | **26%** |
