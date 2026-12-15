@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1534 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1535 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -864,6 +864,7 @@ All 1534 tools from CATALOG.md with dev loop stage, automation capability, prici
 | safe-ai-coding | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | aisrf | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | trailofbits/skills | skill | | ✓ | SKIP | REVIEW |
+| cloudflare/security-audit-skill | skill | | ✓ | CONDITIONAL | RUN |
 | cve-mcp-server | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | cve-monitor | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | crowbar | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1621,7 +1622,7 @@ All 1534 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Plan | 142 | 42 | 6 | 30% |
 | Implement | 462 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 209 | 40 | 3 | 19% |
+| Review | 210 | 41 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
@@ -1630,4 +1631,4 @@ All 1534 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 85 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1534** | **401** | **34** | **26%** |
+| **Total** | **1535** | **402** | **34** | **26%** |

@@ -23,19 +23,19 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| vet | Review | 76.1 | pressure 34, gap 8.1 | `/evaluate-tool vet` |
+| vet | Review | 76.0 | pressure 34, gap 8.0 | `/evaluate-tool vet` |
 | orca | Implement | 71.2 | pressure 32, gap 7.2 | `/evaluate-tool orca` |
 | cognee | Memory & Context | 60.9 | pressure 27, gap 6.9 | `/evaluate-tool cognee` |
 | browser-use | Verify | 57.0 | pressure 25, gap 7.0 | `/evaluate-tool browser-use` |
 | worktrunk | Ship | 56.8 | pressure 24, gap 8.8 | `/evaluate-tool worktrunk` |
 | mem0 | Memory & Context | 52.9 | pressure 23, gap 6.9 | `/evaluate-tool mem0` |
 | langfuse | Outer Loop | 52.3 | pressure 22, gap 8.3 | `/evaluate-tool langfuse` |
-| ghostsecurity/skills | Review | 48.1 | pressure 20, gap 8.1 | `/evaluate-tool ghostsecurity/skills` |
+| ghostsecurity/skills | Review | 50.0 | pressure 21, gap 8.0 | `/evaluate-tool ghostsecurity/skills` |
 | Understand-Anything | Plan | 47.0 | pressure 20, gap 7.0 | `/evaluate-tool Understand-Anything` |
-| agent-scan | Review | 46.1 | pressure 19, gap 8.1 | `/evaluate-tool agent-scan` |
+| agent-scan | Review | 46.0 | pressure 19, gap 8.0 | `/evaluate-tool agent-scan` |
 | aider | Implement | 43.2 | pressure 18, gap 7.2 | `/evaluate-tool aider` |
 | ui-ux-pro-max | Skills & Plugins | 43.1 | pressure 18, gap 7.1 | `/evaluate-tool ui-ux-pro-max` |
-| claude-octopus | Review | 42.1 | pressure 17, gap 8.1 | `/evaluate-tool claude-octopus` |
+| claude-octopus | Review | 42.0 | pressure 17, gap 8.0 | `/evaluate-tool claude-octopus` |
 | Ratchet (manobhisriram) | Implement | 41.2 | pressure 17, gap 7.2 | `/evaluate-tool Ratchet (manobhisriram)` |
 | sandcastle | Implement | 41.2 | pressure 17, gap 7.2 | `/evaluate-tool sandcastle` |
 | ratchet (itsthecsguy) | Plan | 41.0 | pressure 17, gap 7.0 | `/evaluate-tool ratchet (itsthecsguy)` |
@@ -65,16 +65,16 @@ _Listing 12 of 321 — rerun `python3 triage.py` and read the source for the tai
 |------|-------|-------|-----|---------|
 | supermemory | Memory & Context | 34.9 | challenges claude-mem · pressure 13, gap 6.9 | `/triage-lead supermemory` |
 | claude-super-sidebar | Outer Loop | 32.3 | challenges abtop · pressure 12, gap 8.3 | `/triage-lead claude-super-sidebar` |
-| skill-scanner | Review | 32.1 | challenges SkillSpector · pressure 12, gap 8.1 | `/triage-lead skill-scanner` |
+| skill-scanner | Review | 32.0 | challenges SkillSpector · pressure 12, gap 8.0 | `/triage-lead skill-scanner` |
 | foreman (ilkemerol) | Implement | 31.2 | challenges claude-squad · pressure 12, gap 7.2 | `/triage-lead foreman (ilkemerol)` |
 | Foreman | Plan | 31.0 | challenges GSD · pressure 12, gap 7.0 | `/triage-lead Foreman` |
 | ownmem | Memory & Context | 30.9 | challenges claude-mem · pressure 12, gap 6.9 | `/triage-lead ownmem` |
 | roundtable | Outer Loop | 30.3 | challenges abtop · pressure 11, gap 8.3 | `/triage-lead roundtable` |
-| agnix | Review | 30.1 | challenges SkillSpector · pressure 10, gap 8.1 | `/triage-lead agnix` |
+| agnix | Review | 30.0 | challenges SkillSpector · pressure 10, gap 8.0 | `/triage-lead agnix` |
 | mcp-context-forge | MCP Servers | 29.8 | challenges fastmcp · pressure 10, gap 7.8 | `/triage-lead mcp-context-forge` |
 | openskills | Skills & Plugins | 29.1 | challenges skill-creator · pressure 10, gap 7.1 | `/triage-lead openskills` |
-| agentshield | Review | 28.1 | challenges SkillSpector · pressure 10, gap 8.1 | `/triage-lead agentshield` |
-| gap-trap | Review | 28.1 | challenges stryker-js · pressure 10, gap 8.1 | `/triage-lead gap-trap` |
+| agentshield | Review | 28.0 | challenges SkillSpector · pressure 10, gap 8.0 | `/triage-lead agentshield` |
+| gap-trap | Review | 28.0 | challenges stryker-js · pressure 10, gap 8.0 | `/triage-lead gap-trap` |
 
 ## P3 backlog — 781 leads
 
@@ -94,7 +94,7 @@ _Listing 12 of 781 — rerun `python3 triage.py` and read the source for the tai
 | rigbox | Skills & Plugins | 7.1 | pressure 0, gap 7.1 | `/triage-lead rigbox` |
 | awesome-agent-skills (libukai) | Reference | 35.5 | pressure 13, gap 7.5 | `/triage-lead awesome-agent-skills (libukai)` |
 | deadeye-cc | Implement | 35.2 | pressure 14, gap 7.2 | `/triage-lead deadeye-cc` |
-| cc-safety-net | Review | 34.1 | pressure 13, gap 8.1 | `/triage-lead cc-safety-net` |
+| cc-safety-net | Review | 34.0 | pressure 13, gap 8.0 | `/triage-lead cc-safety-net` |
 | CLIProxyAPI | Implement | 33.2 | pressure 13, gap 7.2 | `/triage-lead CLIProxyAPI` |
 
 ## P4 mechanical-skip — 0 leads
