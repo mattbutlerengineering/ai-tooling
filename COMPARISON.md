@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1542 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1544 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -233,6 +233,7 @@ All 1542 tools from CATALOG.md with dev loop stage, automation capability, prici
 | all-in-1-swarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | sleepytoken | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | antigravity-kit | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| SakanaCode | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | foreman (ilkemerol) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | numbrone | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai4ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -961,6 +962,7 @@ All 1542 tools from CATALOG.md with dev loop stage, automation capability, prici
 |------|------|------|------|------|------|
 | ACMM | framework | | ✓ | discovery-log | REVIEW |
 | open-factory-spec | framework | | ✓ | discovery-log | SOURCE-ONLY |
+| well-architected | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | setupscore | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | auto-hillclimb | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fde-gym | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1627,15 +1629,15 @@ All 1542 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 142 | 42 | 6 | 30% |
-| Implement | 464 | 131 | 4 | 28% |
+| Implement | 465 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
 | Review | 211 | 41 | 3 | 19% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 143 | 24 | 2 | 17% |
+| Outer Loop | 144 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
 | Memory & Context | 126 | 38 | 2 | 30% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1542** | **402** | **34** | **26%** |
+| **Total** | **1544** | **402** | **34** | **26%** |
