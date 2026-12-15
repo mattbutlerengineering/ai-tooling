@@ -3,7 +3,7 @@
 **Repo:** [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory)
 **Stars:** 26,556 | **Last updated:** 2026-08-03 | **License:** Apache-2.0
 **Last verified:** 2026-10-17
-**Last triaged:** 2026-10-17  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: proposed -->
 **Dev loop stage:** Reflect
 **Layer:** Infrastructure
 
@@ -36,6 +36,8 @@ agentmemory keyless      paraphrase   4/24   8/24  0.226  96 ms
 agentmemory local-embed  lexical     24/24  24/24  1.000  73 ms
 agentmemory local-embed  paraphrase   9/24  22/24  0.579  25 ms
 ```
+
+**Proposal status.** A routine proposed this verdict on 2026-12-15 from the measured run above; merging the recommendation PR is the human approval.
 
 ## Test design
 
@@ -74,7 +76,7 @@ agentmemory local-embed  paraphrase   9/24  22/24  0.579  25 ms
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — on a disclosed 60-observation fixture, keyless it matches grep on keyword recall, and with free on-device embeddings it recovers 22/24 paraphrased facts in the top 5 against grep's 4/24; would read CONDITIONAL on human confirmation (adopt-if: you need semantic recall across sessions or agents and will install `@huggingface/transformers`), pending a head-to-head against claude-mem (ADOPT), which remains the simpler Claude Code-only choice.
+**CONDITIONAL** — on a disclosed 60-observation fixture, keyless it matches grep on keyword recall, and with free on-device embeddings it recovers 22/24 paraphrased facts in the top 5 against grep's 4/24 (Apache-2.0). adopt-if: you need semantic recall across sessions or agents and will install `@huggingface/transformers`. Not ADOPT: no head-to-head against claude-mem (ADOPT, in STACK), which remains the simpler Claude Code-only choice; this complements rather than replaces it.
 
 ## Triage note
 
