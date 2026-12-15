@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1535 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1539 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -1184,6 +1184,7 @@ All 1535 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-code-infrastructure-showcase | reference | | ✓ | SKIP | SOURCE-ONLY |
 | microsoft/skills | skill | | ✓ | discovery-log | REVIEW |
 | obsidian-skills | skill | | ✓ | discovery-log | REVIEW |
+| pstack-orca | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-design | platform | | ✓ | SKIP | REVIEW |
 | open-slide | tool | | ✓ | discovery-log | REVIEW |
 | slidev | skill | | ✓ | discovery-log | REVIEW |
@@ -1293,6 +1294,8 @@ All 1535 tools from CATALOG.md with dev loop stage, automation capability, prici
 | obsidian-second-brain | skill | ✓ | ✓ | discovery-log | REVIEW |
 | hoist-the-elephant | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
+| agent-offload | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| jarvis | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | cocomem | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cluede | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | brain-recall | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1443,6 +1446,7 @@ All 1535 tools from CATALOG.md with dev loop stage, automation capability, prici
 | firecrawl-mcp | MCP server | ✓ | ✓/$ | discovery-log | REVIEW |
 | jevcrawl | MCP server | ✓ | ✓/$ | discovery-log | SOURCE-ONLY |
 | github-mcp-server | MCP server | ✓ | ✓ | ADOPT | MEASURED |
+| droidpod | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | shim-mcp | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | mcp-atlassian | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | mcp-server-azure-devops | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1626,9 +1630,9 @@ All 1535 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
-| Skills & Plugins | 171 | 50 | 4 | 29% |
-| Memory & Context | 124 | 38 | 2 | 31% |
-| MCP Servers | 85 | 19 | 2 | 22% |
+| Skills & Plugins | 172 | 50 | 4 | 29% |
+| Memory & Context | 126 | 38 | 2 | 30% |
+| MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1535** | **402** | **34** | **26%** |
+| **Total** | **1539** | **402** | **34** | **26%** |
