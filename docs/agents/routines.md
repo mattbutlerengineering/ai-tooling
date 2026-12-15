@@ -4,7 +4,12 @@ A **routine** is a scheduled Claude Code cloud agent that runs against this repo
 own (the daily discovery-and-triage pass is the canonical one). Routines are defined
 server-side at <https://claude.ai/code/routines> — nothing in this repo schedules them.
 Their only in-repo lever is this file: every routine checks out the repo and reads
-`CLAUDE.md`, which points here.
+`CLAUDE.md`, which points here. The canonical copy of each routine's prompt lives in
+[`routine-prompts/`](routine-prompts/) so a change to one is a reviewed diff rather than
+an edit nobody can see; pasting it into the routine is the one manual step.
+
+**A routine never leaves an issue open.** Everything a pass reports goes in its PR body,
+and a tool worth using becomes a recommendation PR (below), not a `promote:` issue.
 
 This doc is the branch-and-merge contract. For what a routine may *conclude*, see the
 eliminate-only rule in `CLAUDE.md` and `NEXT-EVALS.md` — that is unchanged and
@@ -65,9 +70,10 @@ trivial to revert, instead of *before* it, on a branch that rots while it waits.
    Expect it to be **slow** rather than fast when the network is unreachable —
    `TIMEOUT = 15` across 85 targets means tens of seconds. Slow is not hung.
 
-4. **Open the PR, and close the scan issue with it.** Conventional-commit title, body
-   stating what changed and the gate result, and a **`Closes #<scan-issue>`** line in the
-   PR body so the merge closes the issue the pass was opened against.
+4. **Open the PR.** Conventional-commit title, body stating what changed and the gate
+   result. The discovery pass opens **no scan issue** any more: its candidates table lives
+   in the PR body, so there is nothing to close. If a pass *is* working an existing issue,
+   put a **`Closes #<issue>`** line in the PR body so the merge closes it.
 
    The keyword is the whole of it. GitHub closes an issue only on one of its
    [closing keywords](https://docs.github.com/articles/closing-issues-using-keywords) —
@@ -80,6 +86,10 @@ trivial to revert, instead of *before* it, on a branch that rots while it waits.
    "is closed by the pull request that catalogs those findings" — and nothing coupled that
    sentence to this file, the one a routine actually reads. That is the two-copies-of-one-
    fact shape `CLAUDE.md` names for the count extractors, in prose.
+
+   (The closing-keyword rule is why the discovery pass stopped opening scan issues: the
+   routine's own prompt kept writing the non-closing form, so the cheapest fix was to
+   remove the thing to close.)
 
    A reference that does not close is worse than no reference: it reads as bookkeeping
    already handled, so nobody checks it. Put the keyword in the **PR body** — a commit
@@ -118,6 +128,33 @@ that don't branch, and keeps the repo owner unblocked. It also means the require
 is a guardrail plus the mechanism that makes `--auto` wait, not an unbypassable gate for
 an agent running with owner credentials. The do-not-merge list below is still binding.
 
+## Recommendation PRs: a tool we should use
+
+A measured lead that earns `discovery-log — measured; promotion candidate` used to become
+a `ready-for-human` `promote:` issue holding a four-item checklist. It is now a
+**recommendation PR** that does the checklist: the daily discovery routine
+(`routine-prompts/discovery.md`, phase B) writes the verdict, flips the COMPARISON cell,
+adds the STACK and STACK-LEDGER rows for an ADOPT, swaps the eval's bulk marker for
+`<!-- triaged: proposed -->`, runs `make fix && make check`, and opens the PR with the
+`recommendation` label.
+
+- **It is never merged by the routine.** No `gh pr merge`, no `--auto`. This lane is the
+  deliberate exception to step 5: eliminate-only still holds for everything a routine
+  *lands*, and a recommendation is not landed until a human merges it. The human merge is
+  the approval, which is exactly what `<!-- triaged: human -->` records for a hand-written
+  verdict. A bad ADOPT therefore cannot reach STACK unattended.
+- **Scope.** Unlike a discovery pass, this lane may touch `STACK.md` and `STACK-LEDGER.md`,
+  because a human reads the diff before it lands.
+- **Detector Q.** `<!-- triaged: proposed -->` attributes the stamp and lifts the verdict
+  ceiling for that one eval. It **replaces** the bulk marker; both on one eval is a
+  `CONFLICT` finding.
+- **At most three open at a time.** Owner attention is the scarce resource, so the routine
+  stops opening more once three are waiting, and each run merges `main` into the open ones
+  so they stay mergeable.
+- **A closed-unmerged recommendation is a decision, not an orphan.** The next pass records
+  `**SKIP** — declined by the owner in #<pr>` on the lead (an eliminate-only write), so the
+  lead is resolved and the routine does not re-propose it.
+
 ## When a routine must NOT merge
 
 Leave the PR open, comment on it with the reason, and notify. Do not merge if:
@@ -134,7 +171,9 @@ Leave the PR open, comment on it with the reason, and notify. Do not merge if:
   `STACK.md`, a detector, or CI is out of scope for an unattended pass and needs a human.
 - **The pass wrote an `ADOPT`/`KEEP`/`CONDITIONAL` verdict.** Detector Q gates this
   mechanically; if it somehow passes, self-merge is still off. Auto-merge changes how a
-  routine's work *lands*, not what it is allowed to *conclude*.
+  routine's work *lands*, not what it is allowed to *conclude*. The one place a routine
+  writes such a verdict is a **recommendation PR**, and there self-merge is off by
+  construction.
 
 ## Reverting
 

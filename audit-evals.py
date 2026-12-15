@@ -2096,9 +2096,16 @@ BULK_ALLOWED = frozenset({"SKIP", "discovery-log"})
 # that protocol mechanical instead of a promise.
 TRIAGE_STAMP = "**Last triaged:**"
 HUMAN_MARKER = "<!-- triaged: human -->"
+# A *recommendation* PR (docs/agents/routines.md) is the third lane: a routine writes the
+# whole verdict change and leaves the PR open, so a human merge is the approval. The
+# marker attributes that stamp and lifts the ceiling for exactly that eval — and it
+# REPLACES the bulk marker rather than sitting beside it, or a bulk-lane eval could
+# borrow the exemption with nobody having swapped it (CONFLICTING).
+PROPOSED_MARKER = "<!-- triaged: proposed -->"
 UNATTRIBUTED = "unattributed"  # the second finding kind audit_bulk_triage returns
+CONFLICTING = "conflicting-markers"  # the third: bulk and proposed on one eval
 
-BulkCoverage = collections.namedtuple("BulkCoverage", "bulk human stamped")
+BulkCoverage = collections.namedtuple("BulkCoverage", "bulk human stamped proposed")
 
 
 def bulk_triage_coverage(ctx):
@@ -2115,7 +2122,9 @@ def bulk_triage_coverage(ctx):
     bulk = [ev for ev in ctx.evals if BULK_MARKER in ev.text]
     human = [ev for ev in ctx.evals
              if HUMAN_MARKER in ev.text and BULK_MARKER not in ev.text]
-    return BulkCoverage(len(bulk), len(human), len(stamped))
+    proposed = [ev for ev in ctx.evals
+                if PROPOSED_MARKER in ev.text and BULK_MARKER not in ev.text]
+    return BulkCoverage(len(bulk), len(human), len(stamped), len(proposed))
 
 
 def audit_bulk_triage(ctx):
@@ -2128,6 +2137,11 @@ def audit_bulk_triage(ctx):
     set-based check. The headline is what COMPARISON.md and detector D consume."""
     flagged = []
     for ev in ctx.evals:
+        if BULK_MARKER in ev.text and PROPOSED_MARKER in ev.text:
+            flagged.append((ev.name, CONFLICTING))
+            continue
+        if PROPOSED_MARKER in ev.text:
+            continue  # a human merge approves this eval's verdict (recommendation lane)
         if BULK_MARKER not in ev.text:
             # An unattributed stamp is unpoliceable, not innocent: Q cannot tell a lane
             # that left a lead from one that raised it (#327). Reported at the stamp, so
@@ -4640,14 +4654,18 @@ def main():
     if do_bulk:
         bcov = bulk_triage_coverage(ctx)
         print(f"== Q. eliminate-only bulk triage — {bcov.bulk}/{bcov.stamped} stamped eval(s) "
-              f"held to the ceiling, {bcov.human} human-marked (exempt) ==")
+              f"held to the ceiling, {bcov.human} human-marked and "
+              f"{bcov.proposed} proposed (exempt) ==")
         bprob = audit_bulk_triage(ctx)
         if bprob:
             rc = 1
             for name, verdict in bprob:
-                if verdict == UNATTRIBUTED:
+                if verdict == CONFLICTING:
+                    print(f"  CONFLICT {name}: carries both `{BULK_MARKER}` and "
+                          f"`{PROPOSED_MARKER}` — a proposal replaces the bulk marker")
+                elif verdict == UNATTRIBUTED:
                     print(f"  UNATTRIBUTED {name}: carries `{TRIAGE_STAMP}` with neither "
-                          f"`{BULK_MARKER}` nor `{HUMAN_MARKER}` — Q cannot police a lane "
+                          f"`{BULK_MARKER}`, `{HUMAN_MARKER}` nor `{PROPOSED_MARKER}` — Q cannot police a lane "
                           f"it cannot identify (#327)")
                 else:
                     print(f"  OVERREACH {name}: bulk-triaged eval claims {verdict} — "
