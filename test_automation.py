@@ -2154,9 +2154,14 @@ class TestRoutineClosesItsScanIssue(unittest.TestCase):
         # discovery/README.md is where the lifecycle is *stated*; routines.md is where it
         # is *performed*. If the statement is ever dropped, this stops being a rule the
         # routine doc is implementing and becomes an unsourced instruction.
-        self.assertIn("closed by the pull request", self._read(self.DISCOVERY),
-                      msg="discovery/README.md no longer states the scan-issue lifecycle "
+        # Since the recommendation-PR change a pass opens NO scan issue — its PR body is
+        # the record — so the README states that, and routines.md step 4 says the same.
+        readme = self._read(self.DISCOVERY)
+        self.assertIn("body of the daily discovery pull request", readme,
+                      msg="discovery/README.md no longer states where scans are recorded "
                           "that routines.md step 4 implements")
+        self.assertIn("no longer open `scan` issues", readme)
+        self.assertIn("opens **no scan issue**", self._read(self.ROUTINES))
 
 
 # ------------------------------------------------- agent-facing skill contracts (#477)
@@ -5588,6 +5593,33 @@ class TestBulkTriageDetector(unittest.TestCase):
                     "## Verdict\n\n**ADOPT** — nope.\n")
             ctx = self._ctx(d, {"t": text})
             self.assertEqual(audit.audit_bulk_triage(ctx), [("t", "ADOPT")])
+
+    def test_proposed_marked_stamp_may_carry_any_verdict(self):
+        # A recommendation PR writes the verdict and a human merge approves it, so the
+        # marker attributes the stamp and lifts the ceiling for exactly that eval.
+        with tempfile.TemporaryDirectory() as d:
+            text = (f"# Evaluation: t\n**Last triaged:** 2026-12-15  {audit.PROPOSED_MARKER}\n\n"
+                    "## Verdict\n\n**ADOPT** — measured.\n")
+            ctx = self._ctx(d, {"t": text})
+            self.assertEqual(audit.audit_bulk_triage(ctx), [])
+
+    def test_bulk_and_proposed_together_is_a_conflict(self):
+        # A proposal REPLACES the bulk marker. Keeping both would let a bulk-lane eval
+        # borrow the exemption without anyone having swapped the marker.
+        with tempfile.TemporaryDirectory() as d:
+            text = (f"# Evaluation: t\n**Last triaged:** 2026-12-15  {audit.BULK_MARKER} "
+                    f"{audit.PROPOSED_MARKER}\n\n## Verdict\n\n**ADOPT** — measured.\n")
+            ctx = self._ctx(d, {"t": text})
+            self.assertEqual(audit.audit_bulk_triage(ctx), [("t", audit.CONFLICTING)])
+
+    def test_bulk_coverage_counts_proposed_apart(self):
+        with tempfile.TemporaryDirectory() as d:
+            stamp = "**Last triaged:** 2026-12-15"
+            ctx = self._ctx(d, {
+                "b": f"# Evaluation: b\n{stamp}  {audit.BULK_MARKER}\n\n## Verdict\n\n**SKIP** — x.\n",
+                "p": f"# Evaluation: p\n{stamp}  {audit.PROPOSED_MARKER}\n\n## Verdict\n\n**ADOPT** — x.\n"})
+            cov = audit.bulk_triage_coverage(ctx)
+            self.assertEqual((cov.bulk, cov.proposed, cov.stamped), (1, 1, 2))
 
     def test_eval_with_no_stamp_at_all_is_untouched(self):
         # Q's business is triage lanes; an eval nobody triaged is none of its business.

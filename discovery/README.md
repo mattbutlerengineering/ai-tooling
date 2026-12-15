@@ -37,12 +37,13 @@ trail of what was scanned and when; they are no longer the active intake path �
 
 ## Where scans live now
 
-New tool scans are **GitHub issues labeled [`scan`](../docs/agents/triage-labels.md)**,
-not new `new-tools-loopN.md` files in this directory. Each scan issue lists its
-findings (with star counts) in a table and is closed by the pull request that
-catalogs those findings. Exemplars:
+New tool scans are recorded in the **body of the daily discovery pull request**
+(`routine/discovery-<date>`), which lists its findings with star counts and
+dispositions. Routines no longer open `scan` issues — that left 26 merged passes with
+their issues open, because the old prompt never wrote a closing keyword. Older scans
+remain as closed issues labeled [`scan`](../docs/agents/triage-labels.md); exemplars:
 
 - [#189](https://github.com/mattbutlerengineering/ai-tooling/issues/189) — Star sync: 29 new tools found (2026-07-01), closed by PR #191
 - [#213](https://github.com/mattbutlerengineering/ai-tooling/issues/213) — Skills ecosystem scan: 4 new skills found (2026-07-03), closed by PR #214
 
-To find scan intake: `gh issue list --label scan --state all`.
+To find scan intake: `gh pr list --state merged --search "daily discovery"` (and `gh issue list --label scan --state all` for the older ones).
