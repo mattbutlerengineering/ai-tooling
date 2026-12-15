@@ -2154,9 +2154,14 @@ class TestRoutineClosesItsScanIssue(unittest.TestCase):
         # discovery/README.md is where the lifecycle is *stated*; routines.md is where it
         # is *performed*. If the statement is ever dropped, this stops being a rule the
         # routine doc is implementing and becomes an unsourced instruction.
-        self.assertIn("closed by the pull request", self._read(self.DISCOVERY),
-                      msg="discovery/README.md no longer states the scan-issue lifecycle "
+        # Since the recommendation-PR change a pass opens NO scan issue — its PR body is
+        # the record — so the README states that, and routines.md step 4 says the same.
+        readme = self._read(self.DISCOVERY)
+        self.assertIn("body of the daily discovery pull request", readme,
+                      msg="discovery/README.md no longer states where scans are recorded "
                           "that routines.md step 4 implements")
+        self.assertIn("no longer open `scan` issues", readme)
+        self.assertIn("opens **no scan issue**", self._read(self.ROUTINES))
 
 
 # ------------------------------------------------- agent-facing skill contracts (#477)
