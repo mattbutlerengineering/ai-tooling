@@ -3,7 +3,7 @@
 **Repo:** [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec)
 **Stars:** 63,815 | **Last updated:** 2026-08-05 | **License:** MIT
 **Last verified:** 2026-10-18
-**Last triaged:** 2026-11-20  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: proposed -->
 **Dev loop stage:** Plan (primary), with Implement (`/opsx:apply`) and Verify (`/opsx:verify`, `openspec validate`)
 **Layer:** Process (with a thin Tooling layer — the `openspec` CLI scaffolds/validates/archives)
 
@@ -56,6 +56,8 @@ Aborted. No files were changed.                                                 
 
 Result: the control passes; of the seven planted-defect changes, `validate --strict` fails five (c2, c3, c5, c6, c7), `archive` refuses a sixth (c4), and one (c8, proposal missing its "Why" section) is accepted. markdownlint over the same files returns formatting rules only (`MD022`, `MD032`, plus `MD024` on c6's repeated heading) and no rule that names a missing scenario, a missing SHALL, a missing delta or a MODIFIED target absent from the main spec. Three consecutive `validate --all --strict` runs over the eight changes took 0.91s total.
 
+**Proposal status.** A routine proposed this verdict on 2026-12-15 from the measured run above; merging the recommendation PR is the human approval.
+
 ## Test design
 
 - **Task/corpus:** eight change folders under `openspec/changes/` in a fresh `openspec init` repo, all with one `auth` capability delta: `c1-clean` (control); `c2-no-scenario` (requirement without a `#### Scenario:`); `c3-no-shall` (requirement text without SHALL/MUST); `c4-modified-missing` (MODIFIED a requirement that exists in no main spec); `c5-no-deltas` (proposal only); `c6-dup-req` (same requirement name twice in ADDED); `c7-bad-scenario-level` (scenario written as `###` not `####`); `c8-no-why` (proposal without a "Why" section).
@@ -94,17 +96,11 @@ Result: the control passes; of the seven planted-defect changes, `validate --str
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — the CLI layer measurably does its stated structural job (6 of 7 planted defects blocked, 0 false positives, atomic archive) and would read CONDITIONAL on human confirmation, with the condition "adopt if the team does non-trivial or brownfield feature work and CI runs `openspec validate --all --strict`"; the agent-driven proposal quality and comparison with spec-kit were not measured.
+**CONDITIONAL** — a measured run shows the CLI layer does its stated structural job: `validate --strict` failed 5 of 7 planted spec defects and `archive` refused a sixth (6 of 7 blocked, 0 false positives on the clean control, archive atomic), while markdownlint over the same files returned formatting rules only and named none of the spec-structure defects. CI must run `--strict` and must not rely on plain `validate`, which passes a change that `archive` later refuses. adopt-if: the team does non-trivial or brownfield feature work and CI runs `openspec validate --all --strict`. Not ADOPT because the baseline was a generic Markdown linter (a weak adversary for a spec validator), agent-driven proposal quality was not measured, and the comparison with Spec Kit was not run. Complements GSD (planning) rather than replacing anything in STACK; the install is a per-repo `openspec init`, so nothing is added to the global stack.
 
 ## Triage note
 
-P3 backlog. Not archived, license unchanged (MIT, ★63.8K). Already carries a measured,
-promotion-candidate read with a stated `adopt-if:` condition — real human/eval-runner work, not
-a mechanical disposition this lane may make. Left at `discovery-log`.
-
-Re-examined 2026-11-20 (5-oldest-untriaged pass, daily discovery-and-triage routine): reasoning
-still holds — the promotion-candidate read and its condition are unchanged, and promoting it is
-still a human/non-bulk action, not this lane's to take.
+Promoted to CONDITIONAL by a recommendation PR on 2026-12-15 (the measured run and its `adopt-if:` gate were already written); the PR merge is the human approval.
 
 ## Catalog entry
 
