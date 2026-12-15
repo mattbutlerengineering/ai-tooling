@@ -820,7 +820,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fast-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| cc-safety-net | tool | ✓ | ✓ | discovery-log | MEASURED |
+| cc-safety-net | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
 | your-cto-jev | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vps-forge | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | secretguard-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1626,7 +1626,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Plan | 142 | 42 | 6 | 30% |
 | Implement | 462 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 210 | 41 | 3 | 20% |
+| Review | 210 | 42 | 3 | 20% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
@@ -1635,4 +1635,4 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1539** | **402** | **34** | **26%** |
+| **Total** | **1539** | **403** | **34** | **26%** |
