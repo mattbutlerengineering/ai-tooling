@@ -930,7 +930,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-code-action | tool | ✓ | ✓ | ADOPT | RUN |
 | golive-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | shipstores | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| worktrunk | tool | | $ | discovery-log | MEASURED |
+| worktrunk | tool | | $ | CONDITIONAL | MEASURED |
 | gitai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | diffinery | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | no-negative-echo | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1627,7 +1627,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Implement | 462 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
 | Review | 210 | 41 | 3 | 20% |
-| Ship | 8 | 1 | 1 | 12% |
+| Ship | 8 | 2 | 1 | 25% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
@@ -1635,4 +1635,4 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1539** | **402** | **34** | **26%** |
+| **Total** | **1539** | **403** | **34** | **26%** |
