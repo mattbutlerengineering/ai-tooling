@@ -3,7 +3,7 @@
 **Repo:** [Turki-Sh/Foreman](https://github.com/Turki-Sh/Foreman)
 **Stars:** 15 | **Last updated:** 2026-08-11 (pushed) | **License:** MIT
 **Last verified:** 2026-08-11
-**Last triaged:** 2026-11-25  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Process
 
@@ -31,6 +31,9 @@ _Triaged 2026-08-11 by the daily discovery-and-triage pass._
 
 **Re-triaged 2026-11-25 by the daily discovery-and-triage pass:** no change — still narrower in
 scope than `GSD` (website-build-specific vs. general-purpose); left at `discovery-log`.
+
+**Re-triaged 2026-12-15 by the daily discovery-and-triage pass (5-oldest-untriaged pass):** no
+change — still narrower in scope than `GSD`; left at `discovery-log`.
 
 ## Catalog entry
 

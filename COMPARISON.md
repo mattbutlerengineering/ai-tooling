@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1539 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1544 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -233,6 +233,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | all-in-1-swarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | sleepytoken | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | antigravity-kit | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| SakanaCode | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | foreman (ilkemerol) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | numbrone | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai4ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -373,6 +374,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | happy | platform | | $ | discovery-log | REVIEW |
 | harness | skill | | ✓ | SKIP | REVIEW |
 | headroom | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
+| token-diet | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pithio | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | tokensafe | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | context-hygiene | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -542,6 +544,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | architect-loop | skill |  | ✓ | CONDITIONAL | REVIEW |
 | adhd | skill |  | ✓ | CONDITIONAL | REVIEW |
 | sandboxd | tool | | ✓ | discovery-log | REVIEW |
+| bloomery | framework | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vercel-sandbox | platform | | ✓/$ | discovery-log | REVIEW |
 | qwen-code | platform | | ✓ | discovery-log | REVIEW |
 | gemini-cli | platform | | ✓ | discovery-log | REVIEW |
@@ -820,7 +823,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fast-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| cc-safety-net | tool | ✓ | ✓ | discovery-log | MEASURED |
+| cc-safety-net | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
 | your-cto-jev | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vps-forge | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | secretguard-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -833,6 +836,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Claude-AD | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pr-review-toolkit | plugin | | ✓ | KEEP | MEASURED |
 | security-guidance | plugin | | ✓ | ADOPT | MEASURED |
+| erl-zen | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | shadcn/improve | tool | | ✓ | discovery-log | REVIEW |
 | SkillSpector | tool | | ✓ | CONDITIONAL | MEASURED |
 | vetted | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -958,6 +962,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 |------|------|------|------|------|------|
 | ACMM | framework | | ✓ | discovery-log | REVIEW |
 | open-factory-spec | framework | | ✓ | discovery-log | SOURCE-ONLY |
+| well-architected | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | setupscore | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | auto-hillclimb | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fde-gym | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1624,15 +1629,15 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 142 | 42 | 6 | 30% |
-| Implement | 462 | 131 | 4 | 28% |
+| Implement | 465 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 210 | 41 | 3 | 20% |
+| Review | 211 | 42 | 3 | 20% |
 | Ship | 8 | 2 | 1 | 25% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 143 | 24 | 2 | 17% |
+| Outer Loop | 144 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
 | Memory & Context | 126 | 38 | 2 | 30% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1539** | **403** | **34** | **26%** |
+| **Total** | **1544** | **404** | **34** | **26%** |
