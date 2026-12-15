@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1539 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1542 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -373,6 +373,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | happy | platform | | $ | discovery-log | REVIEW |
 | harness | skill | | ✓ | SKIP | REVIEW |
 | headroom | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
+| token-diet | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pithio | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | tokensafe | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | context-hygiene | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -542,6 +543,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | architect-loop | skill |  | ✓ | CONDITIONAL | REVIEW |
 | adhd | skill |  | ✓ | CONDITIONAL | REVIEW |
 | sandboxd | tool | | ✓ | discovery-log | REVIEW |
+| bloomery | framework | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vercel-sandbox | platform | | ✓/$ | discovery-log | REVIEW |
 | qwen-code | platform | | ✓ | discovery-log | REVIEW |
 | gemini-cli | platform | | ✓ | discovery-log | REVIEW |
@@ -833,6 +835,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Claude-AD | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pr-review-toolkit | plugin | | ✓ | KEEP | MEASURED |
 | security-guidance | plugin | | ✓ | ADOPT | MEASURED |
+| erl-zen | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | shadcn/improve | tool | | ✓ | discovery-log | REVIEW |
 | SkillSpector | tool | | ✓ | CONDITIONAL | MEASURED |
 | vetted | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1624,9 +1627,9 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 142 | 42 | 6 | 30% |
-| Implement | 462 | 131 | 4 | 28% |
+| Implement | 464 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 210 | 41 | 3 | 20% |
+| Review | 211 | 41 | 3 | 19% |
 | Ship | 8 | 1 | 1 | 12% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
@@ -1635,4 +1638,4 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1539** | **402** | **34** | **26%** |
+| **Total** | **1542** | **402** | **34** | **26%** |
