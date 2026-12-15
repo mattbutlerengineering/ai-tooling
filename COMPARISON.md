@@ -67,7 +67,7 @@ All 1544 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ccpm | skill | | ✓ | discovery-log | REVIEW |
 | roost | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | featherspec | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| OpenSpec | framework | | ✓ | discovery-log | MEASURED |
+| OpenSpec | framework | | ✓ | CONDITIONAL | MEASURED |
 | BMAD-METHOD | framework | | ✓ | SKIP | REVIEW |
 | 8090 Software Factory | platform | ✓ | | DEFER | REVIEW |
 | software-factory-plugin | plugin | | ✓ | CONDITIONAL | MEASURED |
@@ -1628,7 +1628,7 @@ All 1544 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 142 | 42 | 6 | 30% |
+| Plan | 142 | 43 | 6 | 30% |
 | Implement | 465 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
 | Review | 211 | 42 | 3 | 20% |
@@ -1640,4 +1640,4 @@ All 1544 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1544** | **405** | **34** | **26%** |
+| **Total** | **1544** | **406** | **34** | **26%** |
