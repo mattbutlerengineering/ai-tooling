@@ -1281,7 +1281,7 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
-| agentmemory | tool | | ✓ | discovery-log | MEASURED |
+| agentmemory | tool | | ✓ | CONDITIONAL | MEASURED |
 | open-index | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kaas | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | PageIndex | tool | ✓ | ✓/$ | discovery-log | REVIEW |
@@ -1631,8 +1631,8 @@ All 1539 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 143 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
-| Memory & Context | 126 | 38 | 2 | 30% |
+| Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1539** | **402** | **34** | **26%** |
+| **Total** | **1539** | **403** | **34** | **26%** |
