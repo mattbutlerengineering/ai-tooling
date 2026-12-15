@@ -3,7 +3,7 @@
 **Repo:** [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk)
 **Stars:** 6,292 | **Last updated:** 2026-08-05 | **License:** NOASSERTION <!-- repo-metadata.json reads NOASSERTION; the repo's root LICENSE file is a dual MIT / Apache-2.0 grant, and Cargo.toml reads `MIT OR Apache-2.0`. The earlier "proprietary" header was wrong. -->
 **Last verified:** 2026-10-16
-**Last triaged:** 2026-10-16  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: proposed -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -36,6 +36,8 @@ S3 git worktree remove <dirty>       -> "contains modified or untracked files, u
    git branch -d <unmerged>          -> "not fully merged", exit=1
 S5 wt remove d2 -f (dirty)           -> removed with --force, exit=0
 ```
+
+**Proposal status.** A routine proposed this verdict on 2026-12-15 from the measured run above; merging the recommendation PR is the human approval.
 
 ## Test design
 
@@ -74,7 +76,7 @@ S5 wt remove d2 -f (dirty)           -> removed with --force, exit=0
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — ran clean 3/3 on a disclosed worktree-lifecycle fixture at half the commands of raw git, with a working dirty-worktree guard and a permissive MIT / Apache-2.0 license; would read ADOPT or CONDITIONAL (adopt-if: running 3+ parallel agent sessions) on human confirmation, which should also test live concurrent agent sessions and hooks.
+**CONDITIONAL** — ran clean 3/3 on a disclosed worktree-lifecycle fixture at half the commands of raw git, with a working dirty-worktree guard, under a permissive dual MIT / Apache-2.0 license (GitHub reports NOASSERTION; the root LICENSE is the dual grant). adopt-if: you run 3+ parallel agent sessions. Not ADOPT: live concurrent agent sessions and hooks were not exercised, and a human should confirm those. Fills the thin Ship stage; replaces raw `git worktree` usage, no STACK pick.
 
 ## Triage note
 
