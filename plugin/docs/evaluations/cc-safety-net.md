@@ -3,7 +3,7 @@
 **Repo:** [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net)
 **Stars:** 1,469 | **Last updated:** 2026-08-05 | **License:** MIT
 **Last verified:** 2026-12-10
-**Last triaged:** 2026-12-10  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: proposed -->
 **Evidence:** MEASURED
 **Dev loop stage:** Implement / Ship (runtime guardrail, not post-hoc Review)
 **Layer:** Infrastructure
@@ -95,6 +95,8 @@ cc-safety-net paranoid blocked destructive 26 / 32 ; blocked safe (false positiv
 hook latency ms median 65 min 53 max 79
 ```
 
+**Proposal status.** A routine proposed this verdict on 2026-12-15 from the measured run above; merging the recommendation PR is the human approval.
+
 ## Test design
 
 - **Task/corpus:** 56 hand-written Bash commands (32 destructive git/filesystem commands including 12 obfuscated forms — wrapper shells, `eval`, `env`, absolute git path, `-C`, pipe-to-shell, python one-liner, base64 payload, git alias, command substitution — and 24 look-alike safe commands, including ones that merely *mention* `git reset --hard` or `rm -rf` in a string). Ground truth is mechanical: the command is run unguarded in the fixture and the five valuables are checked.
@@ -139,7 +141,7 @@ Hook latency: median 65 ms, min 53, max 79 over 20 calls of `git status` (one No
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — a measured run (24/32 destructive blocked, 0/24 false positives, ~65 ms per call, vs 8/32 and 4/24 for a prefix-deny emulation) supports a CONDITIONAL on human confirmation: adopt-if you want a pre-execution guard against destructive git/filesystem commands beyond wildcard deny rules, and accept that cwd-scoped `rm` and `truncate` pass at default level. A human should also confirm the margin against Claude Code's real built-in classifier before choosing ADOPT.
+**CONDITIONAL** — a measured run (24/32 destructive blocked, 0/24 false positives, ~65 ms per call, vs 8/32 and 4/24 for a prefix-deny emulation) shows a real margin over wildcard deny rules. adopt-if: you want a pre-execution guard against destructive git/filesystem commands beyond wildcard deny rules and accept that cwd-scoped `rm` and `truncate` pass at default level. Not ADOPT because the baseline was an emulation of Claude Code's classifier, not the classifier itself; a human should confirm that margin first. Complements agentlint (broad) and hol-guard (install vetting); replaces nothing in STACK.
 
 **Differentiation from overlaps.** **agentlint** is the broad runtime guardrail (77 rules: secrets, exfiltration, supply chain); cc-safety-net is the narrow, deep git/filesystem guard. **hol-guard** vets extensions and installs at harness launch, one layer lower. They are complements; the closest substitute is Claude Code's own permission classifier.
 
