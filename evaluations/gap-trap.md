@@ -3,7 +3,7 @@
 **Repo:** [pliablepixels/gap-trap](https://github.com/pliablepixels/gap-trap)
 **Stars:** 23 | **Last updated:** 2026-09-14 (pushed) | **License:** MIT
 **Last verified:** 2026-09-14
-**Last triaged:** 2026-09-14  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-15  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 
@@ -26,6 +26,9 @@ We did **not** install or run this tool. This evaluation is source-grounded only
 ## Triage note
 
 P2 challenger: cites `stryker-js` (a STACK pick, mutation testing for JS/TS) in Overlaps. gap-trap bundles mutation testing inside a broader rules-and-gates framework (TDD gates, CI/CD checks) rather than being a single-purpose mutation-testing tool, so the overlap is partial, not a clean redundancy — left at discovery-log rather than SKIPped as "redundant with stryker-js". Deserves a real eval to see whether the bundled gates add value beyond stryker-js + tdd-guard already in STACK.
+
+**Re-triaged 2026-12-15 by the P2 challenger band (5-oldest-untriaged pass):** no change — the
+overlap with `stryker-js` is still partial rather than a clean redundancy; left at `discovery-log`.
 
 ## Catalog entry
 
