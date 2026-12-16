@@ -20,7 +20,48 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-14 (two new entries this pass — see below). `arxiv.org`,
+**Last verified:** 2026-12-16 (one new entry this pass — see below). `youtube.com`, `arxiv.org`,
+`api.github.com`, and `newsletter.pragmaticengineer.com` were all reachable via direct fetch this
+pass; `yt-dlp` ran real `ytsearch6`/`ytsearch8` queries across all eight of this sweep's scoped
+topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven development, context
+engineering, harness engineering, comprehension debt, levels of autonomy) and returned real, titled
+results; no per-video caption fetch was attempted this pass, since every candidate resolved from its
+own page or paper rather than needing a transcript. `github.com`'s git HTTPS endpoint was reachable,
+so `awslabs/aidlc-workflows` was re-checked by cloning `main` read-only: HEAD moved to `717f2b7a`
+(2026-12-16, same-day, a `doctor` command bugfix), the newest tag is still a preview build
+(`v2.12.1-preview.20261215.1`, no stable release past the one noted 2026-12-14), and
+[`04-phases-and-stages.md`](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md)
+still opens on the identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps,
+*"The AI-DLC lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to
+that file this pass.
+
+Several near-misses were checked and declined. A Tech Lead Journal interview with Margaret-Anne
+Storey on "triple debt" and a YC Root Access context-engineering talk (actually Dex Horthy, credited
+generically on the listing) both surfaced on this pass's searches but are re-treatments of primary
+sources already on this page — the Storey arXiv paper (2603.22106) and Horthy's HumanLayer/Factory
+talks above — not re-added. PostHog's "Can software factories actually work?" (Jina Yoon, read
+directly) argues a dark factory stops looking reckless once "deciding what to build" is cleanly split
+from "building it," but it is from 2026-08-11, four months outside this sweep's window, and restates
+the Horthy rebuttal already covered rather than adding a new claim. Two arXiv papers from this
+exact week were read and weighed against each other: ["Trustworthiness of Coding Agents: A Software
+Development Lifecycle-Oriented Survey"](https://arxiv.org/abs/2612.11858) (Wang et al., v1
+2026-12-07) synthesizes 344 primary studies by dev-loop stage and trustworthiness property, directly
+on this page's own stage-mapping interest, but it coins no named framework of its own and reports no
+new primary measurement — the same synthesis-without-primary-data call already made against the
+Northeastern University survey and Bhati's first reading, declined on that basis; and ["Toward
+Information-Aware and Verifiable Agentic Systems for Software Engineering"](https://arxiv.org/abs/2612.03971)
+(Apostolou, Holmström Olsson, Bosch, 2026-12-02) is an early-stage PhD research plan — a completed
+literature review plus interviews establishing a research agenda, with the actual case study and its
+verification methods explicitly described as "ongoing" and "planned" — declined for the same
+no-completed-measurement reason as the Hedwig and "AI Codebase Maturity Model" papers already
+declined elsewhere on this page. AWS's Strands team open-sourced **Strands Factory**, a reference
+architecture for running a software factory on the Strands Harness/AgentCore (InfoQ, 2026-12-02) —
+plausibly catalog-worthy as an installable artifact, named here rather than added for the discovery
+lane to pick up, the same split already used for Project C2 and `attractor` above. The one addition
+below is the sharpest kind of counter-evidence this sweep is scoped to find, measured the same week
+it was submitted.
+
+The page was previously verified 2026-12-14 (two new entries that pass — see below). `arxiv.org`,
 `newsletter.pragmaticengineer.com`, and `github.com` were all reachable via direct fetch this pass;
 `yt-dlp` (freshly installed, v2026.12.12) ran real `ytsearch6` queries across eight of this sweep's
 scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven development,
@@ -3196,6 +3237,33 @@ targeted automation to specific loops instead — closer in spirit to this repo'
 eval-before-ADOPT posture than the framing it criticizes, but cited here only as a direction, not a
 verbatim claim. Counter-evidence to the "software factory" framing's novelty specifically, in the
 confirmed half; the unconfirmed half is noted rather than quoted.
+
+### [Coding Agents (Don't) Adhere to Process Requirements](https://arxiv.org/abs/2612.12229) — Zipeng Ling, Dayi Lin, Prachi Patel, Summer Davies, Sarah Payne, Judge Hiciano, Gemma Garriga, Zhou Yang (arXiv, 2026-12-08)
+Surfaced on this pass's spec-driven-development and verification-bandwidth searches and read
+directly (abstract and full HTML). The paper asks a question upstream of "does the patch pass
+tests": does a coding agent actually follow the *process* its instructions specify — reproduce a bug
+before fixing it, re-check after repairing — rather than merely reach the right end state. The
+authors extract 771 process requirements from 51 instruction sources, including six skills from
+Superpowers (this repo's own GSD/ADOPT pick, shipped in the official Claude Code plugin marketplace)
+and SWE-bench Pro's own user instructions, with each extracted rule a verbatim span of its source
+text, verified by an LLM jury (Grok-4.7, Claude-Opus-5.5, GPT-6.2-Sol) against that source. They then
+run four models — GPT-5.6-Luna, Qwen-3.8-Flash, GLM-5.3-Flash, DeepSeek-V4.1-Flash; no Claude model
+is evaluated as the agent — with mini-SWE-agent across 100 SWE-bench Pro tasks, under the original
+requirements and under two mutations (deleting a requirement, reversing its semantics), graded by a
+separate LLM judge (Gemini-3.5-Flash) to avoid self-preference bias. Finding: even under the
+original, unmutated requirements, the four models follow only 38.4%–52.5% of the evaluated
+requirements on average — a gap a green test suite would not surface, since the paper's whole point
+is that checking a patch against tests doesn't establish process compliance. Deleting a requirement
+from the prompt lowers adherence to it but does not zero it (28.2%–42.4% remains, evidence some of
+the behavior comes from pretraining habit rather than the instruction); reversing a requirement
+lowers adherence to the new, reversed version rather than leaving it unchanged, showing the
+instruction is read rather than ignored outright. This is direct counter-evidence to the premise this
+repo's own stack leans on — that a documented process (a skill, a `CLAUDE.md`, a template) governs
+what a coding agent actually does, not merely what it is told to do — and a sharper, measured version
+of the audit-trail finding already on this page (Abdo & Brom's gated-workflow case study, above):
+there the self-judging orchestrator was the weak point; here the adherence gap is wide and present
+even when nothing in the loop is self-judging. Confirmed via direct fetch of the arXiv abstract and
+HTML pages.
 
 ---
 
