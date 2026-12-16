@@ -995,6 +995,7 @@ All 1551 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Infracost | tool | ✓ | ✓/$ | SKIP | SOURCE-ONLY |
 | langfuse | platform | | ✓ | discovery-log | RUN |
 | otelyssey | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| owlr-ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | opentelemetry-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ccusage | tool | | ✓ | ADOPT | MEASURED |
 | cache-maxxing | tool | | ✓ | SKIP | SOURCE-ONLY |
@@ -1030,7 +1031,6 @@ All 1551 tools from CATALOG.md with dev loop stage, automation capability, prici
 | officepals | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-board | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-files-pane | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| owlr-ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | whatsmyagentdoing | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | cross-code-organizer | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-monitor | tool | ✓ | ✓ | CONDITIONAL | REVIEW |

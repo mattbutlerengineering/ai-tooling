@@ -4,25 +4,27 @@
 **Stars:** 668 | **Last updated:** 2026-12-16 (pushed) | **License:** MIT
 **Last verified:** 2026-12-16
 **Last triaged:** 2026-12-16  <!-- triaged: bulk -->
-**Dev loop stage:** Outer Loop
-**Layer:** Tooling
+**Dev loop stage:** Review (watching what an agent edited)
+**Layer:** Tooling (VS Code extension)
 
 ---
 
 ## What it does
 
-Watches Claude Code and Codex edit a project live inside VS Code, replaying every edit as it happens and grouping the edits one cluster per prompt, so a developer can see what an agent just touched without switching to its own terminal.
+Watch Claude Code and Codex edit your code live in VS Code: every edit replayed, one group per prompt.
 
 ## How we tested it
 
 **Evidence:** SOURCE-ONLY
 
-We did **not** install or run this tool. This evaluation is source-grounded only: the
-repo's description and search metadata (GitHub search API). Sufficient to place it
-against catalogued session-visibility peers, not to confirm its behaviour.
+We did **not** install or run this tool. This evaluation is source-grounded only: search-result metadata (the repo's own description, stars, license) because direct repo reads were 403 from the discovery sandbox. It places the lead and offers no ADOPT.
 
-## Verdict
+## Triage note
 
-**discovery-log — tentative read** — not exercised; overlaps catalogued live-session-visibility tools (claude-files-pane, lot-map, agentplay), differentiator is VS Code-native replay grouped by prompt.
+Left at `discovery-log`: new this pass, created 2026-12-07 and pushed the day it was found. Too young to judge, and not a mechanical SKIP. Left for the P0/eval-runner lane.
 
-_Triaged 2026-12-16 by the daily discovery pass. Left at `discovery-log`: its closest peers are themselves un-adopted leads, not a STACK incumbent, so there is no redundancy call to make — it needs a hands-on eval before any verdict._
+## Catalog entry
+
+| Name | Type | One-liner | Problem it solves | Overlaps with |
+|------|------|-----------|-------------------|---------------|
+| [owlr-ai](https://github.com/JJordan0C/owlr-ai) | tool | Replays Claude Code and Codex edits live in VS Code, one group per prompt | Hard to follow what an agent changed, and why, while it works | abtop, otelyssey, claude-code-ui |
