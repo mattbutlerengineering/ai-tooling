@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1544 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1545 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -989,6 +989,7 @@ All 1544 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Infracost | tool | ✓ | ✓/$ | SKIP | SOURCE-ONLY |
 | langfuse | platform | | ✓ | discovery-log | RUN |
 | otelyssey | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| owlr-ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | opentelemetry-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ccusage | tool | | ✓ | ADOPT | MEASURED |
 | cache-maxxing | tool | | ✓ | SKIP | SOURCE-ONLY |
@@ -1634,10 +1635,10 @@ All 1544 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Review | 211 | 42 | 3 | 20% |
 | Ship | 8 | 2 | 1 | 25% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 144 | 24 | 2 | 17% |
+| Outer Loop | 145 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1544** | **406** | **34** | **26%** |
+| **Total** | **1545** | **406** | **34** | **26%** |
