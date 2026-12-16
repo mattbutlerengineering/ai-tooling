@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1545 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1551 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -110,6 +110,7 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Vesalius | tool | ✓ | | SKIP | SOURCE-ONLY |
 | floorplan | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | stack-diagram | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| noda | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | mycel | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | Interactive-Map-Builder | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fpga-project-analyzer | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -183,6 +184,7 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | succubus | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | fleetpost | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | geckobox | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| team-machine | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agora-mesh | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-link | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | reason-network | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -270,6 +272,7 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | cross-harness | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Parallax | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | poo | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| xq | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | fullstop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | walle | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | overseer | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -754,6 +757,8 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | BriefCheck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | forgescope | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kerpeten | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| OmniAgent | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| owlgate | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | xrad-agent | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | arnold | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | git-cowork | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -936,6 +941,7 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | shipstores | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | worktrunk | tool | | $ | CONDITIONAL | MEASURED |
 | gitai | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| git-mq | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | diffinery | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | no-negative-echo | skill | | ✓ | discovery-log | SOURCE-ONLY |
 
@@ -1629,11 +1635,11 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 142 | 43 | 6 | 30% |
-| Implement | 465 | 131 | 4 | 28% |
+| Plan | 143 | 43 | 6 | 30% |
+| Implement | 467 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 211 | 42 | 3 | 20% |
-| Ship | 8 | 2 | 1 | 25% |
+| Review | 213 | 42 | 3 | 20% |
+| Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 145 | 24 | 2 | 17% |
 | Skills & Plugins | 172 | 50 | 4 | 29% |
@@ -1641,4 +1647,4 @@ All 1545 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1545** | **406** | **34** | **26%** |
+| **Total** | **1551** | **406** | **34** | **26%** |
