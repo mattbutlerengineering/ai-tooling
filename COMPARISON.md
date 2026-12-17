@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1551 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1554 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -242,6 +242,8 @@ All 1551 tools from CATALOG.md with dev loop stage, automation capability, prici
 | KLIDE | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | mast | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-kanban | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| satellites | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| zack | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kanzo | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | clara | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | orca | platform | ✓ | ✓ | discovery-log | RUN |
@@ -1202,6 +1204,7 @@ All 1551 tools from CATALOG.md with dev loop stage, automation capability, prici
 | slidev | skill | | ✓ | discovery-log | REVIEW |
 | powerpoint | skill | | ✓ | SKIP | REVIEW |
 | openskills | tool | | ✓ | discovery-log | REVIEW |
+| Flint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | vercel-labs/skills | tool | | ✓ | discovery-log | REVIEW |
 | plugin-dev | plugin | | ✓ | SKIP | REVIEW |
 | pm-skills | skill | | ✓ | discovery-log | REVIEW |
@@ -1636,15 +1639,15 @@ All 1551 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 143 | 43 | 6 | 30% |
-| Implement | 467 | 131 | 4 | 28% |
+| Implement | 469 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
 | Review | 213 | 42 | 3 | 20% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 145 | 24 | 2 | 17% |
-| Skills & Plugins | 172 | 50 | 4 | 29% |
+| Skills & Plugins | 173 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1551** | **406** | **34** | **26%** |
+| **Total** | **1554** | **406** | **34** | **26%** |
