@@ -981,7 +981,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | rimz | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | dev3000 | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | debroid | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| roundtable | tool | ✓ | ✓ | discovery-log | MEASURED |
+| roundtable | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
 | ai-terrarium | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | zoetrope | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-agent-flow | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1644,10 +1644,10 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Review | 213 | 42 | 3 | 20% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 145 | 24 | 2 | 17% |
+| Outer Loop | 145 | 25 | 2 | 17% |
 | Skills & Plugins | 173 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1554** | **406** | **34** | **26%** |
+| **Total** | **1554** | **407** | **34** | **26%** |
