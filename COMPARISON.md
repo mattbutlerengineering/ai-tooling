@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1558 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1563 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -36,6 +36,7 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gentleman-book-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | git-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | GSD (Get Shit Done) | framework | | ✓ | KEEP | MEASURED |
+| project-blueprint | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | system-design-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | greenlight | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | jaekit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -624,6 +625,7 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vibe-wise | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | tasktrooper | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | evocrew | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| 24-billys | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | git-coworktree | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | clove | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fireworks-branch-killer | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -761,6 +763,7 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 | forgescope | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ecu | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kerpeten | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| quoc-studio | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | OmniAgent | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | owlgate | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | xrad-agent | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -815,6 +818,7 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 | no-honest-caveat | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-delivery-gates | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | repro-lens | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| tokendiet (Andrea010725) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | gap-trap | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-quality | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | p25-verify | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1444,6 +1448,7 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 | unity-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | oh-my-android | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | trail | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| embody | MCP server | ✓ | | discovery-log | SOURCE-ONLY |
 | codebase-memory-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | fastapi_mcp | framework | | ✓ | discovery-log | REVIEW |
 | nestjs/mcp | framework | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1642,16 +1647,16 @@ All 1558 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 143 | 43 | 6 | 30% |
-| Implement | 470 | 131 | 4 | 28% |
+| Plan | 144 | 43 | 6 | 30% |
+| Implement | 471 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 215 | 42 | 3 | 20% |
+| Review | 217 | 42 | 3 | 19% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 145 | 24 | 2 | 17% |
 | Skills & Plugins | 174 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
-| MCP Servers | 86 | 19 | 2 | 22% |
+| MCP Servers | 87 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1558** | **406** | **34** | **26%** |
+| **Total** | **1563** | **406** | **34** | **26%** |
