@@ -20,7 +20,41 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-16 (one new entry this pass — see below). `youtube.com`, `arxiv.org`,
+**Last verified:** 2026-12-18 (two new entries this pass — see below). `arxiv.org` and `github.com`
+were reachable via direct fetch this pass; `yt-dlp` ran real `ytsearch6`/`ytsearch8` flat-playlist
+queries across this sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC,
+context/harness engineering, spec-driven development, levels of autonomy/verification bandwidth,
+comprehension debt) and returned real, titled, dated results, but the one per-video fetch this pass
+tried (`17-YSUHo6Lk`, below) hit YouTube's bot-detection wall ("Sign in to confirm you're not a
+bot") on both a direct webpage fetch and a caption pull, continuing the run every pass has hit since
+2026-10-07 — so that entry's content is cross-checked across independently-worded write-ups rather
+than read from a transcript, the same standard this page applies whenever the wall blocks a lead.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved to `293da49` (2026-12-18, same-day, a `teams` command fix unrelated to
+the methodology), the newest tag is still a preview build, no stable release past the one already
+noted, and `docs/guide/04-phases-and-stages.md` still opens on the identical sentence
+[`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps, *"The AI-DLC lifecycle is organized
+into 5 phases containing 33 stages,"* so nothing was added to that file this pass.
+
+Several near-misses were checked and declined. The New Stack's autonomy-levels piece and the Storey
+"triple debt" Tech Lead Journal interview both resurfaced again on this pass's searches and were
+already checked and declined by the 2026-12-11 and 2026-12-16 passes respectively — not
+re-litigated. MIT Technology Review's "Why dim software factories are the way forward" (Tariq
+Shaukat, 2026-12-11) proposes a middle "dim factory" term between Osmani's dark/light framing
+already on this page — but republished copies of the piece carry the disclosure *"This content was
+produced by Sonar. It was not written by MIT Technology Review's editorial staff"*, and Shaukat is
+Sonar's CEO pitching Sonar's own code-quality product; declined on the same sponsored/vendor-claim
+grounds this page already applies to 8090's and Cognition's self-reported numbers, not cited as
+independent reporting. `ai-boost/awesome-harness-engineering`, a curated tool/pattern list surfaced
+on the harness-engineering search, looks catalog-worthy as a reference artifact rather than a
+methodology claim — named here for the discovery lane to pick up, the same split used for
+`varun1505/awesome-software-factories` above. Two genuine finds earned a place: a long-chased
+YouTube lead this page has declined five times since 2026-08-24 because every write-up sat on an
+unreachable domain, finally resolved via a real flat-playlist search; and an arXiv industrial
+experience report measuring the opposite side of the trade this page's most recent entry (Ling et
+al., immediately above) argues against. See the dated entries below.
+
+The page was previously verified 2026-12-16 (one new entry that pass — see below). `youtube.com`, `arxiv.org`,
 `api.github.com`, and `newsletter.pragmaticengineer.com` were all reachable via direct fetch this
 pass; `yt-dlp` ran real `ytsearch6`/`ytsearch8` queries across all eight of this sweep's scoped
 topics (software factories dark/lit, agentic SDLC, AWS AI-DLC, spec-driven development, context
@@ -1541,6 +1575,7 @@ DeepMind, Cursor, Cognition, and more. Among the best for applied AI engineering
 - [Building your own software factory — Eric Zakariasson, Cursor](https://www.youtube.com/watch?v=rnDm57Py54A) — the levels-of-autonomy ladder, and the primitives/guardrails/enablers/environment checklist for building one on a team
 - [Harness Engineering is not Enough: Why Software Factories Fail — Dex Horthy, HumanLayer](https://www.youtube.com/watch?v=Ib5GBkD555M) — counter-evidence to the dark-factory pitch, from someone who ran one: Horthy (HumanLayer's founder) describes a "lights-off" factory he ran roughly July–November 2025 where agents wrote, reviewed, and merged code with no human reading any of it; within a few months a single bug took weeks of human debugging to trace through code nobody had ever read, and the project was shut down and rebuilt. His stated reason coding agents degrade a codebase this way: they're rewarded for passing tests, not for preserving design quality, and maintainability has no fast oracle a training loop can reward. The prescription is the opposite of dark-factory: keep humans reading code, and move planning/architecture review earlier rather than eliminating oversight at the end.
 - [12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory](https://www.youtube.com/watch?v=-NFMsM2y0Vk) — a follow-up to the talk above, given after Factory's 2026-11-04 acquisition of HumanLayer and tied to the ["No AI Slop" manifesto](https://www.slopmanifesto.com/) below. Opens by walking back his own earlier title — per a third-party transcript-summary tool (usetranscribe.io; this pass's sandbox could not reach YouTube directly, see the top-of-page note), he says "why software factories fail… wasn't quite correct… I actually love software factories" — reframing the prior talk as naming *practices* that cause failure, not an argument against the model itself. Introduces **Slop Code Bench**, a University of Wisconsin-lab benchmark that scores a model on evolving one codebase across checkpoints (cyclomatic complexity, lines per symbol, high-complexity-function share, ~200 custom rules) rather than solving one-off problems; current frontier models reportedly score around 16%, called "very unsaturated." Names **back pressure** — review, testing, CI — as the loop that must close against whatever opens work, arguing "unattended models don't do a great job of maintaining and improving codebase quality over time" without it — this page's verification-bandwidth cluster's argument from a benchmark angle instead of a postmortem. Treat the specific numbers above as reported-once-removed rather than source-confirmed until a direct transcript read is possible.
+- [Agentic SDLC at Uber — Building Blocks for Uber's Software Factory — Uday Kiran Medisetty & Adam Huda, Uber](https://www.youtube.com/watch?v=17-YSUHo6Lk) — a lead this page has chased and declined five times since 2026-08-24 because every write-up detailed enough to cite sat on a domain the sandbox couldn't reach (see the 2026-08-24/26/28/31 and 2026-10-02 notes above); resolved this pass via a real `yt-dlp` flat-playlist search that returned the title, channel, duration (18:26), and view count directly, though the per-video fetch and caption pull both still hit the bot-detection wall, so the content below is cross-checked across independently-worded write-ups rather than a transcript read. Medisetty walks through six building blocks — a model gateway, MCP infrastructure, a skills marketplace, a knowledge graph, and developer environments — and Huda combines them into one end-to-end feature walkthrough. Uber's own figures quoted alongside the talk (over 70% of PRs involve an agent, ~15% merge fully autonomously, 99% of engineers use AI monthly) are self-reported by the team presenting its own system, not independently audited — the same caveat this page already applies to Cognition's and 8090's numbers — and ai.engineer's own talk listing discloses the building blocks are "at different stages of maturity," i.e. a developing system rather than a uniformly deployed one.
 
 ### [Arize AI](https://www.youtube.com/@arizeai)
 The Observe conference channel — AI observability and evaluation talks, with the
@@ -3264,6 +3299,28 @@ of the audit-trail finding already on this page (Abdo & Brom's gated-workflow ca
 there the self-judging orchestrator was the weak point; here the adherence gap is wide and present
 even when nothing in the loop is self-judging. Confirmed via direct fetch of the arXiv abstract and
 HTML pages.
+
+### [Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market](https://arxiv.org/abs/2612.15607) — Remo H. Jansen, Sarah Kellerman, Barry Owens, Anthony Siggers, Kiara McFadden (arXiv, 2026-12-09)
+Surfaced on this pass's agentic-SDLC search and read directly (abstract page). Reports on Broker
+WorkBench, a specialty-insurance placement platform, whose team moved from a Scrum-based,
+estimation-driven process to a continuous, agent-assisted one built on four practices: role-
+specialised agents that retired the ceremonies they made redundant; an "executable discovery"
+pipeline where domain experts build disposable prototypes that agents turn directly into
+behaviour-focused backlog items (skipping the estimation step, since building a prototype became
+cheaper than estimating one); continuous pull-based flow and outcome tracking in place of sprint
+planning; and a verification-centric quality model — machine-checkable constraints (types, schemas,
+a rules engine, tests) plus layered human-and-agent review — standing in for ceremony as a proxy for
+low-bandwidth communication. Measured against the project's original Scrum plan, the team shipped
+about twelve months early at roughly 60% of the cost of the larger team it replaced. The authors are
+explicit about what this is and isn't: the abstract frames the result as "single-case, uncontrolled
+observations" with its own threats-to-validity section, not a controlled study, and the "transferable
+lessons" framing is not itself backed by evidence of transfer beyond this one project — the same
+single-case disclosure standard this page already holds Horthy's HumanLayer postmortem and the
+Nisi/WorkOS talk to. Worth reading in tension with the Ling et al. process-adherence paper
+immediately above: that paper's counter-evidence is that agents don't reliably follow a documented
+process once it's merely written down, while this team's bet is the opposite one — replace the
+written process with machine-checkable constraints an agent can't silently skip, rather than trust an
+agent to follow a human-authored ceremony. Confirmed via direct fetch of the arXiv abstract page.
 
 ---
 
