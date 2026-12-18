@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 1157 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
+The 1159 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 131 distinct values across these 1157 leads (488 have zero overlap pressure; largest tie: 113) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 125 distinct values across these 1159 leads (489 have zero overlap pressure; largest tie: 114) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -11,7 +11,7 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 0 | repoint the link to a successor, or SKIP "archived, no successor" |
 | **P2 challenger** | overlaps a tool already in STACK | 336 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 790 | leave; stamp `**Last triaged:**` only |
+| **P3 backlog** | everything else | 792 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 6 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -64,23 +64,23 @@ _Listing 12 of 336 — rerun `python3 triage.py` and read the source for the tai
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
 | supermemory | Memory & Context | 34.9 | challenges claude-mem · pressure 13, gap 6.9 | `/triage-lead supermemory` |
-| foreman (ilkemerol) | Implement | 33.2 | challenges claude-squad · pressure 13, gap 7.2 | `/triage-lead foreman (ilkemerol)` |
-| Foreman | Plan | 33.0 | challenges GSD · pressure 13, gap 7.0 | `/triage-lead Foreman` |
 | claude-super-sidebar | Outer Loop | 32.3 | challenges abtop · pressure 12, gap 8.3 | `/triage-lead claude-super-sidebar` |
 | skill-scanner | Review | 32.1 | challenges SkillSpector · pressure 12, gap 8.1 | `/triage-lead skill-scanner` |
+| foreman (ilkemerol) | Implement | 31.2 | challenges claude-squad · pressure 12, gap 7.2 | `/triage-lead foreman (ilkemerol)` |
 | openskills | Skills & Plugins | 31.1 | challenges skill-creator · pressure 11, gap 7.1 | `/triage-lead openskills` |
+| Foreman | Plan | 31.0 | challenges GSD · pressure 12, gap 7.0 | `/triage-lead Foreman` |
 | ownmem | Memory & Context | 30.9 | challenges claude-mem · pressure 12, gap 6.9 | `/triage-lead ownmem` |
 | roundtable | Outer Loop | 30.3 | challenges abtop · pressure 11, gap 8.3 | `/triage-lead roundtable` |
-| gap-trap | Review | 30.1 | challenges stryker-js · pressure 11, gap 8.1 | `/triage-lead gap-trap` |
 | agnix | Review | 30.1 | challenges SkillSpector · pressure 10, gap 8.1 | `/triage-lead agnix` |
 | mcp-context-forge | MCP Servers | 29.8 | challenges fastmcp · pressure 10, gap 7.8 | `/triage-lead mcp-context-forge` |
 | agentshield | Review | 28.1 | challenges SkillSpector · pressure 10, gap 8.1 | `/triage-lead agentshield` |
+| gap-trap | Review | 28.1 | challenges stryker-js · pressure 10, gap 8.1 | `/triage-lead gap-trap` |
 
-## P3 backlog — 790 leads
+## P3 backlog — 792 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 790 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 792 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|

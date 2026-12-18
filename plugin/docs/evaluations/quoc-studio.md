@@ -4,31 +4,32 @@
 **Stars:** 40 | **Last updated:** 2026-12-18 (pushed) | **License:** MIT
 **Last verified:** 2026-12-18
 **Last triaged:** 2026-12-18  <!-- triaged: bulk -->
-**Dev loop stage:** Review
+**Dev loop stage:** Skills & Plugins
 **Layer:** Tooling
 
 ---
 
 ## What it does
 
-Skills for Claude Code, Codex, and OpenCode that make an agent test and review its own
-work before handing it to the user, instead of surfacing unreviewed output.
+A set of 48 agent skills (build, fix, plan, code review, debugging, security checks, UI design, docs) for Claude Code, Codex and OpenCode, framed as making the AI test and review its own code before merge. Installed via `claude plugin marketplace add` / `claude plugin install`, or `npx skills@latest add`. The README is promotional and its benchmark table cites a single run on a demo app.
 
 ## How we tested it
 
 **Evidence:** SOURCE-ONLY
 
-We did **not** install or run this tool. This evaluation is source-grounded only: repo
-metadata plus the CATALOG "Overlaps with" cell. That is sufficient for a SKIP that
-turns on *redundancy with a catalogued incumbent*, not on the tool's behaviour — a
-question the overlap answers directly. It would not support an ADOPT, and this eval
-offers none.
+We did **not** install or run this tool. This evaluation is source-grounded only: the
+repo's description, license and star metadata from the GitHub search API and a README
+read. Sufficient to place it against catalogued peers, not to confirm any claim it makes.
 
 ## Verdict
 
-**SKIP** — redundant with `code-review` (`anthropics/claude-plugins-official`), which
-already does confidence-scored, multi-agent self-review of agent-written code as the
-first-party, already-adopted plugin for this job; a second, less-differentiated tool
-for it earns nothing.
+**discovery-log — tentative read** — not exercised; overlaps `superpowers` (ADOPT) and `agent-skills`, broad skill packs; the single-run benchmark is not evidence.
 
-_Triaged 2026-12-18 by the P2 challenger band._
+_Triaged 2026-12-18 by the daily discovery pass. Left at `discovery-log`: no disqualifying
+license or archival signal, and no redundancy case strong enough to SKIP without a run._
+
+## Catalog entry
+
+| Name | Type | One-liner | Problem it solves | Overlaps with |
+|------|------|-----------|-------------------|---------------|
+| [quoc-studio](https://github.com/ducquocai/quoc-studio) | plugin | 48-skill pack (MIT) for Claude Code, Codex and OpenCode that has the agent test and review its own work before you merge | Agent output reaches review untested and unreviewed, so the human becomes the first verifier; want self-test and self-review skills built in | superpowers, agent-skills, mattpocock/skills |

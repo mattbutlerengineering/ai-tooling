@@ -11,25 +11,25 @@
 
 ## What it does
 
-Portable Agent Skill (`SKILL.md`, works across OpenCode/Claude Code/Codex/Cursor/
-Copilot) that generates a set of project documents before code is written — 14 docs,
-an `AGENTS.md`, a phased plan, and security gates.
+A portable Agent Skill (single SKILL.md) for OpenCode, Claude Code, Codex, Cursor and Copilot that generates 14 project documents, an AGENTS.md, a 21-document agent pack and a phased execution plan with security gates before any code is written. Installed by cloning into the harness skills folder; needs only bash and perl.
 
 ## How we tested it
 
 **Evidence:** SOURCE-ONLY
 
-We did **not** install or run this tool. This evaluation is source-grounded only: repo
-metadata plus the CATALOG "Overlaps with" cell.
+We did **not** install or run this tool. This evaluation is source-grounded only: the
+repo's description, license and star metadata from the GitHub search API and a README
+read. Sufficient to place it against catalogued peers, not to confirm any claim it makes.
 
-## Triage note
+## Verdict
 
-Cited as challenging `GSD` on overlap pressure, but the two operate at different
-granularity: GSD is a whole Discuss→Plan→Execute→Verify→Ship loop framework with
-subagents and durable state, while project-blueprint is a narrower doc/spec/security-
-gate generator for the Plan stage specifically, cross-harness (5 agents) rather than
-Claude-Code-only. That's differentiated enough to deserve a real hands-on eval rather
-than a mechanical "redundant" SKIP — left at `discovery-log` for the P0/eval-runner
-lane.
+**discovery-log — tentative read** — not exercised; overlaps `spec-kit` and `GSD`, the incumbent Plan-stage spec-driven tools (GSD is a STACK pick); a redundancy call needs a side-by-side run.
 
-_Triaged 2026-12-18 by the P2 challenger band._
+_Triaged 2026-12-18 by the daily discovery pass. Left at `discovery-log`: no disqualifying
+license or archival signal, and no redundancy case strong enough to SKIP without a run._
+
+## Catalog entry
+
+| Name | Type | One-liner | Problem it solves | Overlaps with |
+|------|------|-----------|-------------------|---------------|
+| [project-blueprint](https://github.com/ZeeMaicee/project-blueprint) | skill | Portable SKILL.md (MIT) that turns an idea or codebase into 14 project docs, AGENTS.md, a phased plan and security gates before code is written | Agents start coding from a vague idea with no spec, plan or security gates; want a documented plan generated first | spec-kit, BMAD-METHOD, GSD (Get Shit Done) |
