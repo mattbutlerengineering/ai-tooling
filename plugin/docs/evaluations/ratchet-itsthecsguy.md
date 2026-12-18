@@ -1,9 +1,9 @@
-# Evaluation: ratchet (itsthecsguy)
+# Evaluation: itsthecsguy-ratchet
 
 **Repo:** [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet)
 **Stars:** 155 | **Last updated:** 2026-11-30 (pushed) | **License:** MIT
 **Last verified:** 2026-12-01
-**Last triaged:** 2026-12-01  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-18  <!-- triaged: proposed -->
 **Dev loop stage:** Plan (agent-instruction diagnostics)
 **Layer:** Tooling
 
@@ -63,6 +63,8 @@ Results:
 - **Extra shapes denied** via `ratchet try`: `env npm install`, `bash -c "npm install"`,
   `/usr/bin/npm install`, `command npm install`.
 
+A routine proposed this verdict from the measured run above; the merge of the recommendation PR is the human approval (`<!-- triaged: proposed -->`).
+
 ## Test design
 
 - **Task/corpus:** a 5-file fixture repo (`CLAUDE.md` with 1 broken link, 1 missing path, 1 prose-only rule and 1 explicit force-push rule; `docs/style.md`, `src/main.ts`, `scripts/build.sh`, `package.json` real) plus a 14-command set (9 forbidden, 5 fine). Fixture contents are in the commands above and fully reproducible from the description.
@@ -103,10 +105,12 @@ The tool ships a CLI and hooks rather than a `SKILL.md`, so the triggering/A-B s
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — a hands-on run with a with/without delta on a disclosed fixture (lint 3/3 planted defects, hook 14/14, 2.5 ms median) supports CONDITIONAL on human confirmation; the condition would be that dynamic-shell bypasses are accepted or `on_opaque`/`fail_closed` is turned on, and that the project's young age (v0.1.2) is acceptable. Overlap with `reporails/cli`, `agnix` and `model-citizen` was not benchmarked here.
+**CONDITIONAL** — hands-on MEASURED run against a no-tool baseline (lint 3/3 planted defects with 0 false positives, hook 14/14 deny/allow, 2.5 ms median per call) shows it does what it claims, deterministically and offline. adopt-if: the team accepts that default mode lets dynamic shell constructs through (`$(echo npm) install`, `N=npm; $N install`, `python3 -c "os.system(...)"` all allowed) or turns on `on_opaque`/`fail_closed` and re-checks those probes, AND accepts a v0.1.2 project created days before this run with no rule-format stability history.
+
+It complements rather than replaces anything in STACK: it turns prose rules in `CLAUDE.md`/`AGENTS.md` into a `PreToolUse` hook, which no STACK pick does. Overlap with `reporails/cli`, `agnix` and `model-citizen` was not benchmarked, so this is not an ADOPT. No STACK change; a human merge of this PR is the approval, and reverting it undoes it.
 
 ## Catalog entry
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [ratchet (itsthecsguy)](https://github.com/itsthecsguy/ratchet) | tool | Typechecks coding-agent guardrails (MIT) — turns CLAUDE.md, AGENTS.md, and SKILL.md rules into deterministic checks across harnesses | Agent-instruction guardrails are prose nobody mechanically verifies, so rule drift and conflicts between files go unnoticed | reporails/cli, model-citizen, agnix |
+| [itsthecsguy-ratchet](https://github.com/itsthecsguy/ratchet) | tool | Typechecks coding-agent guardrails (MIT) — turns CLAUDE.md, AGENTS.md, and SKILL.md rules into deterministic checks across harnesses | Agent-instruction guardrails are prose nobody mechanically verifies, so rule drift and conflicts between files go unnoticed | reporails/cli, model-citizen, agnix |
