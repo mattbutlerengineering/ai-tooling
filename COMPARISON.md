@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1554 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1562 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -59,6 +59,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | waymark | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-modular | framework | | ✓ | SKIP | REVIEW |
 | spec-kit | framework | | ✓ | CONDITIONAL | RUN |
+| project-blueprint | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | Finn-loop | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pm-manager | skill | | ✓ | SKIP | SOURCE-ONLY |
 | claude-code-spec-workflow | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -309,6 +310,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | usagetrim | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codex-kit | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ohmyrust | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| rewrite-it-in-rust | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | HolyClaude | platform | ✓ | ✓ | discovery-log | REVIEW |
 | Nimbalyst | platform | | ✓ | SKIP | REVIEW |
 | agent-of-empires | tool | | ✓ | SKIP | REVIEW |
@@ -409,6 +411,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | smolagents | framework | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | dspy | framework | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | crewAI | framework | | ✓ | SKIP | REVIEW |
+| future-agi-omega | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | praisonai | framework | | ✓ | SKIP | SOURCE-ONLY |
 | KADATH | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | vercel-ai | framework | | ✓ | discovery-log | REVIEW |
@@ -545,6 +548,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | typesafe-computer-use | tool | ✓ | ✓/$ | discovery-log | SOURCE-ONLY |
 | LongHorizon-Harness | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | lcu | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| icode-dive | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | opensquilla | tool | | ✓ | SKIP | REVIEW |
 | architect-loop | skill |  | ✓ | CONDITIONAL | REVIEW |
 | adhd | skill |  | ✓ | CONDITIONAL | REVIEW |
@@ -758,6 +762,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vibe-preflight | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | BriefCheck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | forgescope | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| ecu | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kerpeten | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | OmniAgent | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | owlgate | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -857,6 +862,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-scan | tool | ✓ | ✓ | discovery-log | RUN |
 | redwitness | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | ARTEX-CC | platform | | ✓ | SKIP | SOURCE-ONLY |
+| loop (R3DRUN3) | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | bounty-guard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | VulnDog | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | geiger | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1133,6 +1139,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | bridge-anything | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | modern-react-guidance | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-skills | skill | | ✓ | ADOPT | REVIEW |
+| quoc-studio | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | coleam00/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | godmode | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | lochness | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1286,6 +1293,7 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 | engineering-skills (solidgate) | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | wondelai/skills | skill | | ✓ | SKIP | SOURCE-ONLY |
 | awesome-design-skills | reference | | ✓ | discovery-log | SOURCE-ONLY |
+| awesome-tested-design-skills | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | SkillCorpus | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | harness-ai-kit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | skillfid | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1638,16 +1646,16 @@ All 1554 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 143 | 43 | 6 | 30% |
-| Implement | 469 | 131 | 4 | 28% |
+| Plan | 144 | 43 | 6 | 30% |
+| Implement | 472 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 213 | 42 | 3 | 20% |
+| Review | 215 | 42 | 3 | 20% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 145 | 25 | 2 | 17% |
-| Skills & Plugins | 173 | 50 | 4 | 29% |
+| Skills & Plugins | 175 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 86 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1554** | **407** | **34** | **26%** |
+| **Total** | **1562** | **407** | **34** | **26%** |
