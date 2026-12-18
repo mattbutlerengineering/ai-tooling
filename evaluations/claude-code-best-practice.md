@@ -3,7 +3,7 @@
 **Repo:** [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 **Stars:** 58,305 | **Last updated:** 2026-06-19 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-18  <!-- triaged: bulk -->
 **Dev loop stage:** All (reference)
 **Layer:** Process
 
