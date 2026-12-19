@@ -3,7 +3,7 @@
 **Repo:** [Kostakurta8/roundtable](https://github.com/Kostakurta8/roundtable)
 **Stars:** 14 | **Last updated:** 2026-08-10 (pushed) | **License:** MIT
 **Last verified:** 2026-11-12
-**Last triaged:** 2026-11-25  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-17  <!-- triaged: proposed -->
 **Dev loop stage:** Outer Loop
 **Layer:** Tooling
 
@@ -18,7 +18,7 @@ session exactly and shows per-agent cost. Read-only, 100% local, never calls an 
 
 **Evidence:** MEASURED
 
-**Hands-on, measured.** Installed it via the packed release (`npm i https://github.com/Kostakurta8/roundtable/releases/latest/download/roundtable.tgz`, v0.4.0, Node 22.23) and ran `roundtable --stats` against a synthetic `~/.claude` root I generated with a script, so every expected number is known by construction. The fixture holds one main session (4 assistant responses written as 8 lines, 2 tool calls, 2 hook firings written as 4 records), two subagent transcripts (3 responses, 4 lines) and a workflow `journal.jsonl` carrying a decoy `output_tokens: 99999`. The baseline arm is the naive per-line sum of `usage.output_tokens`, which is what a quick `jq` over the transcripts gives you.
+**Hands-on, measured.** A routine proposed the verdict below and the PR merge is the human approval. Installed it via the packed release (`npm i https://github.com/Kostakurta8/roundtable/releases/latest/download/roundtable.tgz`, v0.4.0, Node 22.23) and ran `roundtable --stats` against a synthetic `~/.claude` root I generated with a script, so every expected number is known by construction. The fixture holds one main session (4 assistant responses written as 8 lines, 2 tool calls, 2 hook firings written as 4 records), two subagent transcripts (3 responses, 4 lines) and a workflow `journal.jsonl` carrying a decoy `output_tokens: 99999`. The baseline arm is the naive per-line sum of `usage.output_tokens`, which is what a quick `jq` over the transcripts gives you.
 
 ```
 python3 mk.py root                         # fixture generator, 6 files
@@ -84,7 +84,7 @@ Seven of seven checkable quantities matched exactly. The card, GIF and server pa
 
 ## Verdict
 
-**discovery-log — measured; promotion candidate** — its transcript accounting reproduced every planted quantity exactly (1,280 real vs 2,560 naive output tokens), and it is differentiated from `abtop` by `--stats`, replay and card output; would read ADOPT or CONDITIONAL on human confirmation, with the caveats above (14 stars, unpublished to npm, UI replay not exercised, synthetic fixture).
+**CONDITIONAL** — a measured run against a known-by-construction fixture reproduced 7 of 7 checkable quantities exactly (1,280 real vs 2,560 naive output tokens, 2 real vs 4 hook records) and prints the naive over-count beside the corrected one, which a per-line `jq` sum gets wrong by 100%. adopt-if: you want dedup-correct per-agent token and cold-start accounting from local Claude Code transcripts and accept an unpublished-to-npm v0.4.0 (tarball install), 14 stars, and that the pixel-art replay UI and the dollar estimate were not verified here; confirm the numbers on one real multi-agent session before relying on it. Not ADOPT because the baseline was a naive sum rather than an incumbent, the fixture is synthetic, and the headline replay feature is unmeasured. Complements `abtop` (live TUI) rather than replacing it; nothing in STACK changes.
 
 ## Triage note
 
