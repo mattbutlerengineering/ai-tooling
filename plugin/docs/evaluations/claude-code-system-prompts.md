@@ -3,7 +3,7 @@
 **Repo:** [Piebald-AI/claude-code-system-prompts](https://github.com/Piebald-AI/claude-code-system-prompts)
 **Stars:** 11,225 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-19  <!-- triaged: bulk -->
 **Dev loop stage:** Discover, Reflect (outer loop)
 **Layer:** Infrastructure
 
@@ -71,6 +71,10 @@ component. That precision is why it survived the same pass that disposed `CL4R1T
 MIT-licensed, harness-specific extract is not a lesser copy of a broad multi-vendor dump.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-19:** still MIT, not archived, now ★13.4K (up from ★11.2K), pushed as
+recently as 2026-12-17 — still the most current Claude-Code-specific extract in the
+catalog. Left at `discovery-log`.
 
 ## Catalog entry
 
