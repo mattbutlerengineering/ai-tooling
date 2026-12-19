@@ -5,7 +5,7 @@
 **Dev loop stage:** Research & Discovery (reference list)
 **Layer:** Reference
 **Last verified:** 2026-08-04
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-19  <!-- triaged: bulk -->
 
 ---
 
@@ -38,6 +38,10 @@ agent to write software. That places it in Reference — findable when the quest
 working multi-agent RAG app look like", not part of the dev loop this catalog maps. It is a row to
 keep, not a lead to promote.
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-19:** still Apache-2.0, not archived, now ★148.5K (up from ★117K) and
+pushed as recently as 2026-12-18. Nothing structural changed — the reference-vs-code-list
+distinction above still holds. Left at `discovery-log`.
 
 ## Catalog entry
 
