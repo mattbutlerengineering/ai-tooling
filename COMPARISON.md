@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1565 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1569 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -157,6 +157,7 @@ All 1565 tools from CATALOG.md with dev loop stage, automation capability, prici
 | wadah-engine | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | LeanKG | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | harness-audit | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| senior-fde | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Implement
 
@@ -635,6 +636,8 @@ All 1565 tools from CATALOG.md with dev loop stage, automation capability, prici
 | seanswarm | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-router | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | effort-pilot | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| rustify | tool | ✓ |  | discovery-log | SOURCE-ONLY |
+| fcode | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Verify
 
@@ -1121,6 +1124,7 @@ All 1565 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Clawdeck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | CodingPlanQuota | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | brow | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agentrail | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Skills & Plugins (domain-specific)
 
@@ -1649,16 +1653,16 @@ All 1565 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 144 | 43 | 6 | 30% |
-| Implement | 473 | 131 | 4 | 28% |
+| Plan | 145 | 43 | 6 | 30% |
+| Implement | 475 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
 | Review | 216 | 42 | 3 | 19% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 145 | 24 | 2 | 17% |
+| Outer Loop | 146 | 24 | 2 | 16% |
 | Skills & Plugins | 175 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 87 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1565** | **406** | **34** | **26%** |
+| **Total** | **1569** | **406** | **34** | **26%** |
