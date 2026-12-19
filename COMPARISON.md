@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1562 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1569 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -157,6 +157,7 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | wadah-engine | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | LeanKG | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | harness-audit | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| senior-fde | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Implement
 
@@ -627,6 +628,7 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vibe-wise | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | tasktrooper | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | evocrew | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| 24-billys | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | git-coworktree | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | clove | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fireworks-branch-killer | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -634,6 +636,8 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | seanswarm | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-router | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | effort-pilot | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| rustify | tool | ✓ |  | discovery-log | SOURCE-ONLY |
+| fcode | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Verify
 
@@ -818,6 +822,7 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | no-honest-caveat | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-delivery-gates | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | repro-lens | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| tokendiet (Andrea010725) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | gap-trap | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-quality | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | p25-verify | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1119,6 +1124,7 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Clawdeck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | CodingPlanQuota | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | brow | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agentrail | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Skills & Plugins (domain-specific)
 
@@ -1448,6 +1454,7 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 | unity-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | oh-my-android | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | trail | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| embody | MCP server | ✓ | | discovery-log | SOURCE-ONLY |
 | codebase-memory-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | fastapi_mcp | framework | | ✓ | discovery-log | REVIEW |
 | nestjs/mcp | framework | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1646,16 +1653,16 @@ All 1562 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 144 | 44 | 6 | 31% |
-| Implement | 472 | 131 | 4 | 28% |
+| Plan | 145 | 44 | 6 | 30% |
+| Implement | 475 | 131 | 4 | 28% |
 | Verify | 79 | 24 | 2 | 30% |
-| Review | 215 | 42 | 3 | 20% |
+| Review | 216 | 42 | 3 | 19% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 145 | 24 | 2 | 17% |
+| Outer Loop | 146 | 24 | 2 | 16% |
 | Skills & Plugins | 175 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
-| MCP Servers | 86 | 19 | 2 | 22% |
+| MCP Servers | 87 | 19 | 2 | 22% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1562** | **407** | **34** | **26%** |
+| **Total** | **1569** | **407** | **34** | **26%** |
