@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1575 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1578 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -62,7 +62,6 @@ All 1575 tools from CATALOG.md with dev loop stage, automation capability, prici
 | spec-kit | framework | | ✓ | CONDITIONAL | RUN |
 | project-blueprint | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | umbraloom | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| senior-fde | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | Finn-loop | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pm-manager | skill | | ✓ | SKIP | SOURCE-ONLY |
 | claude-code-spec-workflow | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -160,6 +159,7 @@ All 1575 tools from CATALOG.md with dev loop stage, automation capability, prici
 | wadah-engine | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | LeanKG | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | harness-audit | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| senior-fde | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Implement
 
@@ -642,6 +642,8 @@ All 1575 tools from CATALOG.md with dev loop stage, automation capability, prici
 | seanswarm | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-router | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | effort-pilot | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| rustify | tool | ✓ |  | discovery-log | SOURCE-ONLY |
+| fcode | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Verify
 
@@ -1130,6 +1132,7 @@ All 1575 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Clawdeck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | CodingPlanQuota | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | brow | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| agentrail | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Skills & Plugins (domain-specific)
 
@@ -1665,10 +1668,10 @@ All 1575 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Review | 217 | 42 | 3 | 19% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 145 | 24 | 2 | 17% |
+| Outer Loop | 146 | 24 | 2 | 16% |
 | Skills & Plugins | 175 | 50 | 4 | 29% |
 | Memory & Context | 126 | 39 | 2 | 31% |
 | MCP Servers | 88 | 20 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1575** | **408** | **34** | **26%** |
+| **Total** | **1578** | **408** | **34** | **26%** |

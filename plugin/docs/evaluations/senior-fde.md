@@ -11,27 +11,25 @@
 
 ## What it does
 
-11 modular Agent Skills enforcing a spec-first deployment method: no file inside `mvp/`
-exists until a specification (discovery, requirements, technical blueprint, UML diagrams,
-wave plan) passes a deterministic validation gate. A separate verification step runs the
-live app and writes a report from real HTTP responses. Installs via `npx senior-fde` into
-Claude Code, Codex CLI, Gemini CLI, Cursor, and GitHub Copilot. The showcased use cases are
-industrial/retail (predictive maintenance, supply allocation, ERP write-backs), but the
-method itself is general-purpose.
+11 Agent Skills (MIT) enforcing traceable specs (BRD/SRD/UML) and governed ERP write-backs before any MVP code.
 
 ## How we tested it
 
 **Evidence:** SOURCE-ONLY
 
-We did **not** install or run this tool. This evaluation is source-grounded only: repo
-metadata and a README read. Sufficient to place it against catalogued peers, not to
-confirm the validation gate works as described.
+We did **not** install or run this tool. This evaluation is source-grounded only: the
+repo's description, license and star metadata from the GitHub search API. Sufficient to place
+it against catalogued peers, not to confirm any claim it makes.
 
-## Triage note
+## Verdict
 
-Overlaps `spec-kit`/`BMAD-METHOD` (spec-driven ceremony before code) and `project-blueprint`
-(docs-before-code gate), but is differentiated by its deterministic pre-scaffold gate and
-post-build live-verification step rather than document generation alone. No STACK incumbent
-cited, no disqualifying license. Left at `discovery-log` for a real hands-on eval.
+**discovery-log — tentative read** — not exercised; overlaps project-blueprint, spec-kit, BMAD-METHOD; needs a hands-on run before any verdict.
 
-_Triaged 2026-12-19 by the P3 backlog band._
+_Triaged 2026-12-19 by the daily discovery pass. Left at `discovery-log`: no disqualifying signal
+that supports a SKIP without a run._
+
+## Catalog entry
+
+| Name | Type | One-liner | Problem it solves | Overlaps with |
+|------|------|-----------|-------------------|---------------|
+| [senior-fde](https://github.com/Harrypatria/senior-fde) | skill | 11 Agent Skills (MIT) enforcing traceable specs (BRD/SRD/UML) and governed ERP write-backs before any MVP code | Agents write premature code from vague requirements with no traceable spec or governed write-back to enterprise systems | project-blueprint, spec-kit, BMAD-METHOD |
