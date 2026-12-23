@@ -2,7 +2,7 @@
 
 The 1154 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 131 distinct values across these 1154 leads (484 have zero overlap pressure; largest tie: 114) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 132 distinct values across these 1154 leads (484 have zero overlap pressure; largest tie: 114) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -25,10 +25,10 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 |------|-------|-------|-----|---------|
 | vet | Review | 77.8 | pressure 35, gap 7.8 | `/evaluate-tool vet` |
 | orca | Implement | 73.2 | pressure 33, gap 7.2 | `/evaluate-tool orca` |
-| cognee | Memory & Context | 60.6 | pressure 27, gap 6.6 | `/evaluate-tool cognee` |
+| cognee | Memory & Context | 60.5 | pressure 27, gap 6.5 | `/evaluate-tool cognee` |
 | browser-use | Verify | 57.0 | pressure 25, gap 7.0 | `/evaluate-tool browser-use` |
+| mem0 | Memory & Context | 54.5 | pressure 24, gap 6.5 | `/evaluate-tool mem0` |
 | langfuse | Outer Loop | 54.0 | pressure 23, gap 8.0 | `/evaluate-tool langfuse` |
-| mem0 | Memory & Context | 52.6 | pressure 23, gap 6.6 | `/evaluate-tool mem0` |
 | ghostsecurity/skills | Review | 51.8 | pressure 22, gap 7.8 | `/evaluate-tool ghostsecurity/skills` |
 | aider | Implement | 51.2 | pressure 22, gap 7.2 | `/evaluate-tool aider` |
 | Understand-Anything | Plan | 47.1 | pressure 20, gap 7.1 | `/evaluate-tool Understand-Anything` |
@@ -40,14 +40,14 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | OpenHands | Implement | 39.2 | pressure 16, gap 7.2 | `/evaluate-tool OpenHands` |
 | claude-code-router | Implement | 39.2 | pressure 16, gap 7.2 | `/evaluate-tool claude-code-router` |
 | impeccable | Skills & Plugins | 39.0 | pressure 16, gap 7.0 | `/evaluate-tool impeccable` |
-| AgentMemory (hsuanshao) | Memory & Context | 38.6 | pressure 16, gap 6.6 | `/evaluate-tool AgentMemory (hsuanshao)` |
+| AgentMemory (hsuanshao) | Memory & Context | 38.5 | pressure 16, gap 6.5 | `/evaluate-tool AgentMemory (hsuanshao)` |
 | Ratchet (manobhisriram) | Implement | 37.2 | pressure 15, gap 7.2 | `/evaluate-tool Ratchet (manobhisriram)` |
 | gastown | Implement | 37.2 | pressure 15, gap 7.2 | `/evaluate-tool gastown` |
 | ralph-claude-code | Implement | 37.2 | pressure 15, gap 7.2 | `/evaluate-tool ralph-claude-code` |
 | awesome-agent-skills | Reference | 35.5 | pressure 13, gap 7.5 | `/evaluate-tool awesome-agent-skills` |
 | awesome-agent-skills (libukai) | Reference | 35.5 | pressure 13, gap 7.5 | `/evaluate-tool awesome-agent-skills (libukai)` |
 | deadeye-cc | Implement | 35.2 | pressure 14, gap 7.2 | `/evaluate-tool deadeye-cc` |
-| supermemory | Memory & Context | 34.6 | pressure 13, gap 6.6 | `/evaluate-tool supermemory` |
+| supermemory | Memory & Context | 34.5 | pressure 13, gap 6.5 | `/evaluate-tool supermemory` |
 
 ## P1 successor-check — 6 leads
 
@@ -60,7 +60,7 @@ _repoint the link to a successor, or SKIP "archived, no successor"._
 | UI-TARS-desktop | Implement | 21.2 | pressure 6, gap 7.2 | `/triage-lead UI-TARS-desktop` |
 | tabby | Implement | 15.2 | pressure 3, gap 7.2 | `/triage-lead tabby` |
 | export-md | Implement | 11.2 | pressure 2, gap 7.2 | `/triage-lead export-md` |
-| Acontext | Memory & Context | 10.6 | pressure 1, gap 6.6 | `/triage-lead Acontext` |
+| Acontext | Memory & Context | 10.5 | pressure 1, gap 6.5 | `/triage-lead Acontext` |
 
 ## P2 challenger — 330 leads
 
@@ -77,11 +77,11 @@ _Listing 12 of 330 — rerun `python3 triage.py` and read the source for the tai
 | foreman (ilkemerol) | Implement | 31.2 | challenges claude-squad · pressure 12, gap 7.2 | `/triage-lead foreman (ilkemerol)` |
 | Foreman | Plan | 31.1 | challenges GSD · pressure 12, gap 7.1 | `/triage-lead Foreman` |
 | openskills | Skills & Plugins | 31.0 | challenges skill-creator · pressure 11, gap 7.0 | `/triage-lead openskills` |
-| ownmem | Memory & Context | 30.6 | challenges claude-mem · pressure 12, gap 6.6 | `/triage-lead ownmem` |
+| ownmem | Memory & Context | 30.5 | challenges claude-mem · pressure 12, gap 6.5 | `/triage-lead ownmem` |
 | agnix | Review | 29.8 | challenges SkillSpector · pressure 10, gap 7.8 | `/triage-lead agnix` |
 | mcp-context-forge | MCP Servers | 29.6 | challenges fastmcp · pressure 10, gap 7.6 | `/triage-lead mcp-context-forge` |
+| engram | Memory & Context | 28.5 | challenges claude-mem · pressure 11, gap 6.5 | `/triage-lead engram` |
 | agentshield | Review | 27.8 | challenges SkillSpector · pressure 10, gap 7.8 | `/triage-lead agentshield` |
-| gap-trap | Review | 27.8 | challenges stryker-js · pressure 10, gap 7.8 | `/triage-lead gap-trap` |
 
 ## P3 backlog — 787 leads
 
