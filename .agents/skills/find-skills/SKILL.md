@@ -7,7 +7,7 @@ description: Helps users discover and install agent skills when they ask questio
 
 This skill helps you discover and safely evaluate skills from the open agent skills ecosystem.
 
-> **Security warning — LeaderboardCoup (Dec 2026):** JFrog Security Research disclosed ~10,000 malicious agent skills flooding `skills.sh` via `surge.sh` hosts, freshly created GitHub `-kit` repos, and tunnel hosts, reaching #1 on Hot/Trending with manufactured install counts (~101M displayed). Even skills.sh scanner badges passed droppers as Safe (Gen: 6,066/6,247, Socket: 4,212/6,247, Snyk: 3,383/6,247). **A skill's name, leaderboard rank, install count, and scanner badge are all untrusted signals.** Never recommend or install a skill without verifying its exact source and reading its files first.
+> **Security warning — LeaderboardCoup (Dec 2026):** JFrog Security Research disclosed ~10,000 malicious agent skills flooding `skills.sh` via `surge.sh` hosts, freshly created GitHub `-kit` repos, and tunnel hosts, reaching #1 on Hot/Trending with manufactured install counts (~101M displayed). Even skills.sh scanner badges passed droppers as Safe on the 6,247 GitHub `-kit` wave (Gen: 6,066/6,247, Socket: 4,212/6,247, Snyk: 3,383/6,247). **A skill's name, leaderboard rank, install count, and scanner badge are all untrusted signals.** Never recommend or install a skill without verifying its exact source and reading its files first.
 
 ## When to Use This Skill
 
@@ -112,7 +112,7 @@ Prefer pinning to a reviewed commit or tag when the CLI/source supports it (`htt
 
 Delisting a malicious skill on `skills.sh` does **not** remove copies already installed on a developer's machine or in a repository. Periodically audit:
 
-- `~/.agents/.skill-lock.json` (and any project `.skill-lock.json`)
+- `~/.agents/.skill-lock.json` (global) and any project `skills-lock.json` (plural, no leading dot)
 - `~/.claude/skills/` and other agent global skills directories (`~/.codex/skills/`, `~/.gemini/`, etc.)
 - Repo-vendored skills directories (`.agents/skills/`, `.claude/skills/`)
 
