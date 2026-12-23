@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1578 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1579 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -701,6 +701,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | frama-c-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | qodo-cover | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | passmark | tool | ✓ | ✓ | SKIP | REVIEW |
+| agent-qa | tool | ✓ | ✓ | discovery-log | REVIEW |
 | claude-skill-playwright-browser | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-show-your-work | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pixelpact | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1664,7 +1665,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 |-------|-------|-----------|-------------|-------------|
 | Plan | 147 | 44 | 6 | 30% |
 | Implement | 479 | 132 | 4 | 28% |
-| Verify | 80 | 24 | 2 | 30% |
+| Verify | 81 | 24 | 2 | 30% |
 | Review | 217 | 42 | 3 | 19% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
@@ -1674,4 +1675,4 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 88 | 20 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1578** | **410** | **34** | **26%** |
+| **Total** | **1579** | **410** | **34** | **26%** |
