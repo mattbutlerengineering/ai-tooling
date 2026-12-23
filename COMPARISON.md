@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1586 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1587 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -1339,6 +1339,7 @@ All 1586 tools from CATALOG.md with dev loop stage, automation capability, prici
 | obsidian-second-brain | skill | ✓ | ✓ | discovery-log | REVIEW |
 | hoist-the-elephant | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
+| Hindsight | tool | ✓ | ✓/$ | CONDITIONAL | MEASURED |
 | agent-offload | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | jarvis | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | cocomem | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -1678,8 +1679,8 @@ All 1586 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 146 | 29 | 2 | 20% |
 | Skills & Plugins | 175 | 52 | 4 | 30% |
-| Memory & Context | 126 | 43 | 2 | 34% |
+| Memory & Context | 127 | 44 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1586** | **432** | **34** | **27%** |
+| **Total** | **1587** | **433** | **34** | **27%** |
