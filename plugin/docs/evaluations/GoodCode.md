@@ -32,8 +32,8 @@ never exercised.
 ## Triage note
 
 The P3 backlog band carries this lead with zero overlap pressure — none of its cited
-peers (`ratchet (itsthecsguy)`, `model-citizen`, `reporails/cli`) is a STACK pick, so
-there is no incumbent to SKIP this as redundant against. `ratchet (itsthecsguy)` is a
+peers (`itsthecsguy-ratchet`, `model-citizen`, `reporails/cli`) is a STACK pick, so
+there is no incumbent to SKIP this as redundant against. `itsthecsguy-ratchet` is a
 *mechanism* — it typechecks whatever rules a repo's CLAUDE.md/AGENTS.md/SKILL.md already
 state into deterministic checks. `GoodCode` is a *content* offering — a specific,
 pre-written set of 40 rules — so the two are complementary rather than one dominating the
@@ -46,4 +46,4 @@ _Triaged 2026-12-01 by the P3 backlog band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [GoodCode](https://github.com/matasurbonavicius/GoodCode) | tool | Software engineering standard (MIT) — 40 checkable rules an agent writes to, reviews against, and cites; ships as a Claude Code plugin | Agent-instruction guardrails are prose nobody mechanically verifies, so rule drift goes unnoticed — the same gap ratchet (itsthecsguy) closes from a different angle | ratchet (itsthecsguy), model-citizen, reporails/cli |
+| [GoodCode](https://github.com/matasurbonavicius/GoodCode) | tool | Software engineering standard (MIT) — 40 checkable rules an agent writes to, reviews against, and cites; ships as a Claude Code plugin | Agent-instruction guardrails are prose nobody mechanically verifies, so rule drift goes unnoticed — the same gap itsthecsguy-ratchet closes from a different angle | itsthecsguy-ratchet, model-citizen, reporails/cli |

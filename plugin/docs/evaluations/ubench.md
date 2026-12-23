@@ -27,7 +27,7 @@ offers none.
 ## Triage note
 
 Left at `discovery-log`. Newly catalogued today; zero overlap pressure against a STACK pick, so
-no mechanical SKIP applies. The checked-state-machine framing is close to `ratchet (itsthecsguy)`
+no mechanical SKIP applies. The checked-state-machine framing is close to `itsthecsguy-ratchet`
 and `GoodCode` (guardrails that turn prose rules into deterministic checks), but those audit
 agent-instruction files, while ubench scopes four workflow phases (plan/build/bug-hunt/restructure)
 directly — a different target, not a clear redundancy. Worth a real hands-on look before any
@@ -39,4 +39,4 @@ _Triaged 2026-12-08 by the P3 backlog band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [ubench](https://github.com/uditgoenka/ubench) | skill | Four Claude Code/Codex skills (Apache-2.0) for plan, build, bug-hunt, and restructure with measured proof and explicit state machines | Agent-driven plan/build/debug/restructure steps default to prose judgment with no checked state machine or measured proof behind them | ratchet (itsthecsguy), GoodCode, zodchiy |
+| [ubench](https://github.com/uditgoenka/ubench) | skill | Four Claude Code/Codex skills (Apache-2.0) for plan, build, bug-hunt, and restructure with measured proof and explicit state machines | Agent-driven plan/build/debug/restructure steps default to prose judgment with no checked state machine or measured proof behind them | itsthecsguy-ratchet, GoodCode, zodchiy |

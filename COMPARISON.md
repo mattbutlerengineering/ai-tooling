@@ -84,7 +84,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | planning-with-files | skill | | ✓ | SKIP | REVIEW |
 | reporails/cli | tool | | $ | discovery-log | SOURCE-ONLY |
 | agentcop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| ratchet (itsthecsguy) | tool | | ✓ | discovery-log | MEASURED |
+| itsthecsguy-ratchet | tool | | ✓ | CONDITIONAL | MEASURED |
 | GoodCode | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ubench | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-ready | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1662,7 +1662,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 147 | 43 | 6 | 29% |
+| Plan | 147 | 44 | 6 | 30% |
 | Implement | 479 | 132 | 4 | 28% |
 | Verify | 80 | 24 | 2 | 30% |
 | Review | 217 | 42 | 3 | 19% |
@@ -1674,4 +1674,4 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 88 | 20 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1578** | **408** | **34** | **26%** |
+| **Total** | **1578** | **409** | **34** | **26%** |
