@@ -40,7 +40,7 @@ gh api repos/google/skills/contents/skills/cloud/gemini-api/SKILL.md --jq '.cont
 
 - **Cloud-only scope**: Despite the repo name "google/skills", only `skills/cloud/` exists — no Workspace, Android, Chrome, or web platform skills. Google Workspace has a separate CLI (`googleworkspace/cli` in catalog) but no skills counterpart
 - **Agent Platform branding churn**: The Gemini API skill opens with "IMPORTANT: Agent Platform was previously named Vertex AI" — this naming instability means the skill content will need frequent updates as branding settles
-- **No install counts visible**: Unlike skills.sh-distributed collections, there's no way to see adoption numbers
+- **No install counts visible**: Unlike skills.sh-distributed collections, there's no way to see adoption numbers (note: per LeaderboardCoup, Dec 2026, skills.sh install counts and leaderboard rankings are artificially inflatable and are not a trust signal; verify publisher identity and repo history directly on GitHub)
 - **Prerequisite chains**: Firebase skill requires manual user interaction (browser login, confirmation) which breaks autonomous agent flows
 
 ## Quality signals affected

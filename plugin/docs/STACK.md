@@ -58,12 +58,12 @@ agent-skills (REVIEW)
 
 | Tool | What it does | Install | Signal |
 |------|-------------|---------|--------|
-| [agent-skills](https://github.com/addyosmani/agent-skills) | Full lifecycle skills: /spec → /plan → /build → /test → /review → /ship, with autonomous mode | `npx skills add addyosmani/agent-skills -g -y` | Correctness, Speed |
+| [agent-skills](https://github.com/addyosmani/agent-skills) | Full lifecycle skills: /spec → /plan → /build → /test → /review → /ship, with autonomous mode | `npx skills add addyosmani/agent-skills -g` | Correctness, Speed |
 | [caveman](https://github.com/JuliusBrussee/caveman) | ~49–59% output token reduction on prose (measured), no accuracy loss | `claude plugin marketplace add JuliusBrussee/caveman && claude plugin install caveman@caveman` | Cost Efficiency, Speed |
 | [headroom](https://github.com/headroomlabs-ai/headroom) | Compresses tool output before it reaches context window | `pip install "headroom-ai[all]"` (or `npm install headroom-ai`) | Cost Efficiency |
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | TUI for managing parallel agent sessions | `go install github.com/smtg-ai/claude-squad@latest` | Speed |
 | [beads](https://github.com/gastownhall/beads) | Work coordination ledger — prevents duplicate agent effort | `npm install -g @beads/bd` | Correctness, Speed |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers — TDD, debugging, planning skills from a working dev | `npx skills add mattpocock/skills -g -y` | Correctness, Speed |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers — TDD, debugging, planning skills from a working dev | `npx skills add mattpocock/skills -g` | Correctness, Speed |
 
 ## Verify
 
@@ -85,14 +85,14 @@ agent-skills (REVIEW)
 | Tool | What it does | Install | Signal |
 |------|-------------|---------|--------|
 | [claude-code-action](https://github.com/anthropics/claude-code-action) | @claude in GitHub PRs/issues for async review and fixes | Add GitHub Actions workflow YAML | Speed, Correctness |
-| [resolving-merge-conflicts](https://github.com/mattpocock/skills) | Intent-preserving merge resolution — trace both sides, resolve, run checks | `npx skills add mattpocock/skills@resolving-merge-conflicts -g -y` | Correctness, Safety |
+| [resolving-merge-conflicts](https://github.com/mattpocock/skills) | Intent-preserving merge resolution — trace both sides, resolve, run checks | `npx skills add mattpocock/skills@resolving-merge-conflicts -g` | Correctness, Safety |
 
 ## Reflect
 
 | Tool | What it does | Install | Signal |
 |------|-------------|---------|--------|
 | [claude-reflect](https://github.com/BayramAnnakov/claude-reflect) | Turns session corrections into persistent CLAUDE.md rules | `claude plugin marketplace add BayramAnnakov/claude-reflect && claude plugin install claude-reflect@claude-reflect-marketplace` | Speed, Maintainability |
-| [documentation-and-adrs](https://github.com/addyosmani/agent-skills) | Diátaxis docs + ADR templates and agent-context guidelines (ships in agent-skills, already installed) | `npx skills add addyosmani/agent-skills@documentation-and-adrs -g -y` | Maintainability |
+| [documentation-and-adrs](https://github.com/addyosmani/agent-skills) | Diátaxis docs + ADR templates and agent-context guidelines (ships in agent-skills, already installed) | `npx skills add addyosmani/agent-skills@documentation-and-adrs -g` | Maintainability |
 
 > **documentation-writer** (ADOPT/MEASURED) is deliberately *not* listed here: it overlaps documentation-and-adrs, the installed Diátaxis/ADR pick — recorded in the [stack exclusion ledger](STACK-LEDGER.md). The #188 audit flagged the omission; it's a decision, not drift.
 
@@ -127,7 +127,7 @@ The table above covers outer-loop *observability*. The outer loop's *work* stage
 
 | Tool | What it does | Install | Signal |
 |------|-------------|---------|--------|
-| [last30days](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, YouTube, HN, Polymarket — engagement-weighted | `npx skills add mvanhorn/last30days-skill -g -y` | Speed, Correctness |
+| [last30days](https://github.com/mvanhorn/last30days-skill) | Research any topic across Reddit, X, YouTube, HN, Polymarket — engagement-weighted | `npx skills add mvanhorn/last30days-skill -g` | Speed, Correctness |
 
 ## Conditional — install when the project calls for it
 
@@ -138,7 +138,7 @@ Valuable but situational, so they're not in the every-project default above (#46
 | Tool | Install when | Install |
 |------|-------------|---------|
 | [serena](https://github.com/oraios/serena) | Heavy refactoring / cross-file renames — LSP symbol-level retrieval + edits. Scope per-project; keep `execute_shell_command` off where the harness already has shell. (codegraph covers read-only navigation in the default.) | `claude mcp add serena -- uvx --from git+https://github.com/oraios/serena serena start-mcp-server` |
-| [web-quality-skills](https://github.com/addyosmani/web-quality-skills) | Web/UI projects — accessibility, SEO, perf, Core Web Vitals audits | `npx skills add addyosmani/web-quality-skills -g -y` |
+| [web-quality-skills](https://github.com/addyosmani/web-quality-skills) | Web/UI projects — accessibility, SEO, perf, Core Web Vitals audits | `npx skills add addyosmani/web-quality-skills -g` |
 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | Building your own MCP servers in Python | `pip install fastmcp` |
 | [skill-creator](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator) | Authoring/optimizing skills | `claude plugin marketplace add anthropics/claude-plugins-official && claude plugin install skill-creator@claude-plugins-official` |
 | [SkillSpector](https://github.com/NVIDIA/SkillSpector) | Installing third-party skills you want to scan for prompt injection | `git clone https://github.com/NVIDIA/skillspector` (no PyPI package) |
