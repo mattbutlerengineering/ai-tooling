@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1585 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1586 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -218,6 +218,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | herdr | tool | | ✓ | discovery-log | REVIEW |
 | herdr-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-kanso | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| herdr-over9k | plugin | ✓ | ✓ | CONDITIONAL | MEASURED |
 | coordinator | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | sno-station | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claurst | harness | | ✓ | SKIP | REVIEW |
@@ -1670,7 +1671,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 153 | 45 | 6 | 29% |
-| Implement | 479 | 135 | 4 | 28% |
+| Implement | 480 | 136 | 4 | 28% |
 | Verify | 81 | 24 | 2 | 30% |
 | Review | 217 | 48 | 3 | 22% |
 | Ship | 9 | 2 | 1 | 22% |
@@ -1681,4 +1682,4 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1585** | **431** | **34** | **27%** |
+| **Total** | **1586** | **432** | **34** | **27%** |
