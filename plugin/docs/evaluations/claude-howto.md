@@ -3,7 +3,7 @@
 **Repo:** [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto)
 **Stars:** 37,603 | **Last updated:** 2026-06-17 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-19  <!-- triaged: bulk -->
 **Dev loop stage:** Discover (outer loop)
 **Layer:** Process
 
@@ -71,6 +71,10 @@ where a 43-item tips list serves neither better than both. Two Claude Code guide
 number for a catalog whose whole subject is that harness; four was not.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+**Re-triaged 2026-12-19:** still MIT, not archived, now ★48.1K (up from ★37.6K), pushed as
+recently as 2026-12-12. The genre distinction against `claude-code-best-practice` and
+`claude-code-tips` still holds. Left at `discovery-log`.
 
 ## Catalog entry
 
