@@ -27,6 +27,7 @@ Determine:
 - What problem it solves
 - What type it is (tool / skill / plugin / framework / harness / MCP server)
 - What category it belongs to
+- Which coding agents/harnesses it supports (our active fleet: Claude Code (`claude`), Codex (`codex`), Antigravity (`agy`), OpenCode (`opencode`), OMP (`omp`), and other agents) and how it integrates (MCP, portable skill, standalone CLI, or single-harness plugin/hook lock-in)
 
 ### 2. Check for overlap
 
@@ -42,6 +43,7 @@ Read `WORKFLOW.md`. Determine:
 - Which quality signals does it improve? (Correctness, Speed, Maintainability, Safety, Cost Efficiency, Verifiability)
 - For Verifiability specifically: does the tool make its own output easier or harder to check? A tool that emits more code at unchanged quality is negative here even when it scores well on Speed.
 - Which layer does it operate at? (Process, Tooling, Infrastructure)
+- Multi-agent portability & lock-in: does it work across our active fleet (`claude`, `codex`, `agy`, `opencode`, `omp`, and other agents), or lock into a single harness? Note which harness(es) were actually tested vs. source-checked.
 
 Check: does the user's current setup already have strong coverage for this stage and signal? Adding a third code review tool when Review is already well-covered is lower value than filling a gap in Verify or Integrate.
 
@@ -57,7 +59,11 @@ Output a structured evaluation:
 **Type:** {type}
 **Category:** {category}
 **Dev loop stage:** {stage}
+**Agents / harnesses:** {agnostic | claude, codex, agy, opencode, omp, other — integration & lock-in}
 **Quality signals:** {signals}
+
+### Agent / Harness Compatibility
+{support, integration/lock-in mechanism, and whether tested across `claude`, `codex`, `agy`, `opencode`, `omp`, and other agents}
 
 ### Overlap Analysis
 {list overlapping tools from catalog, with comparison}

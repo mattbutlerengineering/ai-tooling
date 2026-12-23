@@ -33,6 +33,16 @@
      and says so under "How we tested it", before writing a stronger verdict. -->
 **Dev loop stage:** {Plan | Implement | Verify | Review | Ship | Reflect}
 **Layer:** {Process | Tooling | Infrastructure}
+**Agents / harnesses:** {agnostic | claude, codex, agy, opencode, omp, other}
+<!-- MULTI-AGENT FLEET (ADR-0007, #898). Active fleet tokens:
+       claude   (Claude Code)
+       codex    (OpenAI Codex CLI)
+       agy      (Antigravity)
+       opencode (OpenCode)
+       omp      (oh-my-pi)
+       other    (e.g., Pi, Gemini CLI, Cursor, Amp)
+     Use `agnostic` for standalone CLIs/libraries/protocols that work identically from any agent.
+     Required for new evaluations; existing evals are not retrofitted. -->
 
 ---
 
@@ -62,6 +72,7 @@
 
 - **Task/corpus:** {the fixed, disclosed input — the task set / corpus, named so the run is reproducible}
 - **Baseline:** {what "without the tool" means here — the arm you compare against}
+- **Harness(es) tested:** {which agent(s)/harness(es) ran the treatment & baseline — e.g. `claude`, `codex`, `agy`, `opencode`, `omp`, or standalone CLI; hold harness constant across with/without arms}
 - **Metric:** {pass-rate (k/N) / wall-clock / tokens / counts — per the protocol}
 - **Reproduce:** {the command(s) to re-run this measurement}
 
@@ -87,6 +98,19 @@ A skill's value is a *change in agent behaviour*, not a CLI you can run — so m
 - {Concrete negative finding or unexpected behavior}
 - {Another}
 
+## Agent / harness compatibility
+
+> Required for new evaluations ([ADR-0007](https://github.com/mattbutlerengineering/ai-tooling/blob/main/docs/adr/0007-multi-agent-harness-evaluations.md)); not retrofitted onto existing evals. Distinguish what the tool *supports* from what we *actually tested* — never mark a harness `yes` under "Tested here?" without running it there.
+
+| Agent / harness | Support | Integration / lock-in | Tested here? |
+|-----------------|---------|-----------------------|--------------|
+| Claude Code (`claude`) | {native / partial / none / agnostic} | {plugin, hook, skill, MCP, CLI, or lock-in note} | {yes / no} |
+| Codex (`codex`) | {native / partial / none / agnostic} | {AGENTS.md, skill, MCP, CLI, or lock-in note} | {yes / no} |
+| Antigravity (`agy`) | {native / partial / none / agnostic} | {skill, plugin, hook, MCP, CLI, or lock-in note} | {yes / no} |
+| OpenCode (`opencode`) | {native / partial / none / agnostic} | {plugin, agent, skill, MCP, CLI, or lock-in note} | {yes / no} |
+| OMP (`omp`) | {native / partial / none / agnostic} | {extension, skill, MCP, CLI, or lock-in note} | {yes / no} |
+| Other agents | {e.g., Pi, Gemini CLI, Cursor, Amp — or n/a} | {standard MCP / portable skill / standalone CLI / none} | {yes / no} |
+
 ## Quality signals affected
 
 | Signal | Impact | Evidence |
@@ -103,6 +127,8 @@ A skill's value is a *change in agent behaviour*, not a CLI you can run — so m
 **{ADOPT | CONDITIONAL | SKIP | DEFER | discovery-log}**
 
 {2-3 sentences explaining the verdict. ADOPT = use in all projects. CONDITIONAL = use when {specific condition}. SKIP = evaluated and rejected. DEFER = promising but blocked by {reason}, re-evaluate after {trigger}.}
+
+Weigh single-harness lock-in explicitly when choosing `ADOPT` vs `CONDITIONAL` across a multi-agent fleet (`claude`, `codex`, `agy`, `opencode`, `omp`, and other agents).
 
 If the tool was never exercised — `Evidence` `REVIEW`/`SOURCE-ONLY`, and its `COMPARISON.md`
 row reads `discovery-log` — the headline is **`discovery-log — tentative read`**, not a

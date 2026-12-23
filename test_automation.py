@@ -9050,3 +9050,36 @@ class TestPluginPackage(unittest.TestCase):
         self.assertNotIn("plugins:", readme)
         self.assertIn("claude plugin marketplace add", readme)
         self.assertIn("claude plugin install", readme)
+
+
+# ----------------------------------------------------------------- multi-agent fleet (#898)
+class TestMultiAgentFleetContract(unittest.TestCase):
+    """ADR-0007 pins the active multi-agent fleet vocabulary across the docs, template,
+    protocols, skill, and agent spec so no surface silently drops a harness."""
+
+    FLEET = ("claude", "codex", "agy", "opencode", "omp")
+    FILES = (
+        "CLAUDE.md",
+        "WORKFLOW.md",
+        "evaluations/TEMPLATE.md",
+        "evaluations/measurement-protocols.md",
+        "plugin/skills/evaluate-tool/SKILL.md",
+        "skills/evaluate-tool/SKILL.md",
+        ".opencode/agents/eval-runner.md",
+        "docs/adr/0007-multi-agent-harness-evaluations.md",
+    )
+
+    def test_every_surface_names_the_active_fleet(self):
+        for rel in self.FILES:
+            text = Path(ROOT, rel).read_text(encoding="utf-8")
+            for token in self.FLEET:
+                self.assertIn(token, text, msg=f"{rel} omits active fleet token {token!r}")
+
+    def test_template_carries_harness_fields_and_table(self):
+        text = Path(ROOT, "evaluations/TEMPLATE.md").read_text(encoding="utf-8")
+        for marker in (
+            "**Agents / harnesses:**",
+            "## Agent / harness compatibility",
+            "- **Harness(es) tested:**",
+        ):
+            self.assertIn(marker, text, msg=f"evaluations/TEMPLATE.md missing {marker!r}")

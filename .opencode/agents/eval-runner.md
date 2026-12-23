@@ -43,7 +43,10 @@ install one, say so and write an HONEST not-run review instead — do not invent
 3. **Run baseline vs with-skill/with-tool**; capture real, reproducible output.
 4. **Write `evaluations/<name>.md`** from `TEMPLATE.md`. The "How we tested it"
    section is mandatory and must either show the real run (commands + results) or
-   disclose it was not run. Include a quality-signals table and a Verdict.
+   disclose it was not run. Populate `**Agents / harnesses:**`, `**Harness(es) tested:**`,
+   and the `## Agent / harness compatibility` table covering our active fleet (`claude`,
+   `codex`, `agy`, `opencode`, `omp`, and other agents), marking only harnesses actually
+   exercised as `Tested here? = yes`. Include a quality-signals table and a Verdict.
 5. **Add the catalog row** (the table at the bottom of the template) and, if adding
    the tool to the catalog, defer the propagation to `/add-catalog-entry`.
 
