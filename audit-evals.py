@@ -730,7 +730,20 @@ def pypi_exists(pkg):   return http_status(f"https://pypi.org/pypi/{pkg}/json")
 def crates_exists(pkg): return http_status(f"https://crates.io/api/v1/crates/{pkg}")
 
 # ---------------------------------------------------------------- A. installs
-PKG_CLEAN = lambda s: re.sub(r"[<>=].*|\[.*?\]|['\"]|@latest$", "", s).strip()
+# Strip quotes, PEP 508 extras, pip version specifiers (`==`, `>=`, `~=`, etc.), and
+# npm version/tag pins (`pkg@1.2.3`, `@scope/pkg@1.2.3`, `pkg@latest`). The lookbehind
+# `(?<=.)` preserves a leading `@` on scoped npm packages (`@scope/pkg` has no second
+# `@`, and `@[^@/]+$` never matches across `/`).
+PKG_CLEAN = lambda s: re.sub(r"(?<=.)@[^@/]+$", "",
+                             re.sub(r"[<>=!~].*|\[.*?\]|['\"]", "", s)).strip()
+
+# Flags whose next whitespace-separated token is a flag VALUE, not a package name
+# (e.g. `npm install --prefix /tmp/eval @fission-ai/openspec`).
+_VALUE_FLAGS = frozenset({
+    "--prefix", "-C", "-r", "--requirement", "-c", "--constraint",
+    "-i", "--index-url", "--extra-index-url", "-f", "--find-links",
+    "-t", "--target", "--root", "--registry",
+})
 
 # A package token that is really a placeholder / prose fragment, not installable.
 PLACEHOLDER = re.compile(r"^\.+$|\.\.\.|[<>{}|&]|^-|,$|"
@@ -770,8 +783,14 @@ def _install_packages(rest):
     which is what keeps `pip install 'markitdown[all]'` resolving as `markitdown`.
     """
     out = []
+    skip_next = False
     for tok in rest.split():
+        if skip_next:
+            skip_next = False
+            continue
         if tok.startswith("-"):
+            if tok in _VALUE_FLAGS:
+                skip_next = True
             continue
         pkg = PKG_CLEAN(tok)
         if not pkg or PLACEHOLDER.search(pkg) or not _PKG_TOKEN.match(pkg):
@@ -780,40 +799,93 @@ def _install_packages(rest):
     return out
 
 
+_FENCE_OPEN = re.compile(r"^ {0,3}(`{3,}|~{3,})")
+_SHELL_PROMPT = re.compile(r"^\$ +")
+_NOT_RUN = re.compile(r"\bnot run\b", re.IGNORECASE)
+_SINGLE_PATTERNS = (
+    (re.compile(r"^cargo install +([A-Za-z0-9._-]+)"), "crates"),
+    (re.compile(r"^npx +(?:-y +)?(@?[A-Za-z0-9._/-]+)"), "npm"),
+    # `claude plugin marketplace add <owner/repo>` is the real form. `claude
+    # install-plugin` / `install-skill` — what STACK.md told a reader to run for
+    # ten months — are not subcommands at all, and this pattern resolved their
+    # ARGUMENT (the repo exists) while never asking whether the VERB does (#487).
+    (re.compile(r"claude plugins? marketplace add +([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)"), "gh"),
+)
+_MULTI_PATTERNS = ((_PIP_INSTALL, "pypi"), (_NPM_INSTALL, "npm"))
+
+
+def _extract_cmd(cmd):
+    """Yield (kind, package) from one install-like shell command string."""
+    cmd = _SHELL_PROMPT.sub("", cmd.strip())
+    if not cmd or cmd.startswith("#"):
+        return
+    for pat, kind in _MULTI_PATTERNS:
+        mm = pat.match(cmd)
+        if mm:
+            for pkg in _install_packages(mm.group(1)):
+                yield kind, pkg
+            return
+    for pat, kind in _SINGLE_PATTERNS:
+        mm = pat.match(cmd)
+        if mm:
+            pkg = PKG_CLEAN(mm.group(1))
+            if pkg and not PLACEHOLDER.search(pkg):
+                yield kind, pkg
+
+
 def extract_installs(text):
-    """Yield (kind, package) from install-like commands in markdown."""
-    for m in re.finditer(r"`([^`]*)`", text):
+    """Yield (kind, package) from install-like commands in markdown.
+
+    Extracts from BOTH inline backtick spans outside fenced code blocks AND lines
+    inside fenced code blocks (```` ``` ```` / `~~~`). This is the intentional
+    inverse of `check-links.py`: that gate strips fenced blocks because a link
+    inside code is sample text, whereas an install command inside a fenced block
+    is the highest-signal hands-on command an evaluation records (#550).
+    """
+    lines = text.splitlines(keepends=True)
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+    prose_parts = []
+    for raw_line in lines:
+        stripped = raw_line.lstrip()
+        if not in_fence:
+            fm = _FENCE_OPEN.match(raw_line)
+            if fm:
+                marker = fm.group(1)
+                in_fence = True
+                fence_char = marker[0]
+                fence_len = len(marker)
+                prose_parts.append("\n")
+                continue
+            prose_parts.append(raw_line)
+        else:
+            close = re.match(rf"^ {{0,3}}{re.escape(fence_char)}{{{fence_len},}}\s*$", raw_line)
+            if close:
+                in_fence = False
+                fence_char = ""
+                fence_len = 0
+                continue
+            # Skip fenced lines explicitly marked `(not run)` / `not run` (e.g.
+            # `# standalone Node CLI (not run)`), then strip trailing `# ...`
+            # comments BEFORE running matchers/negation so comments like
+            # `cargo install abtop  # NOT npx abtop` keep `abtop`.
+            if _NOT_RUN.search(stripped):
+                continue
+            cmd_part = re.sub(r"\s+#.*$", "", stripped).strip()
+            if not cmd_part or cmd_part.startswith("#"):
+                continue
+            yield from _extract_cmd(cmd_part)
+
+    # Inline backtick spans outside fenced blocks only (never double-extract).
+    prose = "".join(prose_parts)
+    for m in re.finditer(r"`([^`]*)`", prose):
         cmd = m.group(1).strip()
         # skip commands framed as the WRONG/non-existent option (correction notes), either side
-        window = text[max(0, m.start() - 70):m.end() + 60]
+        window = prose[max(0, m.start() - 70):m.end() + 60]
         if NEGATION.search(window):
             continue
-        # Multi-package forms first: these consume the whole tail of the command.
-        multi = ((_PIP_INSTALL, "pypi"), (_NPM_INSTALL, "npm"))
-        matched = False
-        for pat, kind in multi:
-            mm = pat.match(cmd)
-            if mm:
-                matched = True
-                for pkg in _install_packages(mm.group(1)):
-                    yield kind, pkg
-                break
-        if matched:
-            continue
-        for pat, kind in [
-            (r"^cargo install +([A-Za-z0-9._-]+)", "crates"),
-            (r"^npx +(?:-y +)?(@?[A-Za-z0-9._/-]+)", "npm"),
-            # `claude plugin marketplace add <owner/repo>` is the real form. `claude
-            # install-plugin` / `install-skill` — what STACK.md told a reader to run for
-            # ten months — are not subcommands at all, and this pattern resolved their
-            # ARGUMENT (the repo exists) while never asking whether the VERB does (#487).
-            (r"claude plugins? marketplace add +([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)", "gh"),
-        ]:
-            mm = re.match(pat, cmd)
-            if mm:
-                pkg = PKG_CLEAN(mm.group(1))
-                if pkg and not PLACEHOLDER.search(pkg):
-                    yield kind, pkg
+        yield from _extract_cmd(cmd)
 
 def audit_installs(ctx):
     """Detector A: every install command must point at a real artifact.

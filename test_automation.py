@@ -1752,6 +1752,57 @@ class TestInstallExtractor(unittest.TestCase):
         self.assertEqual(self._ex("npm i -g @qwen-code/qwen-code"),
                          [("npm", "@qwen-code/qwen-code")])
 
+    def test_version_pins_resolve_to_base_package_name(self):
+        """#550: an embedded `@1.2.3` or `==1.2.3` pin used to fail `_PKG_TOKEN` and
+        silently return [] instead of checking the base package name."""
+        self.assertEqual(self._ex("npm i tdd-guard@1.7.0"), [("npm", "tdd-guard")])
+        self.assertEqual(self._ex("npm i agent-browser@0.34.0"), [("npm", "agent-browser")])
+        self.assertEqual(self._ex("npm install @agentmemory/agentmemory@0.9.30"),
+                         [("npm", "@agentmemory/agentmemory")])
+        self.assertEqual(self._ex("npm i @playwright/cli@0.1.22 @playwright/mcp@0.0.83"),
+                         [("npm", "@playwright/cli"), ("npm", "@playwright/mcp")])
+        self.assertEqual(self._ex("pip install headroom-ai==0.27.0"), [("pypi", "headroom-ai")])
+        self.assertEqual(self._ex("pip install 'markitdown[all]==0.1.0'"), [("pypi", "markitdown")])
+        self.assertEqual(self._ex("pip install requests>=2.0 httpx~=0.27"),
+                         [("pypi", "requests"), ("pypi", "httpx")])
+
+    def test_value_taking_flags_skip_their_argument(self):
+        """`npm install --prefix /tmp/dir @scope/pkg` must skip `/tmp/dir` and still
+        extract `@scope/pkg`."""
+        self.assertEqual(
+            self._ex("npm install --prefix /tmp/eval-openspec/npm @fission-ai/openspec"),
+            [("npm", "@fission-ai/openspec")],
+        )
+
+    def test_fenced_code_blocks_are_extracted_without_double_counting(self):
+        """#550: hands-on evals put real install commands inside fenced blocks, which
+        used to be completely invisible while inline backticks were checked."""
+        md = (
+            "```bash\n"
+            "# setup\n"
+            "pip install a2ui-agent-sdk          # Python SDK (not run)\n"
+            "$ npm i agent-browser@0.34.0\n"
+            "npm install -g flowise && npx flowise start\n"
+            "cargo install abtop   # Rust/crates.io — NOT npx abtop\n"
+            "pip install headroom-ai\n"
+            "```\n"
+            "~~~sh\n"
+            "npm install repomix@latest\n"
+            "~~~\n"
+            "And inline `pip install graphifyy` outside fences.\n"
+        )
+        self.assertEqual(
+            list(audit.extract_installs(md)),
+            [
+                ("npm", "agent-browser"),
+                ("npm", "flowise"),
+                ("crates", "abtop"),
+                ("pypi", "headroom-ai"),
+                ("npm", "repomix"),
+                ("pypi", "graphifyy"),
+            ],
+        )
+
     def test_the_other_forms_are_untouched(self):
         self.assertEqual(self._ex("npx ccusage@latest daily --json"), [("npm", "ccusage")])
         self.assertEqual(self._ex("cargo install ripgrep"), [("crates", "ripgrep")])
