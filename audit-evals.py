@@ -734,16 +734,21 @@ def crates_exists(pkg): return http_status(f"https://crates.io/api/v1/crates/{pk
 # npm version/tag pins (`pkg@1.2.3`, `@scope/pkg@1.2.3`, `pkg@latest`). The lookbehind
 # `(?<=.)` preserves a leading `@` on scoped npm packages (`@scope/pkg` has no second
 # `@`, and `@[^@/]+$` never matches across `/`).
-PKG_CLEAN = lambda s: re.sub(r"(?<=.)@[^@/]+$", "",
+PKG_CLEAN = lambda s: re.sub(r"(?<=.)@[^@/]*$", "",
                              re.sub(r"[<>=!~].*|\[.*?\]|['\"]", "", s)).strip()
 
-# Flags whose next whitespace-separated token is a flag VALUE, not a package name
-# (e.g. `npm install --prefix /tmp/eval @fission-ai/openspec`).
-_VALUE_FLAGS = frozenset({
-    "--prefix", "-C", "-r", "--requirement", "-c", "--constraint",
+# Per-ecosystem flags whose next whitespace-separated token is a flag VALUE, not a
+# package name. Kept separate because `-f` means `--find-links <url>` in pip and
+# `--force` (boolean) in npm.
+_PIP_VALUE_FLAGS = frozenset({
+    "-r", "--requirement", "-c", "--constraint",
     "-i", "--index-url", "--extra-index-url", "-f", "--find-links",
-    "-t", "--target", "--root", "--registry",
+    "-t", "--target", "--prefix", "--root",
 })
+_NPM_VALUE_FLAGS = frozenset({
+    "--prefix", "-C", "--registry",
+})
+_SHELL_OPS = frozenset({"&&", "||", "|", ";"})
 
 # A package token that is really a placeholder / prose fragment, not installable.
 PLACEHOLDER = re.compile(r"^\.+$|\.\.\.|[<>{}|&]|^-|,$|"
@@ -764,7 +769,7 @@ _NPM_INSTALL = re.compile(r"^npm +(?:install|i|add) +(.*)$")
 _PIP_INSTALL = re.compile(r"^pip(?:x| install| ) *install +(.*)$")
 
 
-def _install_packages(rest):
+def _install_packages(rest, value_flags=()):
     """Every package on the tail of an install command, in order.
 
     `npm install a b c` installs three packages and the extractor used to check `a`, so
@@ -786,10 +791,12 @@ def _install_packages(rest):
     skip_next = False
     for tok in rest.split():
         if skip_next:
+            if tok in _SHELL_OPS:
+                break
             skip_next = False
             continue
         if tok.startswith("-"):
-            if tok in _VALUE_FLAGS:
+            if tok in value_flags:
                 skip_next = True
             continue
         pkg = PKG_CLEAN(tok)
@@ -811,7 +818,10 @@ _SINGLE_PATTERNS = (
     # ARGUMENT (the repo exists) while never asking whether the VERB does (#487).
     (re.compile(r"claude plugins? marketplace add +([A-Za-z0-9._-]+/[A-Za-z0-9._-]+)"), "gh"),
 )
-_MULTI_PATTERNS = ((_PIP_INSTALL, "pypi"), (_NPM_INSTALL, "npm"))
+_MULTI_PATTERNS = (
+    (_PIP_INSTALL, "pypi", _PIP_VALUE_FLAGS),
+    (_NPM_INSTALL, "npm", _NPM_VALUE_FLAGS),
+)
 
 
 def _extract_cmd(cmd):
@@ -819,10 +829,10 @@ def _extract_cmd(cmd):
     cmd = _SHELL_PROMPT.sub("", cmd.strip())
     if not cmd or cmd.startswith("#"):
         return
-    for pat, kind in _MULTI_PATTERNS:
+    for pat, kind, value_flags in _MULTI_PATTERNS:
         mm = pat.match(cmd)
         if mm:
-            for pkg in _install_packages(mm.group(1)):
+            for pkg in _install_packages(mm.group(1), value_flags):
                 yield kind, pkg
             return
     for pat, kind in _SINGLE_PATTERNS:

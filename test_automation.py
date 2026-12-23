@@ -1765,14 +1765,23 @@ class TestInstallExtractor(unittest.TestCase):
         self.assertEqual(self._ex("pip install 'markitdown[all]==0.1.0'"), [("pypi", "markitdown")])
         self.assertEqual(self._ex("pip install requests>=2.0 httpx~=0.27"),
                          [("pypi", "requests"), ("pypi", "httpx")])
+        self.assertEqual(self._ex("npm i realpkg@>=1.0.0 @scope/realpkg@~1.0.0"),
+                         [("npm", "realpkg"), ("npm", "@scope/realpkg")])
 
     def test_value_taking_flags_skip_their_argument(self):
         """`npm install --prefix /tmp/dir @scope/pkg` must skip `/tmp/dir` and still
-        extract `@scope/pkg`."""
+        extract `@scope/pkg`, while npm `-f` (`--force`) is boolean and pip `-f` takes
+        a find-links URL."""
         self.assertEqual(
             self._ex("npm install --prefix /tmp/eval-openspec/npm @fission-ai/openspec"),
             [("npm", "@fission-ai/openspec")],
         )
+        self.assertEqual(self._ex("npm install -f lodash"), [("npm", "lodash")])
+        self.assertEqual(
+            self._ex("pip install -f https://example.com/wheels requests"),
+            [("pypi", "requests")],
+        )
+        self.assertEqual(self._ex("npm install --prefix && npm run build"), [])
 
     def test_fenced_code_blocks_are_extracted_without_double_counting(self):
         """#550: hands-on evals put real install commands inside fenced blocks, which
@@ -1782,6 +1791,7 @@ class TestInstallExtractor(unittest.TestCase):
             "# setup\n"
             "pip install a2ui-agent-sdk          # Python SDK (not run)\n"
             "$ npm i agent-browser@0.34.0\n"
+            "echo `pip install nested-should-not-count`\n"
             "npm install -g flowise && npx flowise start\n"
             "cargo install abtop   # Rust/crates.io — NOT npx abtop\n"
             "pip install headroom-ai\n"
