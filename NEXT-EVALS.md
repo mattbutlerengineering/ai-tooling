@@ -2,7 +2,7 @@
 
 The 1154 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 130 distinct values across these 1154 leads (485 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 131 distinct values across these 1154 leads (484 have zero overlap pressure; largest tie: 114) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -98,8 +98,8 @@ _Listing 12 of 787 — rerun `python3 triage.py` and read the source for the tai
 | jscodeshift | Plan | 11.1 | pressure 1, gap 7.1 | `/triage-lead jscodeshift` |
 | LibCST | Plan | 9.1 | pressure 0, gap 7.1 | `/triage-lead LibCST` |
 | buildwithclaude | Reference | 33.5 | pressure 12, gap 7.5 | `/triage-lead buildwithclaude` |
-| CLIProxyAPI | Implement | 33.2 | pressure 13, gap 7.2 | `/triage-lead CLIProxyAPI` |
 | gstack | Implement | 33.2 | pressure 12, gap 7.2 | `/triage-lead gstack` |
+| CLIProxyAPI | Implement | 33.2 | pressure 13, gap 7.2 | `/triage-lead CLIProxyAPI` |
 | opik | Outer Loop | 32.0 | pressure 12, gap 8.0 | `/triage-lead opik` |
 | ruflo | Implement | 31.2 | pressure 11, gap 7.2 | `/triage-lead ruflo` |
 | reporails/cli | Plan | 31.1 | pressure 12, gap 7.1 | `/triage-lead reporails/cli` |
