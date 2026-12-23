@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1579 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1585 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -108,6 +108,12 @@ All 1579 tools from CATALOG.md with dev loop stage, automation capability, prici
 | neuromesh | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | symbolpeek-mcp | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | ts-morph | tool | | ✓ | CONDITIONAL | RUN |
+| ast-grep | tool | ✓ | ✓ | discovery-log | REVIEW |
+| codemod | framework | ✓ | ✓ | discovery-log | REVIEW |
+| jscodeshift | tool | ✓ | ✓ | discovery-log | REVIEW |
+| comby | tool | ✓ | ✓ | discovery-log | REVIEW |
+| gritql | tool | ✓ | ✓ | discovery-log | REVIEW |
+| LibCST | framework | ✓ | ✓ | discovery-log | REVIEW |
 | repowise | tool | ✓ | ✓/$ | discovery-log | REVIEW |
 | PocketFlow-Tutorial-Codebase-Knowledge | tool | ✓ | ✓ | discovery-log | REVIEW |
 | Vesalius | tool | ✓ | | SKIP | SOURCE-ONLY |
@@ -1663,7 +1669,7 @@ All 1579 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 147 | 44 | 6 | 30% |
+| Plan | 153 | 44 | 6 | 29% |
 | Implement | 479 | 132 | 4 | 28% |
 | Verify | 81 | 24 | 2 | 30% |
 | Review | 217 | 42 | 3 | 19% |
@@ -1675,4 +1681,4 @@ All 1579 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 88 | 20 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1579** | **410** | **34** | **26%** |
+| **Total** | **1585** | **410** | **34** | **26%** |
