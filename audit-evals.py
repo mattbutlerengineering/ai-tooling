@@ -4473,8 +4473,48 @@ def audit_claude_verbs(ctx):
     return findings, walked
 
 
+# ---------------------------------------------------------------- AM. case-colliding paths
+# Linux CI runs on a case-sensitive filesystem, so two tracked files differing only in
+# case (e.g. `evaluations/Foo.md` and `evaluations/foo.md`) coexist there while colliding
+# on macOS APFS — under-counting `evaluations/` locally, overwriting eval evidence on
+# checkout, and leaving every fresh macOS clone dirty (#886).
+def _find_case_collisions(paths):
+    """Return sorted groups of paths that collide when lowercased."""
+    by_lower = collections.defaultdict(list)
+    for raw in paths:
+        norm = raw.replace("\\", "/")
+        by_lower[norm.lower()].append(norm)
+    return [sorted(group) for _, group in sorted(by_lower.items()) if len(group) > 1]
+
+
+def _tracked_or_walked_paths(root):
+    """Tracked paths via `git ls-files -z`, falling back to walking `root` outside git."""
+    skip_dirs = {".git", ".venv", "__pycache__", ".mypy_cache", ".ruff_cache", "node_modules"}
+    try:
+        r = subprocess.run(["git", "-C", root, "ls-files", "-z"],
+                           capture_output=True, text=True, check=False, timeout=TIMEOUT)
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        r = None
+    if r is not None and r.returncode == 0:
+        return [p for p in r.stdout.split("\0") if p]
+    found = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = sorted(d for d in dirnames if d not in skip_dirs)
+        for fn in sorted(filenames):
+            rel = os.path.relpath(os.path.join(dirpath, fn), root)
+            found.append(rel.replace(os.sep, "/"))
+    return found
+
+
+def audit_case_collisions(ctx):
+    """Detector AM (#886, offline gate): flag tracked paths differing only by case.
+    Returns (collisions, total_paths_checked)."""
+    paths = _tracked_or_walked_paths(ctx.root)
+    return _find_case_collisions(paths), len(paths)
+
+
 OFFLINE_GATES = ("--fabrication", "--verdicts", "--comparison", "--drift",
-                 "--verdict-evidence", "--rows", "--bulk-triage")
+                 "--verdict-evidence", "--rows", "--bulk-triage", "--case-collisions")
 # With no flags at all: the offline gates plus the network install resolver.
 DEFAULT_GATES = (*OFFLINE_GATES, "--installs")
 # Opt-in reports. Never in the default set; never affect the exit code.
@@ -4526,6 +4566,7 @@ def main():
     do_vev = "--verdict-evidence" in want    # offline gate (#71)
     do_rows = "--rows" in want               # offline gate (#198)
     do_bulk = "--bulk-triage" in want        # offline gate
+    do_case = "--case-collisions" in want    # offline gate (#886)
     do_links = "--links" in want             # opt-in: ~450 network requests, slow
     do_archived = "--archived" in want       # opt-in: ~450 gh-api calls; report-only
     do_skills = "--skills" in want           # opt-in report (does not affect exit code)
@@ -4698,6 +4739,15 @@ def main():
                       f"(graduate the eval to MEASURED/RUN, or add a not-run disclaimer)")
         else:
             print("  OK — every ADOPT/KEEP eval is run-backed (MEASURED/RUN) or carries a disclaimer")
+    if do_case:
+        collisions, total_paths = audit_case_collisions(ctx)
+        print(f"== AM. case-colliding paths — {total_paths} path(s) checked ==")
+        if collisions:
+            rc = 1
+            for group in collisions:
+                print(f"  COLLISION {' <-> '.join(group)}")
+        else:
+            print("  OK — no case-colliding paths")
     if do_links:
         problems, unknowns, total = audit_links(ctx)
         checked = total - len(unknowns)
