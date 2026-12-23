@@ -39,3 +39,7 @@ _Triaged 2026-08-13 by the P2 challenger band._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [tokentab](https://github.com/wzchav/tokentab) | tool | CLI turning Claude Code, Codex, and Gemini CLI session logs into cost reports by model/project/day | Multi-CLI coding-agent spend isn't visible without parsing each tool's session logs by hand | ccusage, claude-monitor, codeburn |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

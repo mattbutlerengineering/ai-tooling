@@ -1,6 +1,6 @@
 # Evaluation: deep-code-review (Perun)
 
-**Repo:** [remigiusz-antczak/deep-code-review](https://github.com/remigiusz-antczak/deep-code-review)
+**Repo:** [protocol/perun](https://github.com/protocol/perun)
 **Stars:** 1 | **Last updated:** 2026-09-21 (pushed) | **License:** MIT
 **Last verified:** 2026-09-21
 **Last triaged:** 2026-09-21  <!-- triaged: bulk -->
@@ -47,4 +47,4 @@ _Triaged 2026-09-21 by the P2 challenger band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with | Ships inside |
 |------|------|-----------|-------------------|---------------|--------------|
-| [deep-code-review (Perun)](https://github.com/remigiusz-antczak/deep-code-review) | skill | Evidence-grounded code-review skill (MIT) — severity-ranked audits across correctness, security, AI/LLM safety, data quality, performance, and reliability | Agent-run review is inconsistent and can fabricate findings; want a reproducible, evidence-grounded audit bar across any language or agent | vet, brooks-lint, code-review, pr-review-toolkit |  |
+| [deep-code-review (Perun)](https://github.com/protocol/perun) | skill | Evidence-grounded code-review skill (MIT) — severity-ranked audits across correctness, security, AI/LLM safety, data quality, performance, and reliability | Agent-run review is inconsistent and can fabricate findings; want a reproducible, evidence-grounded audit bar across any language or agent | vet, brooks-lint, code-review, pr-review-toolkit |  |

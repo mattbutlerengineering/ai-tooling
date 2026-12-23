@@ -1,6 +1,6 @@
 # Evaluation: crosscheck
 
-**Repo:** [Atribyra/crosscheck](https://github.com/Atribyra/crosscheck)
+**Repo:** [zerodeltatrade/crosscheck](https://github.com/zerodeltatrade/crosscheck)
 **Stars:** 41 | **Last updated:** 2026-11-19 (pushed) | **License:** MIT
 **Last verified:** 2026-11-29
 **Last triaged:** 2026-11-29  <!-- triaged: bulk -->

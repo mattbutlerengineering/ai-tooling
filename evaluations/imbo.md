@@ -1,6 +1,6 @@
 # Evaluation: imbo
 
-**Repo:** [Bearisbug/imbo](https://github.com/Bearisbug/imbo)
+**Repo:** [imbo-dev/imbo](https://github.com/imbo-dev/imbo)
 **Stars:** 16 | **Last updated:** 2026-10-28 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-10-28
 **Last triaged:** 2026-10-28  <!-- triaged: bulk -->
@@ -31,4 +31,4 @@ P3 backlog. Left at `discovery-log`; its cross-tool and cross-person messaging (
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [imbo](https://github.com/Bearisbug/imbo) | tool | Instant messaging between coding-agent sessions (Apache-2.0, Rust) — Claude Code, Codex, opencode, Cursor CLI, and others, across tools and to other people's agents | Coding-agent sessions running in parallel, even across different tools or people, have no direct way to message each other | agent-link, succubus, reason-network, multiplayer-ai |
+| [imbo](https://github.com/imbo-dev/imbo) | tool | Instant messaging between coding-agent sessions (Apache-2.0, Rust) — Claude Code, Codex, opencode, Cursor CLI, and others, across tools and to other people's agents | Coding-agent sessions running in parallel, even across different tools or people, have no direct way to message each other | agent-link, succubus, reason-network, multiplayer-ai |

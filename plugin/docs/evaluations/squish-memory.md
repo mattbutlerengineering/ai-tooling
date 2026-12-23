@@ -1,6 +1,6 @@
 # Evaluation: squish-memory
 
-**Repo:** [michielhdoteth/squish](https://github.com/michielhdoteth/squish) (npm: [`squish-memory`](https://www.npmjs.com/package/squish-memory))
+**Repo:** [michielhdoteth/squish-memory](https://github.com/michielhdoteth/squish-memory) (npm: [`squish-memory`](https://www.npmjs.com/package/squish-memory))
 **Stars:** 4 | **Last updated:** 2026-06-15 (created 2026-01-13) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Dev loop stage:** Reflect
@@ -70,7 +70,7 @@ Verified in source: 3 Claude Code hooks (`SessionStart` sync / `Stop` + `Session
 
 **SKIP**
 
-squish-memory is a real, correctly-identified local-first memory runtime ([michielhdoteth/squish](https://github.com/michielhdoteth/squish), npm `squish-memory`) with a sound architecture — SQLite-default, zero-API local embeddings, a lean 3-hook Claude Code footprint, a three-layer memory model, and more test/security hygiene than its 4 stars imply. But it is **a thinner, less-proven duplicate of tools the catalog already has**, not an additive capability. Its differentiators are exactly the ones already covered: SQLite + local-embeddings memory is claude-mem's (ADOPT) territory; broad cross-agent reach is memsearch's (CONDITIONAL); raw "sessions as evidence" recall is longhand's (CONDITIONAL) lossless-transcript thesis. It beats none of them on its own axis — it has 4 stars and one author against claude-mem's mature ecosystem, memsearch's 2.1K-star vendor backing, and longhand's verbatim-recall depth — and it layers a SaaS funnel on top. For this Claude Code-centric user, claude-mem + OMEGA already cover durable memory and decision recall, with memsearch/longhand cataloged for the cross-agent and forensic-recall edge cases. There is no gap squish-memory fills.
+squish-memory is a real, correctly-identified local-first memory runtime ([michielhdoteth/squish](https://github.com/michielhdoteth/squish-memory), npm `squish-memory`) with a sound architecture — SQLite-default, zero-API local embeddings, a lean 3-hook Claude Code footprint, a three-layer memory model, and more test/security hygiene than its 4 stars imply. But it is **a thinner, less-proven duplicate of tools the catalog already has**, not an additive capability. Its differentiators are exactly the ones already covered: SQLite + local-embeddings memory is claude-mem's (ADOPT) territory; broad cross-agent reach is memsearch's (CONDITIONAL); raw "sessions as evidence" recall is longhand's (CONDITIONAL) lossless-transcript thesis. It beats none of them on its own axis — it has 4 stars and one author against claude-mem's mature ecosystem, memsearch's 2.1K-star vendor backing, and longhand's verbatim-recall depth — and it layers a SaaS funnel on top. For this Claude Code-centric user, claude-mem + OMEGA already cover durable memory and decision recall, with memsearch/longhand cataloged for the cross-agent and forensic-recall edge cases. There is no gap squish-memory fills.
 
 KEEP the catalog entry (now linked to the verified repo) as a discovery record; re-evaluate only if it gains independent contributors, a stable post-cloud-launch trajectory, and reproducible retrieval benchmarks that beat the incumbents.
 
@@ -78,4 +78,4 @@ KEEP the catalog entry (now linked to the verified repo) as a discovery record; 
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [squish-memory](https://github.com/michielhdoteth/squish) | MCP server | Local-first persistent memory runtime for AI agents — SQLite + local embeddings + knowledge graph, hybrid recall, cross-agent, no API key | Agents forget across sessions; CLAUDE.md-style files cap out and don't work across tools — needs durable, searchable, cross-agent memory | claude-mem, OMEGA, server-memory, memsearch, longhand, mem0, agentmemory |
+| [squish-memory](https://github.com/michielhdoteth/squish-memory) | MCP server | Local-first persistent memory runtime for AI agents — SQLite + local embeddings + knowledge graph, hybrid recall, cross-agent, no API key | Agents forget across sessions; CLAUDE.md-style files cap out and don't work across tools — needs durable, searchable, cross-agent memory | claude-mem, OMEGA, server-memory, memsearch, longhand, mem0, agentmemory |

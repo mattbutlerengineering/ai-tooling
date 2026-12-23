@@ -8,6 +8,8 @@
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
+> **Archived upstream** (last push `2026-07`, verified `2026-12-23` — read-only).
+
 ---
 
 ## What it does

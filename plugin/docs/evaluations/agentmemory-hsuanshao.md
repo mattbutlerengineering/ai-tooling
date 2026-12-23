@@ -1,6 +1,6 @@
 # Evaluation: AgentMemory (hsuanshao)
 
-**Repo:** [hsuanshao/AgentMemory](https://github.com/hsuanshao/AgentMemory)
+**Repo:** [hsuanshao/TeamAgentMemory](https://github.com/hsuanshao/TeamAgentMemory)
 **Stars:** n/a (no `repo-metadata.json` record for this slug; no fresh lookup in this pass) | **Last updated:** n/a (upstream HEAD at test time: 2026-10-23) | **License:** BUSL-1.1 (read from the cloned `LICENSE`, not the metadata cache)
 **Last verified:** 2026-10-23
 **Last triaged:** 2026-10-23  <!-- triaged: bulk -->
@@ -20,7 +20,7 @@ Self-hosted team memory service for AI agents, written in Rust (`memory-core`, t
 **Hands-on** — cloned `hsuanshao/AgentMemory` at HEAD (commit dated 2026-10-23, crate version 0.4.1), built `memory-server` and `amem` with `cargo build --release` (Rust 1.97, Linux, 4 cores), started the server with no LLM and no embedding provider configured, and drove its HTTP API with a fixed planted-fact fixture. Also ran the upstream `cargo test --workspace` suite.
 
 ```
-git clone --depth 1 https://github.com/hsuanshao/agentmemory
+git clone --depth 1 https://github.com/hsuanshao/TeamAgentMemory
 cargo build --release -p memory-server -p memory-client     # Finished in 4m 36s
 AGENT_MEMORY_API_KEY=evalkey AGENT_MEMORY_DATA_DIR=./data AGENT_MEMORY_HOST=127.0.0.1 AGENT_MEMORY_PORT=8420 memory-server
   -> memory-core listening addr=127.0.0.1:8420 auth=true llm=false embedding=false
@@ -82,4 +82,4 @@ isolation / safety probes (second user "bob", member of the same team):
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [AgentMemory (hsuanshao)](https://github.com/hsuanshao/AgentMemory) | tool | Self-hosted team memory service for AI agents (⚠️ no license; Rust) — layered L0→L3 memory, async LLM distillation, hybrid BM25+vector recall, department/team isolation | Agent-memory tools assume a single user; teams of agents working together have no shared, isolated, persistent memory service | agentmemory, friday, okf-agent-memory |
+| [AgentMemory (hsuanshao)](https://github.com/hsuanshao/TeamAgentMemory) | tool | Self-hosted team memory service for AI agents (⚠️ no license; Rust) — layered L0→L3 memory, async LLM distillation, hybrid BM25+vector recall, department/team isolation | Agent-memory tools assume a single user; teams of agents working together have no shared, isolated, persistent memory service | agentmemory, friday, okf-agent-memory |

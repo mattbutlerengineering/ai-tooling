@@ -1,6 +1,6 @@
 # Evaluation: app-security-skills
 
-**Repo:** [defi0x1/app-security-skills](https://github.com/defi0x1/app-security-skills)
+**Repo:** [defi0x1/provesec](https://github.com/defi0x1/provesec)
 **Stars:** 10 | **Last updated:** 2026-10-19 (pushed) | **License:** MIT
 **Last verified:** 2026-10-24
 **Last triaged:** 2026-10-24  <!-- triaged: bulk -->
@@ -39,4 +39,4 @@ _Triaged 2026-10-24 by the P2 challenger band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [app-security-skills](https://github.com/defi0x1/app-security-skills) | skill | Code review skill (MIT) combining security and quality in one pass, labeling unproven findings "needs validation" | Automated review either buries findings in plausible-sounding noise or misses the bug living in the gap between two components | code-review, brooks-lint, cdmx-in/security-review |
+| [app-security-skills](https://github.com/defi0x1/provesec) | skill | Code review skill (MIT) combining security and quality in one pass, labeling unproven findings "needs validation" | Automated review either buries findings in plausible-sounding noise or misses the bug living in the gap between two components | code-review, brooks-lint, cdmx-in/security-review |

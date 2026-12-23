@@ -1,6 +1,6 @@
 # Evaluation: mem-forge
 
-**Repo:** [dodo-labs-ai/mem-forge](https://github.com/dodo-labs-ai/mem-forge)
+**Repo:** [dodo-labs-ai/apive](https://github.com/dodo-labs-ai/apive)
 **Stars:** 24 | **Last updated:** 2026-11-01 (pushed) | **License:** NOASSERTION (no LICENSE file detected)
 **Last verified:** 2026-11-01
 **Last triaged:** 2026-11-01  <!-- triaged: bulk -->
@@ -29,4 +29,4 @@ _Triaged 2026-11-01 by the P2 challenger band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [mem-forge](https://github.com/dodo-labs-ai/mem-forge) | MCP server | Team memory layer for AI agents (⚠️ no declared license) — cited, continuously updated shared knowledge | Each agent starts a project with none of the team's accumulated knowledge, re-learning what was already written down | claude-mem, OMEGA, mem0 |
+| [mem-forge](https://github.com/dodo-labs-ai/apive) | MCP server | Team memory layer for AI agents (⚠️ no declared license) — cited, continuously updated shared knowledge | Each agent starts a project with none of the team's accumulated knowledge, re-learning what was already written down | claude-mem, OMEGA, mem0 |

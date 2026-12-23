@@ -1,6 +1,6 @@
 # Evaluation: lessloc
 
-**Repo:** [rextail-ai/lessloc](https://github.com/rextail-ai/lessloc)
+**Repo:** [starswallow/lessloc](https://github.com/starswallow/lessloc)
 **Stars:** 101 | **Last updated:** 2026-10-23 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-10-23
 **Last triaged:** 2026-10-23  <!-- triaged: bulk -->
@@ -40,4 +40,4 @@ Left, not SKIPped._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [lessloc](https://github.com/rextail-ai/lessloc) | tool | Agent-hook gate (Apache-2.0) keeping Claude Code, Codex, Copilot, Gemini CLI, and Cursor to the least code that does the job — flags dead and duplicate code as it's written | Coding agents accrete more code than a task needs, leaving dead/duplicate code behind with nothing gating it at write time | skylos, ratchet, cyclomatic-complexity-skill |
+| [lessloc](https://github.com/starswallow/lessloc) | tool | Agent-hook gate (Apache-2.0) keeping Claude Code, Codex, Copilot, Gemini CLI, and Cursor to the least code that does the job — flags dead and duplicate code as it's written | Coding agents accrete more code than a task needs, leaving dead/duplicate code behind with nothing gating it at write time | skylos, ratchet, cyclomatic-complexity-skill |

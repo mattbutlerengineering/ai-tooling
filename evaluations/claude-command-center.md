@@ -1,6 +1,6 @@
 # Evaluation: claude-command-center
 
-**Repo:** [amirfish1/claude-command-center](https://github.com/amirfish1/claude-command-center)
+**Repo:** [amirfish1/ccc](https://github.com/amirfish1/ccc)
 **Stars:** 182 | **Last updated:** 2026-10-11 (pushed) | **License:** FSL-1.1-MIT (source-available; converts to MIT 2 years after each release — releases before 2026-07-28 are already MIT)
 **Last verified:** 2026-10-11
 **Last triaged:** 2026-10-11  <!-- triaged: bulk -->
@@ -26,7 +26,7 @@ not STACK picks), so this is not a P2 redundancy call — see Triage note.
 
 ## Catalog entry
 
-| [claude-command-center](https://github.com/amirfish1/claude-command-center) | tool | Local dashboard (FSL-1.1-MIT, converts to MIT after 2 years) tracking sessions across 8 coding-agent CLIs and flagging which one needs your input | Running several coding-agent CLIs in parallel gives no single view of which session is stalled waiting on you | agent-of-empires, vibe-kanban, Nimbalyst |  |
+| [claude-command-center](https://github.com/amirfish1/ccc) | tool | Local dashboard (FSL-1.1-MIT, converts to MIT after 2 years) tracking sessions across 8 coding-agent CLIs and flagging which one needs your input | Running several coding-agent CLIs in parallel gives no single view of which session is stalled waiting on you | agent-of-empires, vibe-kanban, Nimbalyst |  |
 
 ## Triage note
 

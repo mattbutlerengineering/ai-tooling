@@ -21,7 +21,7 @@ We did **not** install or run this tool. This evaluation is source-grounded only
 
 ## Verdict
 
-**discovery-log — tentative read** — catalogued today; no hands-on run yet.
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.
 
 ## Triage note
 

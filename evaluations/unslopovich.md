@@ -1,6 +1,6 @@
 # Evaluation: unslopovich
 
-**Repo:** [erkamyaman/unslopovich](https://github.com/erkamyaman/unslopovich)
+**Repo:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
 **Stars:** 195 | **Last updated:** 2026-11-17 (pushed) | **License:** MIT
 **Last verified:** 2026-11-17
 **Last triaged:** 2026-11-17  <!-- triaged: bulk -->
@@ -39,4 +39,4 @@ _Triaged 2026-11-17 by the P3 backlog band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [unslopovich](https://github.com/erkamyaman/unslopovich) | skill | Agent skill (MIT) that finds and fixes AI-looking UI/UX across mobile, web, and websites | AI-built interfaces read as generic and AI-generated with no dedicated skill catching and fixing that drift | phyll, anti-slop, pixelpact |
+| [unslopovich](https://github.com/erkamyaman/unslop-anything) | skill | Agent skill (MIT) that finds and fixes AI-looking UI/UX across mobile, web, and websites | AI-built interfaces read as generic and AI-generated with no dedicated skill catching and fixing that drift | phyll, anti-slop, pixelpact |

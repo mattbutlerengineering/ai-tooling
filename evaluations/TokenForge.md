@@ -46,3 +46,7 @@ Left, not SKIPped._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [TokenForge](https://github.com/speedydivid/TokenForge) | tool | Context-window optimizer (⚠️ no license; self-reported 98% tool-output reduction) across 17 agent platforms — sandboxes tool output, persists SQLite+FTS5 session memory, enforces MCP+hook routing | Tool output floods context and session memory resets per platform; want sandboxed output and persistent memory enforced centrally across every agent in use | winnow, headroom, opencontext |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

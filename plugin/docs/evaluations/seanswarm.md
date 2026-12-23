@@ -1,6 +1,6 @@
 # Evaluation: seanswarm
 
-**Repo:** [ccai40359-wq/seanswarm](https://github.com/ccai40359-wq/seanswarm)
+**Repo:** [seaninai/multiagents-workflow](https://github.com/seaninai/multiagents-workflow)
 **Stars:** 53 | **Last updated:** 2026-09-16 (pushed) | **License:** MIT
 **Last verified:** 2026-09-18
 **Last triaged:** 2026-09-18  <!-- triaged: bulk -->

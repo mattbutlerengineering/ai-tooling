@@ -1,6 +1,6 @@
 # Evaluation: your-cto-jev
 
-**Repo:** [rainday/your-cto-jev](https://github.com/rainday/your-cto-jev)
+**Repo:** [hierichhsu/your-cto-jev](https://github.com/hierichhsu/your-cto-jev)
 **Stars:** 0 | **Last updated:** 2026-10-05 (pushed) | **License:** MIT
 **Last verified:** 2026-10-05
 **Last triaged:** 2026-10-05  <!-- triaged: bulk -->
@@ -36,4 +36,4 @@ _Triaged 2026-10-05 by the P3 backlog band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [your-cto-jev](https://github.com/rainday/your-cto-jev) | tool | Git-hook guardrail (MIT) blocking leaked secrets and destructive commands from Claude Code, Cursor, Gemini CLI, and Codex | Agents can commit leaked secrets or run destructive commands with no pre-execution check gating them | cc-safety-net, secretguard-mcp, toolpermit |
+| [your-cto-jev](https://github.com/hierichhsu/your-cto-jev) | tool | Git-hook guardrail (MIT) blocking leaked secrets and destructive commands from Claude Code, Cursor, Gemini CLI, and Codex | Agents can commit leaked secrets or run destructive commands with no pre-execution check gating them | cc-safety-net, secretguard-mcp, toolpermit |

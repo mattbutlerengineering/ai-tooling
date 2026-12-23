@@ -1,6 +1,6 @@
 # Evaluation: agent-chief-of-staff
 
-**Repo:** [appletechie/agent-chief-of-staff](https://github.com/appletechie/agent-chief-of-staff)
+**Repo:** [Kainotomic/agent-chief-of-staff](https://github.com/Kainotomic/agent-chief-of-staff)
 **Stars:** 4 | **Last updated:** 2026-11-06 (pushed) | **License:** MIT
 **Last verified:** 2026-11-06
 **Last triaged:** 2026-11-06  <!-- triaged: bulk -->

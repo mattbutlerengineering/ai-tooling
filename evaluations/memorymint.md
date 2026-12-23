@@ -39,3 +39,7 @@ _Triaged 2026-09-09 by the P3 backlog band._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [MemoryMint](https://github.com/anasse-hassala/MemoryMint) | tool | Grades agent memory-retrieval policies (Apache-2.0) via comparative scorecards over fixed, inspectable sessions | Choosing a retrieval policy for a long-running agent's memory is guesswork; want a benchmarked, reproducible comparison instead | memoket-kite, mem0, cognee |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

@@ -24,7 +24,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | Tool | Flagged as |
 |------|------------|
 | worktrunk | pending a hands-on eval |
-| [code-on-incus](https://github.com/mensfeld/code-on-incus) | flagged for a hands-on eval |
+| [code-on-incus](https://github.com/coipond/coi) | flagged for a hands-on eval |
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->

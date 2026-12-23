@@ -1,6 +1,6 @@
 # Evaluation: forkd
 
-**Repo:** [deeplethe/forkd](https://github.com/deeplethe/forkd)
+**Repo:** [deeplethe/sandstorm](https://github.com/deeplethe/sandstorm)
 **Stars:** 2,650 | **Last updated:** 2026-06-14 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -87,4 +87,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [forkd](https://github.com/deeplethe/forkd) | tool | Fork() for AI agent microVMs — spawn 100 children in ~100ms from a warm parent with KVM isolation | Need fast, isolated agent sandboxes for parallel work without container overhead | nanoclaw, sandcastle, sandboxd; dmux/worktrunk (lighter worktree isolation) |
+| [forkd](https://github.com/deeplethe/sandstorm) | tool | Fork() for AI agent microVMs — spawn 100 children in ~100ms from a warm parent with KVM isolation | Need fast, isolated agent sandboxes for parallel work without container overhead | nanoclaw, sandcastle, sandboxd; dmux/worktrunk (lighter worktree isolation) |

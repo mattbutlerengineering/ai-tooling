@@ -41,3 +41,7 @@ Left, not SKIPped._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [plain](https://github.com/gabe4coding/plain) | tool | End-to-end browser tests written in plain English (MIT) — Playwright performs the actions, the Jev model decides; CLI, MCP server, Claude Code/Codex plugin | Writing and maintaining Playwright test scripts by hand is slow; want natural-language E2E tests an agent can run and judge | webapp-testing, playwright-best-practices, ming-qa |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

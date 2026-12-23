@@ -26,7 +26,7 @@ to catalog it and place it relative to existing peers, not to support an ADOPT.
 
 ## Verdict
 
-**discovery-log — tentative read**
+**SKIP** — renamed to `JakeSelby/model-citizen`, already catalogued as `model-citizen` (duplicate).
 
 ## Triage note
 

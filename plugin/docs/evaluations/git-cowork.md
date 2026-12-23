@@ -7,6 +7,8 @@
 **Dev loop stage:** Review
 **Layer:** Tooling
 
+> **Archived upstream** (last push `2026-12`, verified `2026-12-23` — read-only).
+
 ---
 
 ## What it does

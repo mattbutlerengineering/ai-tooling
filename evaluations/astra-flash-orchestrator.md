@@ -1,6 +1,6 @@
 # Evaluation: astra-flash-orchestrator
 
-**Repo:** [ethanplusai/astra-flash-orchestrator](https://github.com/ethanplusai/astra-flash-orchestrator)
+**Repo:** [ethanplusai/codex-on-crack](https://github.com/ethanplusai/codex-on-crack)
 **Stars:** 613 | **Last updated:** 2026-09-20 (pushed) | **License:** MIT
 **Last verified:** 2026-09-23
 **Last triaged:** 2026-09-23  <!-- triaged: bulk -->
@@ -41,4 +41,4 @@ _Triaged 2026-09-23 by the P3 backlog band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with | Ships inside |
 |------|------|-----------|-------------------|---------------|--------------|
-| [astra-flash-orchestrator](https://github.com/ethanplusai/astra-flash-orchestrator) | tool | Cross-model plan/build split (MIT) as a native Codex workflow — Astra plans and reviews, DeepSeek Flash implements, with phased tasks and reversible setup | A single model plans and implements with no adversarial check; want a cheaper builder model gated by a separate planning/review model | architect-loop, sol-skill, agy-staff |  |
+| [astra-flash-orchestrator](https://github.com/ethanplusai/codex-on-crack) | tool | Cross-model plan/build split (MIT) as a native Codex workflow — Astra plans and reviews, DeepSeek Flash implements, with phased tasks and reversible setup | A single model plans and implements with no adversarial check; want a cheaper builder model gated by a separate planning/review model | architect-loop, sol-skill, agy-staff |  |

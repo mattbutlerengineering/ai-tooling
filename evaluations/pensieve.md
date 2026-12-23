@@ -1,6 +1,6 @@
 # Evaluation: pensieve
 
-**Repo:** [TedHaley/pensieve](https://github.com/TedHaley/pensieve)
+**Repo:** [TedHaley/pond](https://github.com/TedHaley/pond)
 **Stars:** 65 | **Last updated:** 2026-10-16 (pushed) | **License:** MIT
 **Last verified:** 2026-10-17
 **Last triaged:** 2026-10-17  <!-- triaged: bulk -->
@@ -40,4 +40,4 @@ mechanical redundancy SKIP. Left at `discovery-log`.
 
 | Name | Type | One-liner | Problem it solves | Overlaps with | Ships inside |
 |------|------|-----------|-------------------|---------------|--------------|
-| [pensieve](https://github.com/TedHaley/pensieve) | MCP server | Local macOS search (MIT) across files, git repos, and past AI-agent sessions by meaning or exact wording, exposed to agents via MCP, plus a 3D topic map and git-blame ownership | Agents and humans re-derive context already sitting in prior sessions, commits, and files scattered across a machine, with no unified local search | serena, claude-context, claude-mem |  |
+| [pensieve](https://github.com/TedHaley/pond) | MCP server | Local macOS search (MIT) across files, git repos, and past AI-agent sessions by meaning or exact wording, exposed to agents via MCP, plus a 3D topic map and git-blame ownership | Agents and humans re-derive context already sitting in prior sessions, commits, and files scattered across a machine, with no unified local search | serena, claude-context, claude-mem |  |

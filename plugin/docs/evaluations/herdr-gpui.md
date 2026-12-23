@@ -1,6 +1,6 @@
 # Evaluation: herdr-gpui
 
-**Repo:** [penso/herdr-gpui](https://github.com/penso/herdr-gpui)
+**Repo:** [sheprd-labs/sheprd](https://github.com/sheprd-labs/sheprd)
 **Stars:** 109 | **Last updated:** 2026-09-23 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-09-23
 **Last triaged:** 2026-09-23  <!-- triaged: bulk -->
@@ -40,4 +40,4 @@ _Triaged 2026-09-23 by the P3 backlog band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with | Ships inside |
 |------|------|-----------|-------------------|---------------|--------------|
-| [herdr-gpui](https://github.com/penso/herdr-gpui) | tool | Native macOS GPUI client (Rust, Apache-2.0) for the Herdr daemon — terminal sessions, workspaces, git worktrees, and agent activity in one app | Herdr's multiplexer is terminal-only; want a native GUI view of running agents, worktrees, and workspaces | herdr, cc-switch, VelaTerm |  |
+| [herdr-gpui](https://github.com/sheprd-labs/sheprd) | tool | Native macOS GPUI client (Rust, Apache-2.0) for the Herdr daemon — terminal sessions, workspaces, git worktrees, and agent activity in one app | Herdr's multiplexer is terminal-only; want a native GUI view of running agents, worktrees, and workspaces | herdr, cc-switch, VelaTerm |  |

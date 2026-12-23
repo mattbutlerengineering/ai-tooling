@@ -40,3 +40,7 @@ _Triaged 2026-10-24 by the P3 backlog band (daily discovery pass)._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [bounty-guard](https://github.com/doomsday-network/bounty-guard) | tool | MCP security toolkit (MIT) scanning GitHub issues/repos for prompt injection and CI-secret exfiltration, with a published honeypot blocklist | Autonomous coding/bug-bounty agents can walk into GitHub-hosted prompt-injection traps and secret-exfiltration schemes with nothing flagging them first | agent-scan, hol-guard, secretguard-mcp, numbat |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

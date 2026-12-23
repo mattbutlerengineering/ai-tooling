@@ -1,6 +1,6 @@
 # Evaluation: passmark
 
-**Repo:** [bug0inc/passmark](https://github.com/bug0inc/passmark)
+**Repo:** [bug0inc/qa-agent](https://github.com/bug0inc/qa-agent)
 **Stars:** 1,023 | **Last updated:** 2026-06-16 | **License:** FSL-1.1-Apache-2.0 (Functional Source License; GitHub reports NOASSERTION)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -90,4 +90,4 @@ _Triaged 2026-08-04 by the P2 challenger band ([#267](https://github.com/mattbut
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [passmark](https://github.com/bug0inc/passmark) | tool | AI browser regression testing on Playwright — intelligent caching + auto-healing selectors (1K stars) | Brittle browser tests break on UI changes; need self-healing AI-driven regression checks | stryker-js, playwright, agent-browser |
+| [passmark](https://github.com/bug0inc/qa-agent) | tool | AI browser regression testing on Playwright — intelligent caching + auto-healing selectors (1K stars) | Brittle browser tests break on UI changes; need self-healing AI-driven regression checks | stryker-js, playwright, agent-browser |

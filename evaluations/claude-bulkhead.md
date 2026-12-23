@@ -1,6 +1,6 @@
 # Evaluation: claude-bulkhead
 
-**Repo:** [Myeongseok-Kang/claude-bulkhead](https://github.com/Myeongseok-Kang/claude-bulkhead)
+**Repo:** [dooly6276/claude-bulkhead](https://github.com/dooly6276/claude-bulkhead)
 **Stars:** 22 | **Last updated:** 2026-10-14 (pushed) | **License:** MIT
 **Last verified:** 2026-10-14
 **Last triaged:** 2026-10-14  <!-- triaged: bulk -->
@@ -43,4 +43,4 @@ _Triaged 2026-10-14 by the P3 backlog band (daily discovery pass)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [claude-bulkhead](https://github.com/Myeongseok-Kang/claude-bulkhead) | plugin | Claude Code hooks (MIT) stopping parallel sessions on one machine from killing each other's processes, fighting over ports, exhausting shared RAM, or switching a shared branch | Running several Claude Code sessions on one machine lets them silently kill each other's servers, collide on ports, or switch branches under each other | worktrunk, moire, dmux |
+| [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | plugin | Claude Code hooks (MIT) stopping parallel sessions on one machine from killing each other's processes, fighting over ports, exhausting shared RAM, or switching a shared branch | Running several Claude Code sessions on one machine lets them silently kill each other's servers, collide on ports, or switch branches under each other | worktrunk, moire, dmux |

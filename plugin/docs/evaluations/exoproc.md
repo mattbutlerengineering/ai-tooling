@@ -1,6 +1,6 @@
 # Evaluation: exoproc
 
-**Repo:** [w0ldan/exoproc](https://github.com/w0ldan/exoproc)
+**Repo:** [woldann/exoproc](https://github.com/woldann/exoproc)
 **Stars:** 89 | **Last updated:** 2026-10-31 (pushed) | **License:** MIT
 **Last verified:** 2026-10-31
 **Last triaged:** 2026-10-31  <!-- triaged: bulk -->
@@ -31,4 +31,4 @@ P3 backlog. Left at `discovery-log`; its overlaps (ida-pro-mcp, Corvus, ida-head
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [exoproc](https://github.com/w0ldan/exoproc) | tool | TypeScript CLI/MCP toolkit (MIT) for Windows x64 native systems programming — memory manipulation, process instrumentation, and static/dynamic binary analysis for agents | AI agents doing Windows reverse engineering/binary analysis have no native toolkit exposing memory manipulation and process instrumentation over MCP | ida-pro-mcp, Corvus, ida-headless-mcp |
+| [exoproc](https://github.com/woldann/exoproc) | tool | TypeScript CLI/MCP toolkit (MIT) for Windows x64 native systems programming — memory manipulation, process instrumentation, and static/dynamic binary analysis for agents | AI agents doing Windows reverse engineering/binary analysis have no native toolkit exposing memory manipulation and process instrumentation over MCP | ida-pro-mcp, Corvus, ida-headless-mcp |

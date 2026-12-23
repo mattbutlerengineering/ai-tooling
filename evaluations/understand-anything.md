@@ -1,6 +1,6 @@
 # Evaluation: Understand-Anything
 
-**Repo:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
+**Repo:** [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)
 **Stars:** 77,525 | **Last updated:** 2026-07-30 | **License:** MIT
 **Last verified:** 2026-10-19
 **Last triaged:** 2026-10-19  <!-- triaged: bulk -->
@@ -26,7 +26,7 @@ Consumption is primarily **human-facing**: `/understand-dashboard` opens an inte
 **Hands-on, measured.** Cloned `Egonex-AI/Understand-Anything` at `f2d0164` (2026-10-12), ran `pnpm install --frozen-lockfile` (17s, builds `@understand-anything/core`), and ran the plugin's own test suite plus its deterministic structural layer (the Tree-sitter `TreeSitterPlugin` and `GraphBuilder` exported by `core`) against a disclosed five-file fixture with hand-written ground truth. The LLM half of the pipeline (`/understand`'s multi-agent summaries, layers and tours) needs a model session and was out of reach in this sandbox, so what is measured is the structural graph the LLM stage sits on, versus a grep baseline.
 
 ```
-git clone --depth 1 https://github.com/Egonex-AI/Understand-Anything && cd Understand-Anything
+git clone --depth 1 https://github.com/KnowifyLab/Understand-Anything && cd Understand-Anything
 pnpm install --frozen-lockfile                       # Done in 16.6s
 npx vitest run                                       # Test Files 38 passed | 1 skipped; Tests 786 passed | 12 skipped (170s)
 node run.mjs                                         # fixture A/B, below
@@ -105,4 +105,4 @@ _Triaged 2026-08-04 by the P2 challenger band ([#265](https://github.com/mattbut
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | tool | Turns code into interactive knowledge graphs explorable by humans/agents | Onboarding to and comprehending a large unfamiliar codebase is slow when reading code blind | codegraph, graphify, code-context-engine |
+| [Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | tool | Turns code into interactive knowledge graphs explorable by humans/agents | Onboarding to and comprehending a large unfamiliar codebase is slow when reading code blind | codegraph, graphify, code-context-engine |

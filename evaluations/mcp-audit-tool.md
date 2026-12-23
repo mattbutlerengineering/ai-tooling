@@ -39,3 +39,7 @@ call.
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [mcp-audit-tool](https://github.com/graygnatconsole/mcp-audit-tool) | tool | Security-audit CLI (MIT, Python) scanning MCP server configs for tool poisoning, rug pulls, secrets, and command injection | MCP servers/configs ship with no scanner catching tool poisoning, rug pulls, hardcoded secrets, or supply-chain risk before an agent connects | trustmcp, agent-scan, skill-scanner |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

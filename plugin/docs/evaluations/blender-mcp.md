@@ -1,6 +1,6 @@
 # Evaluation: blender-mcp
 
-**Repo:** [ahujasid/blender-mcp](https://github.com/ahujasid/blender-mcp)
+**Repo:** [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender)
 **Stars:** 22,947 | **Last updated:** 2026-06-11 (pushed; created 2025-03-07) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Dev loop stage:** Off the software dev loop — it is a 3D-content authoring bridge (Implement/produce *assets*, not code). Relevant to this catalog mainly as a Safety case study in host-reaching MCP servers.
@@ -60,4 +60,4 @@ Compared to neighbors: unlike the catalog's dev-loop MCP servers (which read cod
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [blender-mcp](https://github.com/ahujasid/blender-mcp) | MCP server | Drives a live Blender instance over a socket for prompt-assisted 3D modeling — includes arbitrary-Python execution and asset pipelines (Poly Haven, Sketchfab, Hyper3D) | Want AI-assisted 3D scene/asset creation in Blender from natural language | (none in catalog — 3D-content bridge; relevant as a host-reaching/arbitrary-execution Safety exemplar) |
+| [blender-mcp](https://github.com/ahujasid/mcp-for-blender) | MCP server | Drives a live Blender instance over a socket for prompt-assisted 3D modeling — includes arbitrary-Python execution and asset pipelines (Poly Haven, Sketchfab, Hyper3D) | Want AI-assisted 3D scene/asset creation in Blender from natural language | (none in catalog — 3D-content bridge; relevant as a host-reaching/arbitrary-execution Safety exemplar) |

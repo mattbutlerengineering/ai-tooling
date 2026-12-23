@@ -1,6 +1,6 @@
 # Evaluation: open-slide
 
-**Repo:** [1weiho/open-slide](https://github.com/1weiho/open-slide)
+**Repo:** [open-slide/open-slide](https://github.com/open-slide/open-slide)
 **Stars:** 5,441 | **Created:** 2026-04-26 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -93,4 +93,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [open-slide](https://github.com/1weiho/open-slide) | tool | Agent-native React slide runtime — prompt to deck, in-browser comment loop, present mode, static/PDF export (5.4K stars) | Need agents to author and visually iterate on presentable decks, not just generate slide markup | slidev, powerpoint, frontend-slides, guizang-ppt-skill |
+| [open-slide](https://github.com/open-slide/open-slide) | tool | Agent-native React slide runtime — prompt to deck, in-browser comment loop, present mode, static/PDF export (5.4K stars) | Need agents to author and visually iterate on presentable decks, not just generate slide markup | slidev, powerpoint, frontend-slides, guizang-ppt-skill |

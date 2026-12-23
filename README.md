@@ -32,7 +32,7 @@ This gives you five skills:
 - [COMPARISON.md](COMPARISON.md) — all tools at a glance with evaluation status by dev loop stage
 - [STACK.md](STACK.md) — the 30 tools worth installing, distilled from 1609 evaluations
 - [LEARNING.md](LEARNING.md) — curated AI/AI-coding learning resources: YouTube channels, talks, and web references (passive learning, not catalogued tools)
-- [evaluations/](evaluations/) — 1609 evaluation files: 417 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 479 still at `discovery-log` — leads, not verdicts — and 713 stubs and comparison documents
+- [evaluations/](evaluations/) — 1609 evaluation files: 438 carrying a verdict (ADOPT/KEEP/CONDITIONAL/SKIP/DEFER), 473 still at `discovery-log` — leads, not verdicts — and 698 stubs and comparison documents
 
 ## Integrity
 

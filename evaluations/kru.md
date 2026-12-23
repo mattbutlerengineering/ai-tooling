@@ -1,6 +1,6 @@
 # Evaluation: kru
 
-**Repo:** [omaekumiko2-create/kru](https://github.com/omaekumiko2-create/kru)
+**Repo:** [omaekumiko2-create/OpenKeylet](https://github.com/omaekumiko2-create/OpenKeylet)
 **Stars:** 43 | **Last updated:** 2026-08-29 (pushed) | **License:** MIT
 **Last verified:** 2026-08-29
 **Last triaged:** 2026-08-29  <!-- triaged: bulk -->
@@ -29,4 +29,4 @@ _Triaged 2026-08-29 by the P3 backlog band ([#565](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [kru](https://github.com/omaekumiko2-create/kru) | MCP server | Local-first MCP password/credential manager (MIT, Rust) for AI agents — passwords, API keys, SSH identities, and TOTP, without exposing hidden plaintext to the model | Agents need credentials to do useful work, but handing them plaintext secrets in context is a leak waiting to happen | agent-vault, envlatch, secretguard-mcp |
+| [kru](https://github.com/omaekumiko2-create/OpenKeylet) | MCP server | Local-first MCP password/credential manager (MIT, Rust) for AI agents — passwords, API keys, SSH identities, and TOTP, without exposing hidden plaintext to the model | Agents need credentials to do useful work, but handing them plaintext secrets in context is a leak waiting to happen | agent-vault, envlatch, secretguard-mcp |

@@ -39,3 +39,7 @@ _Triaged 2026-09-27 by the P2 challenger band (daily discovery pass)._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [agent-console](https://github.com/LockedinLabs-AI/agent-console) | tool | Local observability console (MIT) for Claude Code and Codex — sessions, subagents, tokens, and model costs across machines, privacy-first | Can't see session/subagent/token/cost activity across multiple coding-agent machines in one place without parsing logs by hand | ccusage, agentacct, tokentab |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

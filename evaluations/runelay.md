@@ -1,6 +1,6 @@
 # Evaluation: runelay
 
-**Repo:** [Andsu-dev/runelay](https://github.com/Andsu-dev/runelay)
+**Repo:** [runelay/runelay](https://github.com/runelay/runelay)
 **Stars:** 10 | **Last updated:** 2026-11-15 (pushed) | **License:** MIT
 **Last verified:** 2026-11-15
 **Last triaged:** 2026-11-15  <!-- triaged: bulk -->
@@ -37,4 +37,4 @@ _Triaged 2026-11-15 by the P3 backlog band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [runelay](https://github.com/Andsu-dev/runelay) | tool | Self-hosted MCP gateway (MIT) — one endpoint for every account, skill, and memory your agents use | MCP servers, accounts, and memory stores accumulate per client with no single governed endpoint for Claude Code, Codex, and Cursor | mcp-context-forge, junctio, skgate |
+| [runelay](https://github.com/runelay/runelay) | tool | Self-hosted MCP gateway (MIT) — one endpoint for every account, skill, and memory your agents use | MCP servers, accounts, and memory stores accumulate per client with no single governed endpoint for Claude Code, Codex, and Cursor | mcp-context-forge, junctio, skgate |

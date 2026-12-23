@@ -39,3 +39,7 @@ Left, not SKIPped._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [skillscout](https://github.com/flaviocopes/skillscout) | tool | macOS app (MIT) showing which skills your coding agents load, which agents can use each one, and how often | Can't tell which installed skills your agents actually load or use without inspecting each config by hand | skills-hub, skill_manager, agent-skill-sync |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

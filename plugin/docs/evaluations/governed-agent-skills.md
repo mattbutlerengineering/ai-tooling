@@ -1,6 +1,6 @@
 # Evaluation: governed-agent-skills
 
-**Repo:** [Ezra144israel/governed-agent-skills](https://github.com/Ezra144israel/governed-agent-skills)
+**Repo:** [Ezra144israel/agent-teamwork-kit](https://github.com/Ezra144israel/agent-teamwork-kit)
 **Stars:** 20 | **Last updated:** 2026-08-28 (pushed) | **License:** MIT
 **Last verified:** 2026-08-28
 **Last triaged:** 2026-08-28  <!-- triaged: bulk -->

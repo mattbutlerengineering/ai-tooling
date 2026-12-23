@@ -1,6 +1,6 @@
 # Evaluation: obsidian-skills
 
-**Repo:** [kepano/obsidian-skills](https://github.com/kepano/obsidian-skills)
+**Repo:** [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
 **Stars:** 36,142 | **Last updated:** 2026-06-08 (pushed; created 2026-01-02) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -84,4 +84,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [obsidian-skills](https://github.com/kepano/obsidian-skills) | skill | First-party pack of 5 Agent-Skills teaching agents Obsidian formats (Flavored Markdown, `.base`, JSON Canvas, CLI) plus a `defuddle` web→clean-markdown extractor | Agents get Obsidian-specific syntax wrong and burn tokens on cluttered web pages when authoring into a vault | tolaria (vault app vs. skills that write it); documentation-writer (broader, process-driven docs) |
+| [obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | skill | First-party pack of 5 Agent-Skills teaching agents Obsidian formats (Flavored Markdown, `.base`, JSON Canvas, CLI) plus a `defuddle` web→clean-markdown extractor | Agents get Obsidian-specific syntax wrong and burn tokens on cluttered web pages when authoring into a vault | tolaria (vault app vs. skills that write it); documentation-writer (broader, process-driven docs) |

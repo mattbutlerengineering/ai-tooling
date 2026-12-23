@@ -1,6 +1,6 @@
 # Evaluation: AutoSci
 
-**Repo:** [skyllwt/AutoSci](https://github.com/skyllwt/AutoSci)
+**Repo:** [PKU-DAIR/AutoSci](https://github.com/PKU-DAIR/AutoSci)
 **Stars:** ~1,360 | **Last updated:** 2026-06-20 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-10-13  <!-- triaged: bulk -->
@@ -76,4 +76,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [AutoSci](https://github.com/skyllwt/AutoSci) | harness | Memory-centric agentic research system (MIT, paper-backed) — full scientific-lifecycle agent (read→think→experiment→write→evolve) on Claude Code, with compounding cross-project memory (SciMem/SciFlow/SciDAG/SciEvolve) | Single-shot research agents lose context and don't improve; want a full-lifecycle research agent whose memory and methods compound across projects | ARIS, AutoResearchClaw, karpathy-llm-wiki, storm |
+| [AutoSci](https://github.com/PKU-DAIR/AutoSci) | harness | Memory-centric agentic research system (MIT, paper-backed) — full scientific-lifecycle agent (read→think→experiment→write→evolve) on Claude Code, with compounding cross-project memory (SciMem/SciFlow/SciDAG/SciEvolve) | Single-shot research agents lose context and don't improve; want a full-lifecycle research agent whose memory and methods compound across projects | ARIS, AutoResearchClaw, karpathy-llm-wiki, storm |

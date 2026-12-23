@@ -1,6 +1,6 @@
 # Evaluation: open-claude-design
 
-**Repo:** [maxritter/open-claude-design](https://github.com/maxritter/open-claude-design)
+**Repo:** [maxritter/open-claude-artifacts](https://github.com/maxritter/open-claude-artifacts)
 **Stars:** 21 | **Last updated:** 2026-09-02 (pushed) | **License:** NOASSERTION (no LICENSE file)
 **Last verified:** 2026-09-05
 **Last triaged:** 2026-09-05  <!-- triaged: bulk -->

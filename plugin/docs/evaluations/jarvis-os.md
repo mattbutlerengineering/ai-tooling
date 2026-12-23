@@ -1,6 +1,6 @@
 # Evaluation: jarvis-os
 
-**Repo:** [ManceRayder42/jarvis-os](https://github.com/ManceRayder42/jarvis-os)
+**Repo:** [ManceRayder42/shufi](https://github.com/ManceRayder42/shufi)
 **Stars:** 4 | **Last updated:** 2026-08-27 (pushed) | **License:** MIT
 **Last verified:** 2026-09-02
 **Last triaged:** 2026-09-02  <!-- triaged: bulk -->
@@ -39,4 +39,4 @@ eliminate-only)._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [jarvis-os](https://github.com/ManceRayder42/jarvis-os) | tool | Memory hub and curated skill set for Claude Code (MIT) — persistent memory that loads from any directory, plus a guided local setup | Claude Code forgets project context across sessions and directories; want persistent memory bundled with a curated skill set instead of assembling one by hand | claude-mem, OMEGA, agentmemory |
+| [jarvis-os](https://github.com/ManceRayder42/shufi) | tool | Memory hub and curated skill set for Claude Code (MIT) — persistent memory that loads from any directory, plus a guided local setup | Claude Code forgets project context across sessions and directories; want persistent memory bundled with a curated skill set instead of assembling one by hand | claude-mem, OMEGA, agentmemory |

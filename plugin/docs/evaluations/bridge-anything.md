@@ -1,6 +1,6 @@
 # Evaluation: bridge-anything
 
-**Repo:** [Artesiana/bridge-anything](https://github.com/Artesiana/bridge-anything)
+**Repo:** [duozokker/bridge-anything](https://github.com/duozokker/bridge-anything)
 **Stars:** 56 | **Last updated:** 2026-11-20 (pushed) | **License:** MIT
 **Last verified:** 2026-11-25
 **Last triaged:** 2026-11-25  <!-- triaged: bulk -->
@@ -37,4 +37,4 @@ eval rather than a first-day guess.
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [bridge-anything](https://github.com/Artesiana/bridge-anything) | skill | Agent skill (MIT) that builds a REST, MCP, or CLI bridge to software that has no API | An app needs data from software with no API, and hand-building an integration bridge each time is slow | fast-anything, codex-remote-pro, typescript-mcp-server-generator |
+| [bridge-anything](https://github.com/duozokker/bridge-anything) | skill | Agent skill (MIT) that builds a REST, MCP, or CLI bridge to software that has no API | An app needs data from software with no API, and hand-building an integration bridge each time is slow | fast-anything, codex-remote-pro, typescript-mcp-server-generator |

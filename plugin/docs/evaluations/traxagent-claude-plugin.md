@@ -1,6 +1,6 @@
 # Evaluation: traxagent-claude-plugin
 
-**Repo:** [ccarter01011/traxagent-claude-plugin](https://github.com/ccarter01011/traxagent-claude-plugin)
+**Repo:** [ccarter01011/traxagent-plugin](https://github.com/ccarter01011/traxagent-plugin)
 **Stars:** 137 | **Last updated:** 2026-11-20 (pushed) | **License:** MIT
 **Last verified:** 2026-11-21
 **Last triaged:** 2026-11-21  <!-- triaged: bulk -->

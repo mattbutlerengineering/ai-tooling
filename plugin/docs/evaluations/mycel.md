@@ -1,6 +1,6 @@
 # Evaluation: mycel
 
-**Repo:** [mathew5612/mycel](https://github.com/mathew5612/mycel)
+**Repo:** [mathew5612/devilop](https://github.com/mathew5612/devilop)
 **Stars:** 39 | **Last updated:** 2026-10-28 (pushed) | **License:** MIT
 **Last verified:** 2026-11-01
 **Last triaged:** 2026-11-01  <!-- triaged: bulk -->
@@ -31,4 +31,4 @@ No STACK-pick overlap. P3 backlog — left at `discovery-log` with a stamp.
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [mycel](https://github.com/mathew5612/mycel) | tool | Shared, living map of a project (MIT) kept current for the developer and their AI coding agents together | A developer's mental model of a project and what their coding agent can see drift apart with no shared, current map | floorplan, stack-diagram, Understand-Anything |
+| [mycel](https://github.com/mathew5612/devilop) | tool | Shared, living map of a project (MIT) kept current for the developer and their AI coding agents together | A developer's mental model of a project and what their coding agent can see drift apart with no shared, current map | floorplan, stack-diagram, Understand-Anything |

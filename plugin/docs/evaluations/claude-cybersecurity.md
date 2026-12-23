@@ -1,6 +1,6 @@
 # Evaluation: claude-cybersecurity
 
-**Repo:** [AgriciDaniel/claude-cybersecurity](https://github.com/AgriciDaniel/claude-cybersecurity)
+**Repo:** [AgriciDaniel/pya](https://github.com/AgriciDaniel/pya)
 **Stars:** 225 | **Last updated:** not independently verified (GitHub API unavailable for this repo in this session) | **License:** MIT
 **Last verified:** 2026-10-02
 **Last triaged:** 2026-10-02  <!-- triaged: bulk -->

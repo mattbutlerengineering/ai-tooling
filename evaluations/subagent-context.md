@@ -37,3 +37,7 @@ _Triaged 2026-08-07 by the daily discovery routine (today's new lead)._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [subagent-context](https://github.com/msshives-gif/claude-plugins) | plugin | Claude Code plugin (MIT) reporting subagent context-size to the orchestrator and guarding against re-tasking an already near-overloaded subagent | Orchestrators re-task subagents without knowing they're near their context limit, risking silent truncation or failure | claude-fleet, abtop, headroom |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.
