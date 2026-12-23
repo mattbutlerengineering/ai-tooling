@@ -64,7 +64,7 @@ node graph.mjs                                       # GraphBuilder + validateGr
 - **The headline feature is unmeasured.** Summaries, architectural layers, guided tours and the chat/diff skills all depend on a model session; this run says nothing about whether those are accurate or what they cost in tokens (the README itself warns the first `/understand` "can consume a significant number of tokens").
 - **Call-edge precision is name-based.** `sum` was reported as a project call because the fixture's `Ledger.sum` shares a name with the Python builtin; the caller-scoped edge is right, the project-internal filter in the harness is what collided, but real repos with common names will see the same ambiguity.
 - **Graph validation auto-corrected 7 nodes** that lacked a `summary` (defaulted to the node name) because no LLM stage supplied one; the graph is only useful as intended after that stage runs.
-- **Two eval files exist for this tool.** `evaluations/Understand-Anything.md` is an older stub reading `SOURCE-ONLY`; it differs only by filename case and was left untouched here (detector AD territory, a human merge).
+- **Script-level `extract-structure.mjs` omitted TypeScript interfaces.** A separate RUN-evidence pass on the plugin's three deterministic scripts (`scan-project.mjs`, `extract-import-map.mjs`, `extract-structure.mjs`, 22-file fixture, 80 symbols, 52 import edges) recovered 52/52 imports and 0 decoy hits, but missed all 8 `export interface` declarations (72/80 symbols) — they may be handled elsewhere in the graph build rather than omitted from the final graph.
 
 ## Quality signals affected
 

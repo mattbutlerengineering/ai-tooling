@@ -5683,7 +5683,7 @@ class TestAuditEvalsCLI(unittest.TestCase):
     exits 2. Every test here is OFFLINE — none may invoke `--installs` or the no-args
     default, which hit the network and would make the suite flaky."""
 
-    OFFLINE_HEADERS = 7  # B, D, G, O, Q, J, K — the set `--offline` selects
+    OFFLINE_HEADERS = 8  # B, D, G, O, Q, J, K, AM — the set `--offline` selects
 
     def _fixture_tree(self, d):
         for fn in ("audit-evals.py", "catalog_lib.py"):
@@ -5772,6 +5772,58 @@ class TestAuditEvalsCLI(unittest.TestCase):
         for flag in audit.REPORT_FLAGS:
             self.assertNotIn(flag, audit.DEFAULT_GATES,
                              msg=f"{flag} is an opt-in report and must not run by default")
+
+
+class TestCaseCollisions(unittest.TestCase):
+    """Detector AM (#886): catches case-only duplicate tracked paths on Linux CI
+    before they break macOS APFS checkouts and reconcile-counts.py."""
+
+    def test_detects_case_only_collisions_regardless_of_host_fs(self):
+        paths = [
+            "evaluations/CLIProxyAPI.md",
+            "evaluations/cliproxyapi.md",
+            "evaluations/other.md",
+            "plugin/docs/evaluations/NeMo-Guardrails.md",
+            "plugin/docs/evaluations/nemo-guardrails.md",
+        ]
+        self.assertEqual(
+            audit._find_case_collisions(paths),
+            [
+                ["evaluations/CLIProxyAPI.md", "evaluations/cliproxyapi.md"],
+                ["plugin/docs/evaluations/NeMo-Guardrails.md",
+                 "plugin/docs/evaluations/nemo-guardrails.md"],
+            ],
+        )
+
+    def test_clean_paths_return_empty(self):
+        self.assertEqual(
+            audit._find_case_collisions(["evaluations/a.md", "evaluations/b.md"]),
+            [],
+        )
+
+    def test_audit_case_collisions_uses_git_ls_files_and_reports_total(self):
+        fake = subprocess.CompletedProcess(
+            ["git"], 0,
+            stdout="evaluations/Foo.md\0evaluations/foo.md\0README.md\0",
+            stderr="",
+        )
+        with tempfile.TemporaryDirectory() as d:
+            ctx = audit.DetectorContext(d)
+            with unittest.mock.patch.object(audit.subprocess, "run", return_value=fake):
+                collisions, total = audit.audit_case_collisions(ctx)
+        self.assertEqual(total, 3)
+        self.assertEqual(collisions, [["evaluations/Foo.md", "evaluations/foo.md"]])
+
+    def test_flag_is_in_offline_and_default_gates(self):
+        self.assertIn("--case-collisions", audit.OFFLINE_GATES)
+        self.assertIn("--case-collisions", audit.DEFAULT_GATES)
+        self.assertNotIn("--case-collisions", audit.REPORT_FLAGS)
+
+    def test_live_tree_has_no_case_collisions(self):
+        ctx = audit.DetectorContext(ROOT)
+        collisions, total = audit.audit_case_collisions(ctx)
+        self.assertGreater(total, 100)
+        self.assertEqual(collisions, [], f"case-colliding paths found: {collisions}")
 
 
 class TestWatchlist(unittest.TestCase):

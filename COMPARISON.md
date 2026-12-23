@@ -127,7 +127,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | WhatHaveIDone | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | carrick | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | semble | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
-| Understand-Anything | tool | | ✓ | discovery-log | RUN |
+| Understand-Anything | tool | | ✓ | discovery-log | MEASURED |
 | codebase-design | skill | | ✓ | SKIP | REVIEW |
 | domain-modeling | skill | | ✓ | SKIP | REVIEW |
 | lld-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1077,7 +1077,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | garak | tool | ✓ | ✓ | discovery-log | REVIEW |
 | presidio | tool | ✓ | ✓ | discovery-log | REVIEW |
 | maskit | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
-| NeMo-Guardrails | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| NeMo-Guardrails | tool | ✓ | ✓ | discovery-log | REVIEW |
 | superagent | tool | ✓ | ✓ | discovery-log | REVIEW |
 | deepeval | framework | ✓ | ✓ | discovery-log | REVIEW |
 | phoenix | platform | ✓ | ✓/$ | SKIP | REVIEW |
@@ -1376,7 +1376,7 @@ All 1578 tools from CATALOG.md with dev loop stage, automation capability, prici
 | wikiskill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claw-compactor | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | evolver | tool | ✓ | ✓ | SKIP | REVIEW |
-| memU | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| memU | platform | ✓ | ✓ | discovery-log | REVIEW |
 | memory-os | tool | ✓ | ✓ | SKIP | REVIEW |
 | pieces-to-agents | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | wife | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |

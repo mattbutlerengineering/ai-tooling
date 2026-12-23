@@ -1,9 +1,9 @@
 # Evaluation: NeMo-Guardrails
 
 **Repo:** [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)
-**Stars:** ~6,500 | **Last updated:** 2026-06-19 | **License:** Apache-2.0 (repo SPDX returns NOASSERTION)
-**Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-09-04  <!-- triaged: bulk -->
+**Stars:** 6,875 | **Last updated:** 2026-08-05 (pushed) | **License:** Apache-2.0 (per LICENSE text; GitHub's licensee records NOASSERTION)
+**Last verified:** 2026-09-14
+**Last triaged:** 2026-09-14  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect (runtime guardrails / Outer Loop)
 **Layer:** Infrastructure
 
@@ -76,6 +76,8 @@ Weigh at promotion: added latency, and Colang is a language your team has to lea
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
 
 **Re-triaged 2026-09-04 by the P3 backlog band (daily discovery pass):** no change — still a live, permissively-licensed guardrails toolkit with genuine overlaps (`superagent`, `presidio`, `garak`) rather than a clean incumbent to be redundant with; left at `discovery-log`.
+
+**Re-triaged 2026-09-14 by the P3 backlog band:** no change — vendor-backed (NVIDIA), arXiv-documented, distinct scope (declarative conversational rails); left at `discovery-log`.
 
 ## Catalog entry
 
