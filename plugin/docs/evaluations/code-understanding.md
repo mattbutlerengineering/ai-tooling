@@ -72,7 +72,7 @@ Evaluation date: 2026-06-15
 
 ### Understand-Anything
 
-**Repo:** [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)
+**Repo:** [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything)
 **Stars:** 60,606 | **Last updated:** 2026-06-11 | **License:** MIT | **Language:** TypeScript
 
 **What it actually does:** A Claude Code plugin that runs a multi-agent pipeline to analyze your project, builds a knowledge graph of every file, function, class, and dependency, then produces an interactive dashboard. Has two views: structural graph (code entities and relationships) and domain view (business processes as horizontal flows). Also supports knowledge base analysis for wiki-style docs. Features guided tours that walk you through the architecture in dependency order.

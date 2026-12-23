@@ -33,6 +33,4 @@ mechanical disposition.
 
 ## Verdict
 
-**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.
-real look once someone needs to actually export/analyze coding-agent session data;
-not evaluated hands-on.
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident. (Previously left as `discovery-log` pending a real look once someone needs to export/analyze coding-agent session data.)
