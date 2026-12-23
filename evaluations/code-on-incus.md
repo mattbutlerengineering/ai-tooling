@@ -1,6 +1,6 @@
 # Evaluation: code-on-incus (coi)
 
-**Repo:** [mensfeld/code-on-incus](https://github.com/mensfeld/code-on-incus)
+**Repo:** [coipond/coi](https://github.com/coipond/coi)
 **Stars:** 554 | **Last updated:** 2026-06-19 (pushed; very active) | **License:** MIT | **Releases:** 10
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -105,4 +105,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [code-on-incus](https://github.com/mensfeld/code-on-incus) | tool | Gives each AI agent its own full Incus/LXD machine (root, systemd, Docker, persistence) with host credentials withheld by default and active defense that auto-kills on reverse shells/exfil/credential scanning | Agents need full machine access without risking your host or credentials, and you want suspicious behavior caught and stopped, not discovered after the fact | sandboxd, vercel-sandbox, agentlint |
+| [code-on-incus](https://github.com/coipond/coi) | tool | Gives each AI agent its own full Incus/LXD machine (root, systemd, Docker, persistence) with host credentials withheld by default and active defense that auto-kills on reverse shells/exfil/credential scanning | Agents need full machine access without risking your host or credentials, and you want suspicious behavior caught and stopped, not discovered after the fact | sandboxd, vercel-sandbox, agentlint |

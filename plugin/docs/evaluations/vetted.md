@@ -1,6 +1,6 @@
 # Evaluation: vetted
 
-**Repo:** [nadirali1350/vetted](https://github.com/nadirali1350/vetted)
+**Repo:** [Xnadir/vetted](https://github.com/Xnadir/vetted)
 **Stars:** 2 | **Last updated:** 2026-10-05 (pushed) | **License:** MIT
 **Last verified:** 2026-10-05
 **Last triaged:** 2026-10-05  <!-- triaged: bulk -->
@@ -41,4 +41,4 @@ _Triaged 2026-10-05 by the P2 challenger band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [vetted](https://github.com/nadirali1350/vetted) | tool | Zero-dependency scanner (MIT) vetting any agent skill before install, paired with a skill collection that documents its own proof | Skills get installed on README claims alone, with no scan step verifying they do what they claim before trusting them | SkillSpector, skill-scanner, skilldoctor |
+| [vetted](https://github.com/Xnadir/vetted) | tool | Zero-dependency scanner (MIT) vetting any agent skill before install, paired with a skill collection that documents its own proof | Skills get installed on README claims alone, with no scan step verifying they do what they claim before trusting them | SkillSpector, skill-scanner, skilldoctor |

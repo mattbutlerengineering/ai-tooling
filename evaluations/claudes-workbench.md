@@ -1,6 +1,6 @@
 # Evaluation: claudes-workbench
 
-**Repo:** [a-schaefers/claudes-workbench](https://github.com/a-schaefers/claudes-workbench)
+**Repo:** [a-schaefers/WorkbenchAI](https://github.com/a-schaefers/WorkbenchAI)
 **Stars:** 11 | **Last updated:** 2026-11-20 (pushed) | **License:** MIT
 **Last verified:** 2026-11-20
 **Last triaged:** 2026-11-20  <!-- triaged: bulk -->
@@ -39,4 +39,4 @@ eliminate-only). Left, not SKIPped._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [claudes-workbench](https://github.com/a-schaefers/claudes-workbench) | plugin | Claude Code plugin (MIT) pairing Claude as planner/reviewer with a local OpenCode LLM on your GPU as the coder | Running a capable cloud model for planning and a free local model for coding means switching tools by hand; want them paired inside one Claude Code session | orca, cedr, claude-antigravity |
+| [claudes-workbench](https://github.com/a-schaefers/WorkbenchAI) | plugin | Claude Code plugin (MIT) pairing Claude as planner/reviewer with a local OpenCode LLM on your GPU as the coder | Running a capable cloud model for planning and a free local model for coding means switching tools by hand; want them paired inside one Claude Code session | orca, cedr, claude-antigravity |

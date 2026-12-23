@@ -91,7 +91,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-md-doctor | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agents-contract | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | r-doc | skill | | ✓ | discovery-log | SOURCE-ONLY |
-| deckhand | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| deckhand | skill | | ✓ | SKIP | SOURCE-ONLY |
 | dont-reinvent | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-skill-sunset | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | repomix | tool | | ✓ | CONDITIONAL | RUN |
@@ -208,7 +208,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | omux | tool | | ✓ | SKIP | SOURCE-ONLY |
 | freemux | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | aster | harness | | ✓ | SKIP | SOURCE-ONLY |
-| agent-harness | harness | | ✓ | discovery-log | SOURCE-ONLY |
+| agent-harness | harness | | ✓ | SKIP | SOURCE-ONLY |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
 | inference-optimisation-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | tldr | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -553,7 +553,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ccs | tool | ✓ | ✓ | discovery-log | REVIEW |
 | mito | tool | ✓ | ✓/$ | discovery-log | REVIEW |
 | freestyle | tool | | ✓ | discovery-log | REVIEW |
-| beta9 | platform | ✓ | ✓/$ | discovery-log | REVIEW |
+| beta9 | platform | ✓ | ✓/$ | SKIP | REVIEW |
 | cua | harness | ✓ | ✓/$ | discovery-log | REVIEW |
 | txtai | framework | ✓ | ✓ | SKIP | REVIEW |
 | UI-TARS-desktop | harness | ✓ | ✓ | discovery-log | REVIEW |
@@ -612,7 +612,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | hermes (Vinyl-Davyl) | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | teleharness | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | export-md | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| ai-data-extractor | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| ai-data-extractor | tool | | ✓ | SKIP | SOURCE-ONLY |
 | weave | tool | ✓ | ✓ | discovery-log | REVIEW |
 | moire | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-bulkhead | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -778,7 +778,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-code-gauntlet | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | prod-readiness | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | vibe-preflight | skill | | ✓ | discovery-log | SOURCE-ONLY |
-| BriefCheck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| BriefCheck | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | forgescope | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ecu | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kerpeten | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -846,10 +846,10 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | pinwall | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | backendskills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ming-qa | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| plain | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| plain | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | prove-it | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | godkiller-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| AgentSeed | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| AgentSeed | skill | | ✓ | SKIP | SOURCE-ONLY |
 | openrewrite | framework | ✓ | ✓/$ | discovery-log | REVIEW |
 | cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -883,7 +883,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | redwitness | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | ARTEX-CC | platform | | ✓ | SKIP | SOURCE-ONLY |
 | loop (R3DRUN3) | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| bounty-guard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| bounty-guard | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | VulnDog | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | geiger | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | CCMonitor | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -912,7 +912,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | exoproc | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | reverify | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | x64dbg-mcp-server | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| ida-headless-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| ida-headless-mcp | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | pentest-ai | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | blitzstrike | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | strix | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -921,7 +921,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | OpenOSINT | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | agnix | tool | ✓ | ✓ | discovery-log | REVIEW |
 | trustmcp | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| mcp-audit-tool | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| mcp-audit-tool | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | SENTINEL | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | buried-injections | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-vault | tool | | ✓ | discovery-log | REVIEW |
@@ -1018,7 +1018,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | csift | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Apache DevLake | platform | ✓ | ✓ | DEFER | REVIEW |
 | agentacct | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| factorylog | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| factorylog | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | Composio | plugin | | ✓/$ | discovery-log | SOURCE-ONLY |
 | Infracost | tool | ✓ | ✓/$ | SKIP | SOURCE-ONLY |
 | langfuse | platform | | ✓ | discovery-log | RUN |
@@ -1035,8 +1035,8 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | blazo | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | token-step-tracker | tool | | ✓ | SKIP | SOURCE-ONLY |
 | agentpace | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| tokentab | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| agent-console | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| tokentab | tool | | ✓ | SKIP | SOURCE-ONLY |
+| agent-console | tool | | ✓ | SKIP | SOURCE-ONLY |
 | opencode-cache-stats | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | peek | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | bar-observatory | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1126,7 +1126,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ai-pulse | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | coucou | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | dotpals | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| subagent-context | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| subagent-context | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | tokencost | tool | | ✓ | CONDITIONAL | RUN |
 | agent-smith | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | free-model-rotation-skill-for-ai-agents | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1298,11 +1298,11 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | sophia | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-skill-sync | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | skill_manager | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| skillscout | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| skillscout | tool | | ✓ | SKIP | SOURCE-ONLY |
 | rigbox | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-plugins-plus-skills | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-hooks (karanb192) | plugin | | ✓ | discovery-log | SOURCE-ONLY |
-| agent-event-hooks | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| agent-event-hooks | tool | | ✓ | SKIP | SOURCE-ONLY |
 | claude-code-mods (hamzafer) | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | merman | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | my-claude-code-mods | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -1367,7 +1367,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | aletheia | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | memorax-code | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | lean-ctx | tool |  | ✓ | CONDITIONAL | REVIEW |
-| heimdall | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| heimdall | tool | | ✓ | SKIP | SOURCE-ONLY |
 | baron | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | letta | platform | | ✓ | DEFER | REVIEW |
 | claude-subconscious | plugin | ✓ | ✓ | SKIP | REVIEW |
@@ -1433,7 +1433,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opencontext | MCP server | | ✓ | SKIP | SOURCE-ONLY |
 | briefd | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | intent-continuity | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| genesis-memory | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
+| genesis-memory | MCP server | | ✓ | SKIP | SOURCE-ONLY |
 | delx-memory | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Woolly | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | gogol | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1441,11 +1441,11 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | KoragraphMCP | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | okf-agent-memory | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Attic | skill | | ✓ | discovery-log | SOURCE-ONLY |
-| MemoryMint | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| MemoryMint | tool | | ✓ | SKIP | SOURCE-ONLY |
 | friday | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | AgentMemory (hsuanshao) | tool | ✓ | ✓ | discovery-log | RUN |
 | winnow | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
-| TokenForge | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| TokenForge | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | Recollect | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | jevmem | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | ctx-handoff-mod | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -1513,7 +1513,7 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 | supabase | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | token-optimizer-mcp | MCP server | ✓ | ✓ | CONDITIONAL | REVIEW |
 | opendocswork-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
-| plumb-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
+| plumb-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | figma-mcp-go | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | design-extract | MCP server | | ✓ | CONDITIONAL | REVIEW |
 | pg-aiguide | MCP server | ✓ | ✓ | discovery-log | REVIEW |
@@ -1669,16 +1669,16 @@ All 1585 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 153 | 44 | 6 | 29% |
-| Implement | 479 | 132 | 4 | 28% |
+| Plan | 153 | 45 | 6 | 29% |
+| Implement | 479 | 135 | 4 | 28% |
 | Verify | 81 | 24 | 2 | 30% |
-| Review | 217 | 42 | 3 | 19% |
+| Review | 217 | 48 | 3 | 22% |
 | Ship | 9 | 2 | 1 | 22% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 146 | 25 | 2 | 17% |
-| Skills & Plugins | 175 | 50 | 4 | 29% |
-| Memory & Context | 126 | 39 | 2 | 31% |
-| MCP Servers | 88 | 20 | 2 | 23% |
+| Outer Loop | 146 | 29 | 2 | 20% |
+| Skills & Plugins | 175 | 52 | 4 | 30% |
+| Memory & Context | 126 | 43 | 2 | 34% |
+| MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1585** | **410** | **34** | **26%** |
+| **Total** | **1585** | **431** | **34** | **27%** |

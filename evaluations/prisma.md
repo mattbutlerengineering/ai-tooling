@@ -1,6 +1,6 @@
 # Evaluation: prisma
 
-**Repo:** [prisma/prisma](https://github.com/prisma/prisma)
+**Repo:** [prisma/orm](https://github.com/prisma/orm)
 **Stars:** 46,900 | **Last updated:** 2026-09-04 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-09-05
 **Last triaged:** 2026-11-26  <!-- triaged: bulk -->

@@ -1,6 +1,6 @@
 # Evaluation: OpenSquilla
 
-**Repo:** [opensquilla/opensquilla](https://github.com/opensquilla/opensquilla)
+**Repo:** [TokenRhythm/opensquilla](https://github.com/TokenRhythm/opensquilla)
 **Stars:** 4,398 | **Last updated:** 2026-06-18 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Dev loop stage:** Plan + Implement + Verify (a full standalone agent runtime — it *is* the inner loop, not a stage within Claude Code's)
@@ -75,4 +75,4 @@ Re-evaluate to CONDITIONAL only if (a) the user's stack is OpenSquilla itself (s
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [OpenSquilla](https://github.com/opensquilla/opensquilla) | platform | Standalone token-efficient agent platform (CLI/Web/chat) with on-device model routing; not a Claude Code plugin | Want a self-hosted, provider-agnostic agent with cheap-tier model routing across many channels | oh-my-openagent, headroom, caveman, rtk |
+| [OpenSquilla](https://github.com/TokenRhythm/opensquilla) | platform | Standalone token-efficient agent platform (CLI/Web/chat) with on-device model routing; not a Claude Code plugin | Want a self-hosted, provider-agnostic agent with cheap-tier model routing across many channels | oh-my-openagent, headroom, caveman, rtk |

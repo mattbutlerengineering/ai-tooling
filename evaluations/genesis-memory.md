@@ -34,3 +34,7 @@ before an ADOPT/KEEP, and is a mechanical-SKIP candidate the day this row's Type
 vendored skill/plugin, though as a `tool`/MCP server today it is merely *run*, not copied in.
 
 _Triaged 2026-09-17 by the P3 backlog band._
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

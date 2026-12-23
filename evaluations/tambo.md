@@ -4,6 +4,8 @@
 **Stars:** 11,155 | **Last updated:** 2026-08-04 (pushed) | **License:** MIT
 **Dev loop stage:** Out of loop (product UI / app platform)
 **Layer:** Tooling
+
+> **Archived upstream** (last push `2026-12`, verified `2026-12-23` — read-only).
 **Last verified:** 2026-08-04
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 

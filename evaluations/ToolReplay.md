@@ -1,6 +1,6 @@
 # Evaluation: ToolReplay
 
-**Repo:** [Matthew0822/ToolReplay](https://github.com/Matthew0822/ToolReplay)
+**Repo:** [brandynfisher/ToolReplay](https://github.com/brandynfisher/ToolReplay)
 **Stars:** 170 | **Last updated:** 2026-09-14 (pushed) | **License:** MIT
 **Last verified:** 2026-09-14
 **Last triaged:** 2026-09-14  <!-- triaged: bulk -->
@@ -31,4 +31,4 @@ P3 backlog (no STACK overlap flagged). Distinct from `numbat` (endpoint activity
 
 | Name | Type | One-liner | Problem it solves | Overlaps with | Ships inside |
 |------|------|-----------|-------------------|---------------|--------------|
-| [ToolReplay](https://github.com/Matthew0822/ToolReplay) | tool | Dependency-free Python CLI (MIT) auditing AI agent tool-call transcripts — hash-chain sealing, deterministic replay, and scope-overreach checks | Agent tool-call logs can be edited or replayed inconsistently with no tamper-evidence; want a verifiable, replayable audit trail | maddu, numbat, reverify |  |
+| [ToolReplay](https://github.com/brandynfisher/ToolReplay) | tool | Dependency-free Python CLI (MIT) auditing AI agent tool-call transcripts — hash-chain sealing, deterministic replay, and scope-overreach checks | Agent tool-call logs can be edited or replayed inconsistently with no tamper-evidence; want a verifiable, replayable audit trail | maddu, numbat, reverify |  |

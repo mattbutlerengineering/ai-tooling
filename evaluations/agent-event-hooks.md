@@ -34,3 +34,7 @@ mechanical disposal. Left at `discovery-log`.
 
 _Triaged 2026-12-07 by the daily discovery-and-triage routine (bulk,
 eliminate-only)._
+
+## Verdict
+
+**SKIP** — repo returns HTTP 451 (as of 2026-12-23); unavailable on GitHub, no successor evident.

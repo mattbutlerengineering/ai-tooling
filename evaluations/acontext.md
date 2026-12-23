@@ -7,6 +7,8 @@
 **Dev loop stage:** Reflect (Memory & Context)
 **Layer:** Infrastructure
 
+> **Archived upstream** (last push `2026-10`, verified `2026-12-23` — read-only).
+
 ---
 
 ## What it does

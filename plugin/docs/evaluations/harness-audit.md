@@ -1,6 +1,6 @@
 # Evaluation: harness-audit
 
-**Repo:** [fmslutions/harness-audit](https://github.com/fmslutions/harness-audit)
+**Repo:** [fabianmartinelli-fm/harness-audit](https://github.com/fabianmartinelli-fm/harness-audit)
 **Stars:** 3 | **Last updated:** 2026-09-18 (pushed) | **License:** MIT
 **Last verified:** 2026-09-18
 **Last triaged:** 2026-09-18  <!-- triaged: bulk -->

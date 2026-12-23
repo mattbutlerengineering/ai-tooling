@@ -1,6 +1,6 @@
 # Evaluation: AIVault
 
-**Repo:** [Mohammed-051/AIVault](https://github.com/Mohammed-051/AIVault)
+**Repo:** [Mohammed-051/ai-vault](https://github.com/Mohammed-051/ai-vault)
 **Stars:** 7 | **Last updated:** 2026-11-05 (pushed) | **License:** MIT
 **Last verified:** 2026-11-08
 **Last triaged:** 2026-11-08  <!-- triaged: bulk -->

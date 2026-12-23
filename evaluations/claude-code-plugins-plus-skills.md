@@ -1,6 +1,6 @@
 # Evaluation: claude-code-plugins-plus-skills
 
-**Repo:** [jeremylongshore/claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills)
+**Repo:** [jeremylongshore/tons-of-skills-marketplace](https://github.com/jeremylongshore/tons-of-skills-marketplace)
 **Stars:** ~2.6K | **License:** MIT
 **Last verified:** 2026-08-02
 **Last triaged:** 2026-09-15  <!-- triaged: bulk -->

@@ -40,3 +40,7 @@ _Triaged 2026-08-20 by the P3 backlog band._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [ida-headless-mcp](https://github.com/fuqiuluo/ida-headless-mcp) | MCP server | Rust-native multi-session headless IDA Pro MCP server (MIT) — one supervisor, one IDA worker per database, compatible with ida-pro-mcp's public contract | ida-pro-mcp needs a running IDA GUI/idalib per session; want a headless, multi-session RE server agents can drive concurrently | ida-pro-mcp, cve-mcp-server |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

@@ -1,6 +1,6 @@
 # Evaluation: OmniRoute
 
-**Repo:** [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute)
+**Repo:** [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)
 **Stars:** 39,828  <!-- repo-metadata.json, fetched 2026-08-04 -->
 **License:** MIT
 **Last verified:** 2026-07-31

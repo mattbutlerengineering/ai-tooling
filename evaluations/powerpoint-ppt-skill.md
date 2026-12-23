@@ -1,6 +1,6 @@
 # Evaluation: powerpoint-ppt skill
 
-**Repo:** [practicalswan/agent-skills](https://github.com/PracticalSwan/agent-skills)
+**Repo:** [PracticalSwan/Agentic-Skills](https://github.com/PracticalSwan/Agentic-Skills)
 **Stars:** 3 | **Last updated:** 2026-06-15 | **License:** MIT
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
@@ -91,4 +91,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [powerpoint-ppt](https://github.com/PracticalSwan/agent-skills) | skill | MCP-first PowerPoint skill with process guidance and verification protocol | Generating and updating `.pptx` decks from AI agents | wowerpoint (claude-mem), powerpoint skill (igorwarzocha/opencode-workflows), pitch-deck-skill (ailabs-393) |
+| [powerpoint-ppt](https://github.com/PracticalSwan/Agentic-Skills) | skill | MCP-first PowerPoint skill with process guidance and verification protocol | Generating and updating `.pptx` decks from AI agents | wowerpoint (claude-mem), powerpoint skill (igorwarzocha/opencode-workflows), pitch-deck-skill (ailabs-393) |

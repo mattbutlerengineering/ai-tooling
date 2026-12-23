@@ -1,6 +1,6 @@
 # Evaluation: requirement-ledger
 
-**Repo:** [adand-91/requirement-ledger](https://github.com/adand-91/requirement-ledger)
+**Repo:** [adand-91/gpt-6-astra-skill](https://github.com/adand-91/gpt-6-astra-skill)
 **Stars:** 29 | **Last updated:** 2026-08-17 (pushed) | **License:** MIT
 **Last verified:** 2026-08-23
 **Last triaged:** 2026-08-23  <!-- triaged: bulk -->

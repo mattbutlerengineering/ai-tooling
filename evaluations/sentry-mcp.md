@@ -1,6 +1,6 @@
 # Evaluation: Sentry MCP Server
 
-**Repo:** [getsentry/sentry-mcp](https://github.com/getsentry/sentry-mcp)
+**Repo:** [getsentry/toolkit](https://github.com/getsentry/toolkit)
 **Stars:** 731 | **Last updated:** 2026-06-18 | **License:** Proprietary (Sentry BSL)
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
@@ -99,4 +99,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [sentry](https://github.com/getsentry/sentry-mcp) | MCP server | Error tracking and monitoring integration | Agent needs access to production error data for debugging | langfuse (complementary: sentry = errors, langfuse = LLM behavior) |
+| [sentry](https://github.com/getsentry/toolkit) | MCP server | Error tracking and monitoring integration | Agent needs access to production error data for debugging | langfuse (complementary: sentry = errors, langfuse = LLM behavior) |

@@ -1,6 +1,6 @@
 # Evaluation: claude-night-market
 
-**Repo:** [athola/claude-night-market](https://github.com/athola/claude-night-market)
+**Repo:** [athola/night-market-flow](https://github.com/athola/night-market-flow)
 **Stars:** 311 | **Last updated:** 2026-06-19 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -91,4 +91,4 @@ _Triaged 2026-08-04 by the P2 challenger band ([#263](https://github.com/mattbut
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [claude-night-market](https://github.com/athola/claude-night-market) | plugin | 23 modular Claude Code plugins (198 skills): per-plugin install for TDD hooks, git/PR, review, spec-driven dev, multi-LLM delegation | Setting up TDD enforcement, review, and workflow automation needs many separate tools, with opt-in install to limit footprint | superpowers, compound-engineering, commit-commands, oh-my-claudecode |
+| [claude-night-market](https://github.com/athola/night-market-flow) | plugin | 23 modular Claude Code plugins (198 skills): per-plugin install for TDD hooks, git/PR, review, spec-driven dev, multi-LLM delegation | Setting up TDD enforcement, review, and workflow automation needs many separate tools, with opt-in install to limit footprint | superpowers, compound-engineering, commit-commands, oh-my-claudecode |

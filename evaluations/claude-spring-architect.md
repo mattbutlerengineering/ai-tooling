@@ -1,6 +1,6 @@
 # Evaluation: claude-spring-architect
 
-**Repo:** [ice-lfernandes/claude-spring-architect](https://github.com/ice-lfernandes/claude-spring-architect)
+**Repo:** [nerviz-ai/nerviz](https://github.com/nerviz-ai/nerviz)
 **Stars:** 3 | **Last updated:** 2026-09-17 (pushed) | **License:** MIT
 **Last verified:** 2026-09-19
 **Last triaged:** 2026-09-19  <!-- triaged: bulk -->

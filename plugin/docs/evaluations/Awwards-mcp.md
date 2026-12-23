@@ -1,6 +1,6 @@
 # Evaluation: Awwards-mcp
 
-**Repo:** [INSANE0777/Awwards-mcp](https://github.com/INSANE0777/Awwards-mcp)
+**Repo:** [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp)
 **Stars:** 37 | **Last updated:** 2026-09-20 (pushed) | **License:** MIT
 **Last verified:** 2026-09-20
 **Last triaged:** 2026-09-20  <!-- triaged: bulk -->
@@ -36,4 +36,4 @@ _Triaged 2026-09-20 by today's discovery lead._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [Awwards-mcp](https://github.com/INSANE0777/Awwards-mcp) | MCP server | Free MCP server pulling design inspiration and screenshots from award-winning websites — a Mobbin alternative, no API key | Coding agents building UI have no design-reference source wired in as an MCP tool | design-extract, Figma-Context-MCP, dev3000 |
+| [Awwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) | MCP server | Free MCP server pulling design inspiration and screenshots from award-winning websites — a Mobbin alternative, no API key | Coding agents building UI have no design-reference source wired in as an MCP tool | design-extract, Figma-Context-MCP, dev3000 |

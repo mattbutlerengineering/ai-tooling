@@ -1,6 +1,6 @@
 # Evaluation: pristine-skill
 
-**Repo:** [newbanser/pristine-skill](https://github.com/newbanser/pristine-skill)
+**Repo:** [newbanser/pristine](https://github.com/newbanser/pristine)
 **Stars:** 13 | **License:** MIT
 **Last verified:** 2026-08-04
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->

@@ -1,6 +1,6 @@
 # Evaluation: baoyu-design
 
-**Repo:** [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design)
+**Repo:** [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)
 **Stars:** 1,622 | **Last updated:** 2026-06-19 (pushed; created 2026-06-07) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-11-17  <!-- triaged: bulk -->
@@ -95,4 +95,4 @@ no new adoption or measurement signal surfaced. Left at `discovery-log`.
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [baoyu-design](https://github.com/JimLiu/baoyu-design) | skill | Run Claude Design locally as a harness-agnostic skill — ~32 built-in design skills (hi-fi, prototype, wireframe, deck, design system, PPTX/MP4 export) producing self-contained HTML, with a localhost point-and-edit loop; ships a 67-file Node/TS toolchain (1.6K stars) | Claude Design lives behind claude.ai/design; want the same design pipeline producing owned, versionable HTML inside a local agent | huashu-design (closest analog, more battle-tested); impeccable, ui-ux-pro-max (leaner, prompt-only); open-design (platform-scale) |
+| [baoyu-design](https://github.com/openartifactsai/open-artifacts) | skill | Run Claude Design locally as a harness-agnostic skill — ~32 built-in design skills (hi-fi, prototype, wireframe, deck, design system, PPTX/MP4 export) producing self-contained HTML, with a localhost point-and-edit loop; ships a 67-file Node/TS toolchain (1.6K stars) | Claude Design lives behind claude.ai/design; want the same design pipeline producing owned, versionable HTML inside a local agent | huashu-design (closest analog, more battle-tested); impeccable, ui-ux-pro-max (leaner, prompt-only); open-design (platform-scale) |

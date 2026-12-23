@@ -1,6 +1,6 @@
 # Evaluation: agentaps
 
-**Repo:** [domenkozar/agentaps](https://github.com/domenkozar/agentaps)
+**Repo:** [cachix/agentaps](https://github.com/cachix/agentaps)
 **Stars:** 53 | **Last updated:** 2026-09-29 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-10-01
 **Last triaged:** 2026-10-01  <!-- triaged: bulk -->

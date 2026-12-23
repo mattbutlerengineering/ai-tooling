@@ -1,6 +1,6 @@
 # Evaluation: OpenGenerativeUI
 
-**Repo:** [CopilotKit/OpenGenerativeUI](https://github.com/CopilotKit/OpenGenerativeUI)
+**Repo:** [CopilotKit/OpenIntelligentUI](https://github.com/CopilotKit/OpenIntelligentUI)
 **Stars:** 1,483 | **Last updated:** 2026-06-10 (pushed) | **License:** MIT
 **Dev loop stage:** Out of loop (product UI / app platform)
 **Layer:** Tooling
@@ -47,4 +47,4 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [OpenGenerativeUI](https://github.com/CopilotKit/OpenGenerativeUI) | framework | Renders model-produced UI as interactive components in sandboxed iframes, with theming (MIT, by CopilotKit) | Safely rendering untrusted model-generated UI needs isolation and consistent styling | CopilotKit, ag-ui, openui |
+| [OpenGenerativeUI](https://github.com/CopilotKit/OpenIntelligentUI) | framework | Renders model-produced UI as interactive components in sandboxed iframes, with theming (MIT, by CopilotKit) | Safely rendering untrusted model-generated UI needs isolation and consistent styling | CopilotKit, ag-ui, openui |

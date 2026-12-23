@@ -29,3 +29,7 @@ judge against the established evidence-before-done cluster (`vet`, `tdd-guard`,
 `godkiller-mcp`, `prove-it`). Not SKIPped as redundant because a same-job tool this
 young hasn't earned a redundancy verdict yet; left at `discovery-log` to re-surface
 once it has more signal (adoption, a real README beyond the pitch) to evaluate against.
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

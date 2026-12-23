@@ -1,6 +1,6 @@
 # Evaluation: opus-manager
 
-**Repo:** [yanauto/opus-manager](https://github.com/yanauto/opus-manager)
+**Repo:** [yanauto/broco](https://github.com/yanauto/broco)
 **Stars:** 41 | **Last updated:** 2026-09-28 (pushed) | **License:** MIT
 **Last verified:** 2026-09-28
 **Last triaged:** 2026-09-28  <!-- triaged: bulk -->
@@ -27,4 +27,4 @@ No STACK pick in the row's Overlaps with cell (claude-octopus, kodus-ai, deadeye
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [opus-manager](https://github.com/yanauto/opus-manager) | skill | Claude Code skill (MIT) delegating implementation to cheaper AI CLIs, verifying results, and getting cross-vendor review | Running every step on the expensive model wastes spend when cheaper CLIs can implement and a second vendor can review | claude-octopus, kodus-ai, deadeye-cc |
+| [opus-manager](https://github.com/yanauto/broco) | skill | Claude Code skill (MIT) delegating implementation to cheaper AI CLIs, verifying results, and getting cross-vendor review | Running every step on the expensive model wastes spend when cheaper CLIs can implement and a second vendor can review | claude-octopus, kodus-ai, deadeye-cc |

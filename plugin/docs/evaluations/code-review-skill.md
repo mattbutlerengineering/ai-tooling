@@ -1,6 +1,6 @@
 # Evaluation: code-review-skill
 
-**Repo:** [kyy-logs/code-review-skill](https://github.com/kyy-logs/code-review-skill)
+**Repo:** [kyy-logs/code-review-gate-skill](https://github.com/kyy-logs/code-review-gate-skill)
 **Stars:** 55 | **Last updated:** 2026-10-31 (pushed) | **License:** MIT
 **Last verified:** 2026-10-31
 **Last triaged:** 2026-10-31  <!-- triaged: bulk -->
@@ -31,4 +31,4 @@ P3 backlog. Left at `discovery-log`; none of its overlaps (deep-code-review, cod
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [code-review-skill](https://github.com/kyy-logs/code-review-skill) | skill | Auditable code-review skill (MIT) for Claude Code and Codex — four independent probes, evidence-backed findings, and a JSON-derived merge gate | Agent-run code review can assert findings with no evidence trail or reproducible merge decision | deep-code-review (Perun), code-review-skills, skylos |
+| [code-review-skill](https://github.com/kyy-logs/code-review-gate-skill) | skill | Auditable code-review skill (MIT) for Claude Code and Codex — four independent probes, evidence-backed findings, and a JSON-derived merge gate | Agent-run code review can assert findings with no evidence trail or reproducible merge decision | deep-code-review (Perun), code-review-skills, skylos |

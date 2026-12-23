@@ -1,6 +1,6 @@
 # Evaluation: skill-quality-suite
 
-**Repo:** [letsloose501/skill-quality-suite](https://github.com/letsloose501/skill-quality-suite)
+**Repo:** [letsloose501/sqs-skills](https://github.com/letsloose501/sqs-skills)
 **Stars:** 2 | **Last updated:** 2026-09-19 (pushed) | **License:** MIT
 **Last verified:** 2026-09-20
 **Last triaged:** 2026-09-20  <!-- triaged: bulk -->
@@ -37,4 +37,4 @@ _Triaged 2026-09-20 by today's discovery lead._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [skill-quality-suite](https://github.com/letsloose501/skill-quality-suite) | tool | Lint, secret-scan, and prompt-injection-scan toolkit validating SKILL.md portability across Claude Code, Codex, Cursor, and Gemini CLI | Skills ship with no combined quality/security lint or cross-harness compatibility check before install | SkillSpector, skill-scanner, skilldoctor |
+| [skill-quality-suite](https://github.com/letsloose501/sqs-skills) | tool | Lint, secret-scan, and prompt-injection-scan toolkit validating SKILL.md portability across Claude Code, Codex, Cursor, and Gemini CLI | Skills ship with no combined quality/security lint or cross-harness compatibility check before install | SkillSpector, skill-scanner, skilldoctor |

@@ -40,3 +40,7 @@ Left, not SKIPped._
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
 | [factorylog](https://github.com/flaviocopes/factorylog) | tool | macOS app (MIT) building a daily/weekly timeline of what your coding agents did, project by project, and where the time went | Coding-agent work across projects leaves no at-a-glance record of what got done each day/week without checking each session | vibe-log-cli, agentacct, claude-fleet |
+
+## Verdict
+
+**SKIP** — repo returns HTTP 404 (as of 2026-12-23); unavailable on GitHub, no successor evident.

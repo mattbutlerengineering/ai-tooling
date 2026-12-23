@@ -1,6 +1,6 @@
 # Evaluation: superset
 
-**Repo:** [superset-sh/superset](https://github.com/superset-sh/superset)
+**Repo:** [ParadevAI/Paradev](https://github.com/ParadevAI/Paradev)
 **Stars:** 11,948 | **Last updated:** 2026-06-18 | **License:** Elastic License 2.0 (ELv2 — source-available, not OSI-open)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-08-04  <!-- triaged: bulk -->
@@ -86,4 +86,4 @@ _Triaged 2026-08-04 by the P2 challenger band ([#262](https://github.com/mattbut
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [superset](https://github.com/superset-sh/superset) | tool | Code editor for the AI agents era — run an army of Claude Code, Codex, etc. | Want a macOS desktop GUI to run and review many CLI agents in parallel across worktrees | claude-squad, dmux |
+| [superset](https://github.com/ParadevAI/Paradev) | tool | Code editor for the AI agents era — run an army of Claude Code, Codex, etc. | Want a macOS desktop GUI to run and review many CLI agents in parallel across worktrees | claude-squad, dmux |

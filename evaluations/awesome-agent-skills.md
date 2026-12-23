@@ -1,6 +1,6 @@
 # Evaluation: awesome-agent-skills (VoltAgent)
 
-**Repo:** [VoltAgent/awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills)
+**Repo:** [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)
 **Stars:** 25,784 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
 **Last triaged:** 2026-10-04  <!-- triaged: bulk -->
@@ -63,4 +63,4 @@ Use as the primary discovery source when searching for official vendor skills â€
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-skills) | reference | 1000+ agent skills from official dev teams and community, cross-editor compatible | Need a comprehensive skills catalog across all major AI editors | awesome-claude-skills, antigravity-awesome-skills |
+| [awesome-agent-skills](https://github.com/VoltAgent/claude-code-skills) | reference | 1000+ agent skills from official dev teams and community, cross-editor compatible | Need a comprehensive skills catalog across all major AI editors | awesome-claude-skills, antigravity-awesome-skills |

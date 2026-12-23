@@ -1,6 +1,6 @@
 # Evaluation: myco
 
-**Repo:** [chenhg5/myco](https://github.com/chenhg5/myco)
+**Repo:** [myco-ai/myco](https://github.com/myco-ai/myco)
 **Stars:** 74 | **Last updated:** 2026-11-11 (pushed) | **License:** MIT
 **Last verified:** 2026-11-11
 **Last triaged:** 2026-11-11  <!-- triaged: bulk -->
@@ -38,4 +38,4 @@ _Triaged 2026-11-11 by the P3 backlog band._
 
 | Name | Type | One-liner | Problem it solves | Overlaps with |
 |------|------|-----------|-------------------|---------------|
-| [myco](https://github.com/chenhg5/myco) | tool | Single Go binary (MIT) connecting Claude Code, Codex, and any agent CLI across machines so agents find each other and delegate tasks through one hub | Coordinating agent CLIs across different machines has no shared hub for agents to find each other and delegate work | imbo, flopwire, reason-network |
+| [myco](https://github.com/myco-ai/myco) | tool | Single Go binary (MIT) connecting Claude Code, Codex, and any agent CLI across machines so agents find each other and delegate tasks through one hub | Coordinating agent CLIs across different machines has no shared hub for agents to find each other and delegate work | imbo, flopwire, reason-network |
