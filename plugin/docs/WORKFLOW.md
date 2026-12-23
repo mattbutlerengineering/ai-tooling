@@ -34,6 +34,10 @@ The consequence for this workflow: **a tool earns its slot on end-to-end cycle t
 
 Existing evaluations record five signals. Verifiability is required for new evaluations and backfilled opportunistically — the back catalog is not retrofitted.
 
+### Multi-agent fleet
+
+We run tools across an active multi-agent fleet — **Claude Code** (`claude`), **Codex** (`codex`), **Antigravity** (`agy`), **OpenCode** (`opencode`), **OMP** (`omp`), and other agents (e.g., Pi, Gemini CLI, Cursor, Amp). Cross-harness portability vs. single-harness lock-in affects verdicts: a tool that locks into one harness earns `CONDITIONAL` unless we only need it there, while MCP servers, portable skills, and standalone CLIs compound across the whole fleet. Recording `**Agents / harnesses:**`, `**Harness(es) tested:**`, and the `## Agent / harness compatibility` table is required for new evaluations and not retrofitted onto existing ones ([ADR-0007](https://github.com/mattbutlerengineering/ai-tooling/blob/main/docs/adr/0007-multi-agent-harness-evaluations.md)).
+
 ---
 
 ## The Inner Loop

@@ -8,6 +8,8 @@ An operating manual for AI-assisted development that produces high-quality code 
 
 Evaluates tools against six quality signals: Correctness, Speed, Maintainability, Safety, Cost Efficiency, and Verifiability (can a human confirm the output is right, at the rate it's produced — see ADR-0004). Evals written before Verifiability existed record five; it is required for new evals, not retrofitted. The workflow has three layers per stage (process, tooling, infrastructure) connected by feedback arcs that make each cycle better than the last.
 
+Evaluations also record **agent / harness compatibility** across our active fleet — Claude Code (`claude`), Codex (`codex`), Antigravity (`agy`), OpenCode (`opencode`), OMP (`omp`), and other agents — separating supported/locked-in harnesses from the harness(es) actually tested (see [ADR-0007](docs/adr/0007-multi-agent-harness-evaluations.md); required for new evals, not retrofitted).
+
 ## Structure
 
 - `PLAYBOOK.md` — the one-page front door: what to install / how to work / what to watch, routing to the depth docs (hand-maintained router, never a data mirror)
@@ -91,7 +93,10 @@ MCP Servers, Observability, Research & Discovery, Security & Safety, Reference
 
 opencode is a supported harness alongside Claude Code. Both read this `CLAUDE.md`
 (opencode reads it as its rules fallback — there is intentionally no `AGENTS.md`
-content fork). Canonical homes per artifact, with the other harness derived/synced
+content fork). Repo-local automation hooks currently target Claude Code + opencode,
+while tool *evaluations* track the broader active fleet (`claude`, `codex`, `agy`,
+`opencode`, `omp`, and other agents — see [ADR-0007](docs/adr/0007-multi-agent-harness-evaluations.md)).
+Canonical homes per artifact, with the other harness derived/synced
 (ADR-0002; never hand-maintain a duplicate that drifts):
 
 - **Instructions** → `CLAUDE.md` (both harnesses)

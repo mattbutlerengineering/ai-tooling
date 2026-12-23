@@ -41,8 +41,10 @@ skill-creator eval's pattern (N broken-skill variants, each with a known-correct
 - **Mechanical oracle** — the test suite passes, the output matches an expected string, the
   linter/typechecker accepts it. No "the answer looked right."
 - **Report `k/N with vs k/N without`** — pass-rate with the tool vs the same task set run
-  with/without it, same harness/model. The with/without delta is the correctness signal;
-  a single with-tool pass-rate and no baseline is RUN, not MEASURED.
+  with/without it, same harness/model. Name which harness(es) from the active fleet
+  (`claude`, `codex`, `agy`, `opencode`, `omp`, or other) ran the test; if evaluating
+  cross-harness behavior, report each harness separately. The with/without delta is the
+  correctness signal; a single with-tool pass-rate and no baseline is RUN, not MEASURED.
 
 ## Speed protocol
 
@@ -54,7 +56,9 @@ tool, holding harness and model constant. Requirements:
 - **N ≥ 3 runs** per condition (agent latency is noisy) — **report median + range**, never a
   lone number. A single timed run is RUN, not MEASURED.
 - **Same everything but the tool** — model, harness, prompt, machine — so the with/without
-  delta is attributable to the tool and not to a warm cache or a faster model.
+  delta is attributable to the tool and not to a warm cache or a faster model. Name the
+  harness(es) tested (`claude`, `codex`, `agy`, `opencode`, `omp`, or other), and report
+  per-harness timings separately when comparing across harnesses.
 
 ## Maintainability & Safety — honest rubrics, not fake numbers
 
@@ -69,6 +73,11 @@ specific observed criteria, each cited to evidence, not a manufactured number:
 - **Safety:** what permissions did it request, what network calls did it make, did it run
   under the sandbox? Cite the observed behavior (the permission prompt, the outbound host,
   the sandbox exit code).
+- **Agent / harness compatibility** ([ADR-0007](../docs/adr/0007-multi-agent-harness-evaluations.md)):
+  which harnesses in the active fleet (`claude`, `codex`, `agy`, `opencode`, `omp`, and
+  other agents) does it support, and via what mechanism (standard MCP, portable
+  `.agents/skills`, standalone CLI, or vendor-specific hook/plugin lock-in)? Separate what
+  is source-checked from what was actually tested; never manufacture a portability score.
 
 State it plainly in the eval: **a rubric judgment is not a measurement.** A well-argued
 rubric can support a `+`/`-` in the signals table, but it never *alone* justifies the
