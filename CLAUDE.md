@@ -69,7 +69,7 @@ MCP Servers, Observability, Research & Discovery, Security & Safety, Reference
 - GitHub stars: `gh api user/starred --paginate --jq '.[].full_name'`
 - Locally installed: `~/.claude/plugins/`, `~/.claude/skills/`, MCP servers in settings.json
 - Newsletters: TLDR AI, The Rundown AI, The Neuron, AI Leadership Edge, Practical AI, AI Adopters Club
-- Registries: skills.sh, npm (claude-code plugins), GitHub trending (AI topic)
+- Registries: skills.sh (discovery leads only — leaderboard/install counts and scanner badges are gameable per LeaderboardCoup, Dec 2026; verify exact source repo and files), npm (claude-code plugins), GitHub trending (AI topic)
 
 ## Skills
 
