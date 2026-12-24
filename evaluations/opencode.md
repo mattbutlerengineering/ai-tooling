@@ -1,8 +1,8 @@
 # Evaluation: OpenCode
 
 **Repo:** [anomalyco/opencode](https://github.com/anomalyco/opencode)
-**Stars:** 200,661 | **Last updated:** 2026-08-23 (last push) | **License:** MIT
-**Last verified:** 2026-08-23
+**Stars:** 200,661 | **Last updated:** 2026-12-24 (upstream HEAD `1df3dca3`) | **License:** MIT
+**Last verified:** 2026-12-24
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -21,7 +21,9 @@ over HTTP, which is what makes it scriptable rather than only interactive.
 
 ## How we tested it
 
-**Evidence:** RUN
+**Evidence:** MEASURED
+
+### 2026-08-23 baseline: harness plumbing (`opencode 1.17.20`)
 
 Exercised hands-on against **this repository**, which is the reason opencode is measurable
 here at all: `CLAUDE.md`'s ADR-0002 declares opencode a *supported harness alongside Claude
@@ -87,18 +89,130 @@ through opencode, a mutation out of scope for an evaluation — and the `skill` 
 `"add-catalog-entry": "ask"` gate was not driven to a prompt. Both are noted as unverified
 rather than assumed working.
 
+### 2026-12-24 update: Code Mode default evaluation (#929, `opencode v2.5.1` + upstream `v2.6.7` / `1df3dca3`)
+
+Evaluated OpenCode's Dec 23, 2026 Code Mode announcement against our six signals using both
+source inspection of `anomalyco/opencode` (at tag `v2.6.7` and `HEAD` `1df3dca3`, 2026-12-24)
+and a live, isolated benchmark on local **`opencode v2.5.1`** (`--standalone --archived
+--format json`, fixed model `opencode/deepseek-v4.1-flash-free`).
+
+**1. Pinning the default flip (source-verified):**
+- **Plain Code Mode is already default in v2.x.** Tools without `options.codemode = false`
+  (MCP servers, plugins, `automation_*`, `opencode_*`) are placed inside the `execute` tool's
+  lazy catalog by default (`packages/core/src/tool/runtime.ts:414`).
+- **Full Code Mode is still behind `full_codemode`.** On both `v2.6.7` (2026-12-22) and `HEAD`
+  (`1df3dca3`, 2026-12-24), core built-ins (`shell`, `read`, `write`, `edit`, `patch`,
+  `websearch`) and the `Bun`/`path` globals only move into `execute` when the experimental
+  `full_codemode` flag is enabled (`packages/schema/src/config/flag.ts:22`,
+  `packages/core/src/tool/plugin/{shell,read,write,edit}.ts`). On local `v2.5.1`,
+  `OPENCODE_FLAGS=full_codemode` activated `tools.read`/`tools.shell` inside `execute`
+  reliably; setting `{"experimental":{"full_codemode":true}}` in `opencode.json` did not
+  trigger `execute` in our 1-turn probe (stopped with 0 tool calls).
+- **Exact escape hatch:** denying `execute` in `opencode.json`
+  (`"permission": {"execute": "deny"}`) disables both plain and full Code Mode
+  (`Tool.codeModeAvailable` at `packages/core/src/tool.ts:934`, `SessionContext.select` at
+  `packages/core/src/session/context.ts:226`) and exposes non-denied tools directly.
+
+**2. Measured A/B (`opencode v2.5.1`, `opencode/deepseek-v4.1-flash-free`) vs vendor claims:**
+
+Three arms ran sequentially on fresh copies of the same synthetic 6-service fixture
+(3 tasks × 3 runs each = 9 runs/arm; `opencode run --standalone --archived --format json`):
+- `codemode-off`: `opencode.json` with `"permission": {"execute": "deny"}`
+- `as-installed`: default v2.5.1 (plain Code Mode ON for MCP/plugin tools, built-ins direct)
+- `full-codemode`: `OPENCODE_FLAGS=full_codemode`
+
+Tasks 1 (`inventory_sum`: 6 JSON files → per-service `timeout_ms * max_retries` + `total`)
+and 2 (`deprecated_deps`: cross-reference `deprecated.json` against 6 `services/*.json`)
+completed cleanly across all runs (**6/6 pass per arm, 18/18 total**). Task 3
+(`rule_violations`: check 6 `src/*.py` files against `rules.json`) hit HTTP 429
+`provider.free-limit` on step 2 across all 9 runs (and on a standalone 2-file repro) and is
+excluded from the aggregate comparison below rather than counted as a tool failure.
+
+| Arm (measured, Tasks 1–2, n=6 runs/arm) | Pass | Steps (med [range]) | Tool calls (exec) | Fresh input tok | Cache read tok | Total prompt tok | Output tok | Median time [range] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `codemode-off` (`execute: "deny"`) | 6/6 | 16 (3.0 [2–3]) | 20 (0) | 68,213 | 127,744 | 195,957 | 1,583 | 6.80 s [4.82–7.81] |
+| `as-installed` (plain Code Mode ON) | 6/6 | 14 (2.0 [2–4]) | 15 (0) | 53,832 (**−21.1%**) | 61,824 | 115,656 (**−41.0%**) | 1,284 (**−18.9%**) | 4.28 s [3.34–8.90] |
+| `full-codemode` (`OPENCODE_FLAGS=full_codemode`) | 6/6 | 17 (3.0 [2–3]) | 11 (**11**) | 52,273 (**−23.4%**) | 81,408 | 133,681 (**−31.8%**) | 1,237 (**−21.9%**) | 5.12 s [4.70–6.65] |
+
+- **vs `codemode-off` (measured):** Disabling `execute` pushes all non-core
+  plugin/MCP/`automation_*`/`opencode_*` tools into the direct tool schema, inflating Turn-1
+  fresh input from **7,125 → 11,120 tokens (+56%)** in our 1-turn probe and inflating total
+  prompt tokens across Tasks 1–2 by **+69%** vs `as-installed`.
+- **vs `as-installed` (measured):** `full-codemode` reduced top-level tool calls (**−26.7%**,
+  11 vs 15), fresh input (**−2.9%**), and output (**−3.7%**), **but ran more steps (+21.4%,
+  17 vs 14), +15.6% total prompt tokens incl. cache (133,681 vs 115,656), and +19.6% median
+  wall time (5.12 s vs 4.28 s)** because the model spent an extra `execute` turn before
+  finalizing.
+- **Comparison with vendor benchmark (vendor-reported, not measured here):** OpenCode's
+  DeepSWE announcement (113 real-repo tasks on Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM 5.3)
+  reports equal pass rate, **~15% fewer steps**, and **~18% fewer tokens read** vs standard
+  tool calling. Our small measured corpus confirms strong token savings from keeping *plain*
+  Code Mode ON vs denying `execute`, but does **not** confirm `full_codemode` beating
+  `as-installed` on small multi-file reads.
+
+**3. Safety gate (approval granularity, bypass check, durable resume / idempotency):**
+- **`execute: "deny"` escape hatch (live-probed):** With `"permission": {"execute": "deny"}`,
+  `execute` was absent from the tool list, zero tool calls fired, and the model answered
+  `EXECUTE_UNAVAILABLE`.
+- **Per-tool deny inside `full_codemode` (source-verified + live-probed):** Snapshot-time
+  filtering removes denied tools (`packages/core/src/tool.ts:627`), and inner calls still
+  route through `Permission.Service` (`packages/core/src/tool.ts:512`,
+  `packages/core/src/codemode/tool.ts:246`). With `"permission": {"shell": "deny"}` under
+  `full_codemode`, calling `await tools.shell({ command: 'uname -s' })` threw
+  `Error: Unknown tool 'shell'. Did you mean tools.automation.create?` — no shell bypass.
+- **Defense-in-depth gap (live-probed):** `search({ query: "shell" })` in that same
+  `shell: "deny"` session still returned **`tools.automation.create`**, which accepts a fixed
+  shell command (`action.type: "shell"`). Environments restricting shell access must deny
+  `automation_create` (or `automation_*`) alongside `shell`.
+- **Durable resume & idempotency (source-verified at `1df3dca3`):** `Tool.durable` reconnects
+  `shell` via `shellID`; `idempotent: true` permits replay of `read`; non-durable,
+  non-idempotent tools (`write`, `edit`, arbitrary MCP tools) cannot detach across a suspend
+  (`codemode/tool.ts:472`). The practical repeat risk is **model-level retry of a
+  partially-failed script** — upstream PR `#75747` clarifies the `ran tool calls` header on
+  script failure, but scripts combining side-effecting calls remain unsafe to retry blindly.
+
+**4. Catalog `search()` failure modes (source-verified + live-probed):**
+`packages/codemode/src/codemode/tool-runtime.ts` uses field-weighted **BM25 lexical search**
+(`name: 3`, `namespace: 2`, `description: 1`, `namespaceDescription: 0.4`, `parameters: 0.3`,
+`k1 = 1.2`, `b = 0.75`, brevity boost `0.5`, plural-only stemming, 4+ char prefix weight
+`0.3`, default `limit = 10`). Live probe inside `full_codemode`:
+- `search({ query: "shell" })` → `["tools.shell"]`
+- `search({ query: "terminal" })` → `[]` (synonym miss)
+- `search({ query: "ticket" })` → `[]` (synonym miss)
+- `search({ query: "sh" })` → `[]` (`<4` char prefix miss)
+- `search({ query: "" })` → `{ count: 10, remaining: 13, next: { offset: 10 } }` (pagination cap)
+
+**5. Recommendation for `skills` OpenCode runs (pinning config):**
+Keep **plain Code Mode ON (`as-installed`)**, do **not** enable `full_codemode` in `skills`
+runs yet, and document `"permission": {"execute": "deny"}` as the explicit escape hatch if a
+future OpenCode release flips `full_codemode` on by default before it is re-measured on
+Claude/Codex-class models. Where shell execution must be blocked, deny both `"shell"` and
+`"automation_create"`.
+
 ## Test design
 
-- **Task/corpus:** this repository (`mattbutlerengineering/ai-tooling`) as the project under
-  test, plus a two-skill scratch directory built specifically to separate the `.claude/skills/`
-  and `.agents/skills/` discovery homes.
-- **Baseline:** for the discovery claims the baseline is the *assertion in `CLAUDE.md`*, which
-  is what the probe was designed to be able to refute; for the run-latency figure there is no
-  with/without arm, which is exactly why this is `RUN` and not `MEASURED`.
-- **Metric:** binary resolution (does the agent / skill / command / plugin appear) plus one
-  wall-clock reading for the headless run.
-- **Reproduce:** the command block above; the probe directory is two `SKILL.md` files with
-  frontmatter `name`/`description` and no symlink between the two homes.
+**2026-08-23 plumbing baseline:**
+- **Task/corpus:** this repository (`mattbutlerengineering/ai-tooling`) plus a two-skill
+  scratch directory separating `.claude/skills/` and `.agents/skills/`.
+- **Baseline:** the assertions in `CLAUDE.md` (binary resolution, single wall-clock smoke run).
+- **Metric:** binary resolution + 1 wall-clock reading (this part alone was `RUN`).
+
+**2026-12-24 Code Mode A/B (#929):**
+- **Task/corpus:** synthetic 6-service fixture (`services/{auth,billing,cache,notify,queue,search}.json`,
+  `deprecated.json`, `rules.json`, `src/{alpha..zeta}.py`), fresh copy per run.
+  Tasks 1 (`inventory_sum`) and 2 (`deprecated_deps`) completed cleanly across all 3 runs ×
+  3 arms (n=6 runs/arm); Task 3 (`rule_violations`) hit `provider.free-limit` (HTTP 429) on
+  step 2 across all 9 runs and a standalone repro and is reported honestly as excluded.
+- **Baseline:** `codemode-off` (`opencode.json` with `"permission": {"execute": "deny"}`).
+  Treatments: `as-installed` (default plain Code Mode) and `full-codemode`
+  (`OPENCODE_FLAGS=full_codemode`).
+- **Metric:** exact binary JSON/string oracle pass rate (`k/N`), steps, top-level tool calls
+  (`execute` vs direct), fresh input / cache-read / total prompt / output tokens, wall-clock
+  median + range (`N = 3` runs per task per arm per `measurement-protocols.md`).
+- **Model/harness:** `opencode v2.5.1`, `opencode/deepseek-v4.1-flash-free`, `--standalone
+  --archived --format json`.
+- **Reproduce:** `OPENCODE_FLAGS=full_codemode opencode run --standalone --archived --format json --model opencode/deepseek-v4.1-flash-free "<prompt>"`
+  (vs default and vs `{"permission":{"execute":"deny"}}` in `opencode.json`).
 
 ## What worked
 
@@ -142,12 +256,12 @@ rather than assumed working.
 
 | Signal | Impact | Evidence |
 |--------|--------|----------|
-| Correctness | neutral | Same models, same SKILL.md format; correctness tracks the model, not the shell |
-| Speed | + | 7 s wall-clock for a one-shot headless run; provider choice per task |
+| Correctness | neutral | Same models, same SKILL.md format; 6/6 pass across all 3 arms on Tasks 1–2 (`opencode v2.5.1`, `deepseek-v4.1-flash-free`); Task 3 hit free-tier HTTP 429 |
+| Speed | + | Plain Code Mode (`as-installed`) beat `codemode-off` (median 4.28 s vs 6.80 s, −12.5% steps); `full_codemode` trailed `as-installed` (5.12 s, +21.4% steps) |
 | Maintainability | + | One source file per artifact serves both harnesses (agents, skills, hooks-as-plugins) — measured, not designed-for |
-| Safety | + | `plan` read-only agent, and a declarative `permission` map (`bash`, `skill`) that is data rather than hook code — though the `ask` gate was not driven to a prompt here |
-| Cost Efficiency | + | Free default model answered the smoke test; 11 providers plus a hosted gateway |
-| Verifiability | + | `serve` exposes skill/command/config resolution over HTTP, so agent config is checkable from a script instead of by inspection |
+| Safety | + | `execute: "deny"` disables Code Mode and `shell: "deny"` strips `tools.shell` inside `execute` (live-probed); however `tools.automation.create` remains searchable (`action.type: "shell"`), and partially-failed scripts need careful retry handling |
+| Cost Efficiency | + | Plain Code Mode cut fresh input −21.1% and total prompt tokens −41.0% vs `codemode-off` (Turn-1 schema 7.1K vs 11.1K); `full_codemode` used +15.6% total prompt tokens vs `as-installed` on Tasks 1–2 |
+| Verifiability | + | `serve` exposes skill/command/config resolution over HTTP, and `--format json` emits per-step token counts and nested `toolCalls` metadata |
 
 ## Verdict
 
@@ -156,13 +270,18 @@ rather than a replacement for it — specifically, if you need non-Anthropic pro
 want agent/skill/command resolution to be checkable from outside a session (`serve` +
 `GET /skill|/command|/config`).
 
-Held at CONDITIONAL rather than ADOPT deliberately. What was exercised here is the *harness
-plumbing* — discovery, config loading, one headless run — not code produced through it, so
-there is no with/without evidence on any quality signal that would justify recommending it as
-a primary tool. As a secondary harness the condition is already met in this repo and the setup
-cost was zero, which is the honest scope of the recommendation.
+For **Code Mode (#929)** specifically: keep **plain Code Mode ON (`as-installed`)** — it cut
+total prompt tokens **−41.0%** and fresh input **−21.1%** vs denying `execute` with zero
+loss in accuracy (6/6). **DEFER `full_codemode`** for `skills` pipeline runs: on our
+measured 2-task suite (`opencode v2.5.1`, `deepseek-v4.1-flash-free`) it added +21.4% steps,
++15.6% total prompt tokens, and +19.6% median latency vs `as-installed`, and `search()` is
+purely lexical BM25. Keep `"permission": {"execute": "deny"}` documented as the escape hatch
+so a future upstream default flip cannot silently change `skills` runs, and deny
+`"automation_create"` alongside `"shell"` whenever shell execution must be blocked.
 
-This replaces a `discovery-log — tentative read` that had explicitly declined to run the tool.
+Upgraded from `RUN` to `MEASURED` on 2026-12-24 (holding verdict at `CONDITIONAL`: Task 3 hit
+free-tier HTTP 429, no Claude/Codex-class model was tested, and `full_codemode` remains
+experimental upstream).
 
 ## Catalog entry
 
