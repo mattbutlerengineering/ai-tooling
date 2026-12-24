@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1587 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1595 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -37,6 +37,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gentleman-book-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | git-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | GSD (Get Shit Done) | framework | | ✓ | KEEP | MEASURED |
+| ouroboros | framework | ✓ | ✓ | CONDITIONAL | REVIEW |
 | system-design-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | greenlight | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | jaekit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -219,6 +220,8 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | herdr-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-kanso | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-over9k | plugin | ✓ | ✓ | CONDITIONAL | MEASURED |
+| herdr-core | tool | | ✓ | CONDITIONAL | REVIEW |
+| herdr-app | tool | | ✓ | CONDITIONAL | RUN |
 | coordinator | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | sno-station | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claurst | harness | | ✓ | SKIP | REVIEW |
@@ -394,6 +397,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | happy | platform | | $ | discovery-log | REVIEW |
 | harness | skill | | ✓ | SKIP | REVIEW |
 | headroom | tool | ✓ | ✓ | CONDITIONAL | MEASURED |
+| TokenEconomizer | plugin | ✓ | ✓ | CONDITIONAL | RUN |
 | token-diet | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | pithio | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | tokensafe | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -526,6 +530,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | phi | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | pi | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | pi-freehand | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| FreeHand | harness | | ✓ | CONDITIONAL | RUN |
 | pi-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | FrontierAgent | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | Jixu | harness | | ✓ | discovery-log | SOURCE-ONLY |
@@ -762,6 +767,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | juror | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | oss-pr-reviewer | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | herdr-hunk-diff | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| herdr-reviewr | plugin | ✓ | ✓ | CONDITIONAL | REVIEW |
 | kodus-ai | platform | ✓ | ✓/$ | SKIP | REVIEW |
 | jev-review | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | snifftest | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -969,6 +975,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | golive-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | shipstores | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | worktrunk | tool | | $ | CONDITIONAL | MEASURED |
+| entireio/cli | tool | ✓ | ✓/$ | CONDITIONAL | REVIEW |
 | gitai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | git-mq | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | diffinery | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1003,6 +1010,7 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 | fde-gym | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ademark | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | abtop | tool | | ✓ | CONDITIONAL | MEASURED |
+| gepa | framework | ✓ | ✓ | CONDITIONAL | RUN |
 | tokmeter | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | hud-mode | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rimz | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1671,16 +1679,16 @@ All 1587 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 153 | 45 | 6 | 29% |
-| Implement | 480 | 136 | 4 | 28% |
+| Plan | 154 | 46 | 6 | 30% |
+| Implement | 484 | 140 | 4 | 29% |
 | Verify | 81 | 24 | 2 | 30% |
-| Review | 217 | 48 | 3 | 22% |
-| Ship | 9 | 2 | 1 | 22% |
+| Review | 218 | 49 | 3 | 22% |
+| Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 146 | 29 | 2 | 20% |
+| Outer Loop | 147 | 30 | 2 | 20% |
 | Skills & Plugins | 175 | 52 | 4 | 30% |
 | Memory & Context | 127 | 44 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1587** | **433** | **34** | **27%** |
+| **Total** | **1595** | **441** | **34** | **28%** |
