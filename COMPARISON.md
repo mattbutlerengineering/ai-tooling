@@ -581,7 +581,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-autoloop | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rtk | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | ruflo | harness | | ✓ | discovery-log | REVIEW |
-| sandcastle | framework | | ✓ | discovery-log | RUN |
+| sandcastle | framework | | ✓ | CONDITIONAL | RUN |
 | superpowers | plugin | | ✓ | ADOPT | SOURCE-ONLY |
 | natural-intelligence | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | orchestkit | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -796,7 +796,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | git-cowork | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | planrelay | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | design-council | plugin | | ✓ | discovery-log | REVIEW |
-| ghostsecurity/skills | skill | | ✓ | discovery-log | RUN |
+| ghostsecurity/skills | skill | | ✓ | CONDITIONAL | MEASURED |
 | Claude-BugHunter-Lite | skill | | ✓ | SKIP | SOURCE-ONLY |
 | Zazy-Pentest-Plugin-for-Claude | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-cybersecurity | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -831,7 +831,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | sloptrim | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | shut-up-and-code | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | slopware-skills | skill | | ✓ | SKIP | SOURCE-ONLY |
-| vet | tool | ✓ | ✓/$ | discovery-log | RUN |
+| vet | tool | ✓ | ✓/$ | CONDITIONAL | MEASURED |
 | deep-code-review (Perun) | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | first-pass | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-review-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1168,7 +1168,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | godot-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | bridge-anything | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | modern-react-guidance | skill | | ✓ | discovery-log | SOURCE-ONLY |
-| agent-skills | skill | | ✓ | ADOPT | REVIEW |
+| agent-skills | skill | | ✓ | ADOPT | MEASURED |
 | quoc-studio | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | coleam00/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | godmode | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1216,7 +1216,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | humanizer | skill | | ✓ | discovery-log | REVIEW |
 | sepia | skill | | ✓ | SKIP | SOURCE-ONLY |
 | humanizer-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| impeccable | skill | | ✓ | discovery-log | RUN |
+| impeccable | skill | | ✓ | CONDITIONAL | MEASURED |
 | unprompted | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | frontend-design | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | Jeffallan/claude-skills | skill | | ✓ | discovery-log | REVIEW |
@@ -1280,7 +1280,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | typescript-mcp-server-generator | skill | | ✓ | discovery-log | REVIEW |
 | attention-control | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-steps | skill | | ✓ | discovery-log | SOURCE-ONLY |
-| ui-ux-pro-max | skill | | ✓ | discovery-log | RUN |
+| ui-ux-pro-max | skill | | ✓ | CONDITIONAL | MEASURED |
 | frontend-design-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-claude-design | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | craft | skill | | ✓ | SKIP | SOURCE-ONLY |
@@ -1642,7 +1642,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | CL4R1T4S | reference | | ✓ | SKIP | SOURCE-ONLY |
 | tolaria | tool | | ✓ | SKIP | REVIEW |
 | docmd | tool | | ✓ | discovery-log | REVIEW |
-| agentskills | reference | | ✓ | ADOPT | REVIEW |
+| agentskills | reference | | ✓ | ADOPT | MEASURED |
 | SOP.md | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | agents-best-practices | skill | | ✓ | discovery-log | REVIEW |
 | buildwithclaude | reference | | ✓ | discovery-log | REVIEW |
@@ -1680,15 +1680,15 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 154 | 46 | 6 | 30% |
-| Implement | 484 | 140 | 4 | 29% |
+| Implement | 484 | 141 | 4 | 29% |
 | Verify | 81 | 24 | 2 | 30% |
-| Review | 218 | 49 | 3 | 22% |
+| Review | 218 | 51 | 3 | 23% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 147 | 30 | 2 | 20% |
-| Skills & Plugins | 175 | 52 | 4 | 30% |
+| Skills & Plugins | 175 | 54 | 4 | 31% |
 | Memory & Context | 127 | 44 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1595** | **441** | **34** | **28%** |
+| **Total** | **1595** | **446** | **34** | **28%** |

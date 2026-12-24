@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (451 stale)
+## 3. Stale / undated evals (450 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -66,7 +66,6 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | agent-reach | tool | 2026-06-22 | 180 |
 | agent-safe-pipeline | framework | 2026-08-14 | 120 |
 | agent-sandbox | tool | 2026-06-22 | 180 |
-| agent-skills-addyosmani | skill | 2026-06-22 | 180 |
 | agent-sprite-forge | skill | 2026-06-22 | 180 |
 | agent-vault | tool | 2026-06-22 | 180 |
 | agenta | platform | 2026-08-04 | 120 |
@@ -489,7 +488,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 _0 eval(s) carry no `**Last verified:**` date (field presence is gated separately by `backfill-lastverified.py`)._
 <!-- WATCHLIST:STALE:END -->
 
-## 4. Unverified claims & measurement backlog (23)
+## 4. Unverified claims & measurement backlog (22)
 
 **Unverified token-savings claims (21).** CATALOG rows with a numeric token-savings headline whose eval is not run-backed (`MEASURED`/`RUN`). Run the token-savings protocol to verify, or add an in-row disclaimer.
 
@@ -517,6 +516,6 @@ _0 eval(s) carry no `**Last verified:**` date (field presence is gated separatel
 | tokensafe | SOURCE-ONLY | yes |
 | vieforge | SOURCE-ONLY | no |
 
-**ADOPT skills lacking measured backing (2).** ADOPT-verdict skill evals not yet graduated to a measured run (#38): agent-skills-addyosmani, cc-skills-golang.
+**ADOPT skills lacking measured backing (1).** ADOPT-verdict skill evals not yet graduated to a measured run (#38): cc-skills-golang.
 
 <!-- WATCHLIST:END -->
