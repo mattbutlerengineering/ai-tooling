@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1611 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1614 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -245,6 +245,7 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | bifrost | tool | ✓ | ✓ | discovery-log | REVIEW |
 | claude-code-staff-engineer | harness | | ✓ | SKIP | REVIEW |
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
+| paperclip | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
 | shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
 | OpenSwarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codant | harness | | ✓ | discovery-log | SOURCE-ONLY |
@@ -706,6 +707,7 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | otpkit | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | autologin-mcp | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | playwright | MCP server | | ✓ | ADOPT | RUN |
+| lightpanda | tool | | ✓ | SKIP | REVIEW |
 | web2cli | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | turbo-browser-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | browser-hands | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -966,7 +968,7 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | mobile-agent-testers | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | agent-sim | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rexmod | tool | | ✓ | SKIP | SOURCE-ONLY |
-| code-on-incus | tool | ✓ | ✓ | discovery-log | REVIEW |
+| code-on-incus | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | agent-desktop-fleet | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | sandbox-runtime | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ctf-skills | skill | | ✓ | SKIP | SOURCE-ONLY |
@@ -1619,6 +1621,7 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | awesome-harness-evolution | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | awesome-claude-code | reference | | ✓ | CONDITIONAL | RUN |
 | awesome-agent-extensions | reference | | ✓ | discovery-log | SOURCE-ONLY |
+| awesome-design-md | reference | | ✓ | CONDITIONAL | REVIEW |
 | ai-coders-library | reference | | ✓ | discovery-log | SOURCE-ONLY |
 | awesome-claude-code-subagents | reference | | ✓ | discovery-log | REVIEW |
 | awesome-reverse-engineering | reference | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1696,9 +1699,9 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 158 | 50 | 7 | 32% |
-| Implement | 487 | 144 | 4 | 30% |
-| Verify | 83 | 25 | 2 | 30% |
-| Review | 221 | 53 | 3 | 24% |
+| Implement | 488 | 145 | 4 | 30% |
+| Verify | 84 | 26 | 2 | 31% |
+| Review | 221 | 54 | 3 | 24% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 147 | 30 | 2 | 20% |
@@ -1706,5 +1709,5 @@ All 1611 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
-| Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1611** | **460** | **35** | **29%** |
+| Reference | 72 | 19 | 4 | 26% |
+| **Total** | **1614** | **464** | **35** | **29%** |
