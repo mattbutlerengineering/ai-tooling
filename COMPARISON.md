@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1603 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1611 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -39,6 +39,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gentleman-book-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | git-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | GSD (Get Shit Done) | framework | | ✓ | KEEP | MEASURED |
+| spec-kitty | framework | | ✓ | SKIP | REVIEW |
 | elephant-goldfish-model | plugin | | ✓ | CONDITIONAL | MEASURED |
 | ouroboros | framework | ✓ | ✓ | CONDITIONAL | REVIEW |
 | system-design-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -244,6 +245,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | bifrost | tool | ✓ | ✓ | discovery-log | REVIEW |
 | claude-code-staff-engineer | harness | | ✓ | SKIP | REVIEW |
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
+| shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
 | OpenSwarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codant | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-manager | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -534,6 +536,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | pi | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | pi-freehand | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | FreeHand | harness | | ✓ | CONDITIONAL | RUN |
+| reverse-api-engineer | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | pi-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | FrontierAgent | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | Jixu | harness | | ✓ | discovery-log | SOURCE-ONLY |
@@ -666,6 +669,8 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
 | agent-browser | tool | | ✓ | CONDITIONAL | RUN |
+| playwriter | tool | | ✓ | discovery-log | REVIEW |
+| agent-desktop | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | open-browser | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | KittyBrowser | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | aside-codemode | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -765,6 +770,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | rubber-duck | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | forward-implementation-first | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | anti-slop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| jscpd | tool | ✓ | ✓ | discovery-log | REVIEW |
 | anti-slop (oxlint) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | nopus | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | procoder | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -772,6 +778,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | oss-pr-reviewer | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | herdr-hunk-diff | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-reviewr | plugin | ✓ | ✓ | CONDITIONAL | REVIEW |
+| crit | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | kodus-ai | platform | ✓ | ✓/$ | SKIP | REVIEW |
 | jev-review | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | snifftest | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -878,6 +885,7 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Claude-AD | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pr-review-toolkit | plugin | | ✓ | KEEP | MEASURED |
 | security-guidance | plugin | | ✓ | ADOPT | MEASURED |
+| shannon | tool | ✓ | ✓ | SKIP | REVIEW |
 | erl-zen | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rails-lessons | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | shadcn/improve | tool | | ✓ | discovery-log | REVIEW |
@@ -1687,10 +1695,10 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 157 | 49 | 7 | 31% |
-| Implement | 485 | 142 | 4 | 29% |
-| Verify | 81 | 24 | 2 | 30% |
-| Review | 218 | 51 | 3 | 23% |
+| Plan | 158 | 50 | 7 | 32% |
+| Implement | 487 | 144 | 4 | 30% |
+| Verify | 83 | 25 | 2 | 30% |
+| Review | 221 | 53 | 3 | 24% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 147 | 30 | 2 | 20% |
@@ -1699,4 +1707,4 @@ All 1603 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1603** | **454** | **35** | **28%** |
+| **Total** | **1611** | **460** | **35** | **29%** |
