@@ -222,7 +222,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-terse | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | cherry-studio | platform | | ✓ | SKIP | REVIEW |
 | eigent | platform | ✓ | ✓ | SKIP | REVIEW |
-| herdr | tool | | ✓ | discovery-log | REVIEW |
+| herdr | tool | | ✓ | CONDITIONAL | REVIEW |
 | herdr-gpui | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-kanso | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | herdr-over9k | plugin | ✓ | ✓ | CONDITIONAL | MEASURED |
@@ -244,7 +244,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | 9routerx | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cursor-bridge | tool | | ✓ | SKIP | SOURCE-ONLY |
 | codex-bridge | plugin | | ✓ | discovery-log | SOURCE-ONLY |
-| CLIProxyAPI | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| CLIProxyAPI | tool | | ✓ | CONDITIONAL | REVIEW |
 | litellm | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | community-claude-code | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | bifrost | tool | ✓ | ✓ | discovery-log | REVIEW |
@@ -274,11 +274,11 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | zack | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kanzo | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | clara | tool | | ✓ | discovery-log | SOURCE-ONLY |
-| orca | platform | ✓ | ✓ | discovery-log | RUN |
+| orca | platform | ✓ | ✓ | CONDITIONAL | RUN |
 | claudes-workbench | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-antigravity | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | DSH-projects | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| t3code | platform | | ✓ | discovery-log | SOURCE-ONLY |
+| t3code | platform | | ✓ | CONDITIONAL | REVIEW |
 | vmbridge | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agentbox | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codex-mobile-bridge | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -403,7 +403,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Kaku | tool | | ✓ | SKIP | REVIEW |
 | VelaTerm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | jcode | harness | | ✓ | discovery-log | REVIEW |
-| gstack | harness | | ✓ | discovery-log | REVIEW |
+| gstack | harness | | ✓ | CONDITIONAL | MEASURED |
 | gbrain | harness | | ✓ | SKIP | SOURCE-ONLY |
 | happy | platform | | $ | discovery-log | REVIEW |
 | harness | skill | | ✓ | SKIP | REVIEW |
@@ -473,7 +473,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | omnigent | framework | | ✓ | discovery-log | REVIEW |
 | opencode | platform | | ✓ | CONDITIONAL | RUN |
 | crush | platform | | ✓ | SKIP | REVIEW |
-| deepseek-harness | harness | | ✓ | discovery-log | SOURCE-ONLY |
+| deepseek-harness | harness | | ✓ | CONDITIONAL | REVIEW |
 | grok-build | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | dsh-ios | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | turbotap | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -540,7 +540,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | vieforge | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codeAgent | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | phi | harness | | ✓ | discovery-log | SOURCE-ONLY |
-| pi | harness | | ✓ | discovery-log | SOURCE-ONLY |
+| pi | harness | | ✓ | CONDITIONAL | REVIEW |
 | pi-freehand | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | FreeHand | harness | | ✓ | CONDITIONAL | RUN |
 | reverse-api-engineer | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
@@ -833,7 +833,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | open-kritt | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | Quant-Off/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | PR-Agent | tool | ✓ | ✓ | SKIP | REVIEW |
-| open-code-review | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| open-code-review | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | claude-octopus | plugin | ✓ | ✓/$ | discovery-log | RUN |
 | crucible | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | tdd-guard | plugin | ✓ | ✓ | CONDITIONAL | RUN |
@@ -945,7 +945,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | ida-headless-mcp | MCP server | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | pentest-ai | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | blitzstrike | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| strix | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| strix | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | Claude-BugHunter | skill | | ✓ | SKIP | REVIEW |
 | hol-guard | tool | ✓ | ✓ | SKIP | REVIEW |
 | OpenOSINT | MCP server | ✓ | ✓ | SKIP | REVIEW |
@@ -1219,7 +1219,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Claude-Code-Game-Studios | plugin | | ✓ | discovery-log | REVIEW |
 | claude-seo | skill | | ✓ | discovery-log | REVIEW |
 | excalidraw-diagram-skill | skill | | ✓ | SKIP | REVIEW |
-| archify | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| archify | skill | | ✓ | CONDITIONAL | RUN |
 | diagram-design | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | SeeCode | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | architecture-drawer | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1711,15 +1711,15 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 159 | 51 | 7 | 32% |
-| Implement | 493 | 150 | 4 | 30% |
+| Implement | 493 | 157 | 4 | 32% |
 | Verify | 86 | 26 | 2 | 30% |
-| Review | 222 | 55 | 3 | 25% |
+| Review | 222 | 57 | 3 | 26% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 149 | 32 | 2 | 21% |
-| Skills & Plugins | 179 | 58 | 4 | 32% |
+| Skills & Plugins | 179 | 59 | 4 | 33% |
 | Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1626** | **474** | **35** | **29%** |
+| **Total** | **1626** | **484** | **35** | **30%** |
