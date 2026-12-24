@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1614 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1626 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -103,6 +103,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gitingest | tool | | ✓ | CONDITIONAL | MEASURED |
 | repoprompt-ce | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | markitdown | tool | | ✓ | ADOPT | MEASURED |
+| docling | tool | | ✓ | CONDITIONAL | REVIEW |
 | eleven | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | decomp.wtf | tool | | ✓ | SKIP | SOURCE-ONLY |
 | rea | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -215,6 +216,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | aster | harness | | ✓ | SKIP | SOURCE-ONLY |
 | agent-harness | harness | | ✓ | SKIP | SOURCE-ONLY |
 | caveman | skill | | ✓ | ADOPT | MEASURED |
+| i-have-adhd | skill | | ✓ | CONDITIONAL | MEASURED |
 | inference-optimisation-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | tldr | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-terse | plugin | | ✓ | SKIP | SOURCE-ONLY |
@@ -226,6 +228,8 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | herdr-over9k | plugin | ✓ | ✓ | CONDITIONAL | MEASURED |
 | herdr-core | tool | | ✓ | CONDITIONAL | REVIEW |
 | herdr-app | tool | | ✓ | CONDITIONAL | RUN |
+| cmux | tool | | ✓/$ | CONDITIONAL | RUN |
+| openwork | platform | | ✓ | CONDITIONAL | RUN |
 | coordinator | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | sno-station | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claurst | harness | | ✓ | SKIP | REVIEW |
@@ -236,6 +240,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | elu | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-xcode-agent | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-router | tool | | ✓ | discovery-log | RUN |
+| free-claude-code | tool | | ✓ | CONDITIONAL | REVIEW |
 | 9routerx | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cursor-bridge | tool | | ✓ | SKIP | SOURCE-ONLY |
 | codex-bridge | plugin | | ✓ | discovery-log | SOURCE-ONLY |
@@ -467,6 +472,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | omp-best-of | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | omnigent | framework | | ✓ | discovery-log | REVIEW |
 | opencode | platform | | ✓ | CONDITIONAL | RUN |
+| crush | platform | | ✓ | SKIP | REVIEW |
 | deepseek-harness | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | grok-build | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | dsh-ios | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -682,6 +688,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | opencli | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-chrome-relay | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | browser-use | framework | | ✓ | discovery-log | MEASURED |
+| stagehand | framework | ✓ | ✓/$ | discovery-log | REVIEW |
 | tandem | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | browserr | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | groundhog | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -707,6 +714,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | otpkit | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | autologin-mcp | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | playwright | MCP server | | ✓ | ADOPT | RUN |
+| ego-lite | tool | | ✓ | discovery-log | REVIEW |
 | lightpanda | tool | | ✓ | SKIP | REVIEW |
 | web2cli | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | turbo-browser-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -887,6 +895,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Claude-AD | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | pr-review-toolkit | plugin | | ✓ | KEEP | MEASURED |
 | security-guidance | plugin | | ✓ | ADOPT | MEASURED |
+| deepsec | tool | ✓ | ✓ | CONDITIONAL | RUN |
 | shannon | tool | ✓ | ✓ | SKIP | REVIEW |
 | erl-zen | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | rails-lessons | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1024,6 +1033,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | fde-gym | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ademark | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | abtop | tool | | ✓ | CONDITIONAL | MEASURED |
+| CodexBar | tool | | ✓ | CONDITIONAL | REVIEW |
 | gepa | framework | ✓ | ✓ | CONDITIONAL | RUN |
 | tokmeter | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | hud-mode | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1045,6 +1055,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Composio | plugin | | ✓/$ | discovery-log | SOURCE-ONLY |
 | Infracost | tool | ✓ | ✓/$ | SKIP | SOURCE-ONLY |
 | langfuse | platform | | ✓ | discovery-log | RUN |
+| mlflow | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
 | otelyssey | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | owlr-ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | opentelemetry-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1200,6 +1211,7 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 | andrej-karpathy-skills | skill | | ✓ | discovery-log | REVIEW |
 | Anthropic-Cybersecurity-Skills | skill | | ✓ | SKIP | REVIEW |
 | anthropics/skills | reference | | ✓ | discovery-log | REVIEW |
+| openai/skills | reference | | ✓ | SKIP | RUN |
 | antfu/skills | skill | | ✓ | SKIP | REVIEW |
 | azure-skills | plugin | | ✓ | discovery-log | REVIEW |
 | pactflow-agent-skills | plugin | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1698,16 +1710,16 @@ All 1614 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 158 | 50 | 7 | 32% |
-| Implement | 488 | 145 | 4 | 30% |
-| Verify | 84 | 26 | 2 | 31% |
-| Review | 221 | 54 | 3 | 24% |
+| Plan | 159 | 51 | 7 | 32% |
+| Implement | 493 | 150 | 4 | 30% |
+| Verify | 86 | 26 | 2 | 30% |
+| Review | 222 | 55 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 147 | 30 | 2 | 20% |
-| Skills & Plugins | 178 | 57 | 4 | 32% |
+| Outer Loop | 149 | 32 | 2 | 21% |
+| Skills & Plugins | 179 | 58 | 4 | 32% |
 | Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1614** | **464** | **35** | **29%** |
+| **Total** | **1626** | **474** | **35** | **29%** |
