@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1595 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1603 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -21,6 +21,8 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | effortless | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | dsh-TUI | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | codegraph | tool | ✓ | ✓ | ADOPT | MEASURED |
+| xerj | MCP server | ✓ | ✓ | CONDITIONAL | REVIEW |
+| redhat-et/ripwire | tool |  | ✓ | ADOPT | MEASURED |
 | onramp | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | codedna | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-review-graph | tool | | ✓ | discovery-log | REVIEW |
@@ -37,6 +39,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | gentleman-book-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
 | git-mcp | MCP server | ✓ | ✓ | discovery-log | REVIEW |
 | GSD (Get Shit Done) | framework | | ✓ | KEEP | MEASURED |
+| elephant-goldfish-model | plugin | | ✓ | CONDITIONAL | MEASURED |
 | ouroboros | framework | ✓ | ✓ | CONDITIONAL | REVIEW |
 | system-design-skill | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | greenlight | plugin | | ✓ | discovery-log | SOURCE-ONLY |
@@ -582,6 +585,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | rtk | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | ruflo | harness | | ✓ | discovery-log | REVIEW |
 | sandcastle | framework | | ✓ | CONDITIONAL | RUN |
+| nono | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
 | superpowers | plugin | | ✓ | ADOPT | SOURCE-ONLY |
 | natural-intelligence | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | orchestkit | plugin | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -1217,6 +1221,8 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | sepia | skill | | ✓ | SKIP | SOURCE-ONLY |
 | humanizer-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | impeccable | skill | | ✓ | CONDITIONAL | MEASURED |
+| hallmark | skill | | ✓ | CONDITIONAL | MEASURED |
+| emilkowalski/skills | skill | | ✓ | CONDITIONAL | REVIEW |
 | unprompted | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | frontend-design | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | Jeffallan/claude-skills | skill | | ✓ | discovery-log | REVIEW |
@@ -1281,6 +1287,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | attention-control | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-steps | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | ui-ux-pro-max | skill | | ✓ | CONDITIONAL | MEASURED |
+| modern-web-guidance | skill | | ✓ | CONDITIONAL | MEASURED |
 | frontend-design-skill | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | open-claude-design | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | craft | skill | | ✓ | SKIP | SOURCE-ONLY |
@@ -1347,6 +1354,7 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 | obsidian-second-brain | skill | ✓ | ✓ | discovery-log | REVIEW |
 | hoist-the-elephant | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-mem | plugin | ✓ | ✓ | ADOPT | MEASURED |
+| atuinsh/atuin | tool | ✓ | ✓/$ | CONDITIONAL | REVIEW |
 | Hindsight | tool | ✓ | ✓/$ | CONDITIONAL | MEASURED |
 | agent-offload | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | jarvis | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1679,16 +1687,16 @@ All 1595 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 154 | 46 | 6 | 30% |
-| Implement | 484 | 141 | 4 | 29% |
+| Plan | 157 | 49 | 7 | 31% |
+| Implement | 485 | 142 | 4 | 29% |
 | Verify | 81 | 24 | 2 | 30% |
 | Review | 218 | 51 | 3 | 23% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 147 | 30 | 2 | 20% |
-| Skills & Plugins | 175 | 54 | 4 | 31% |
-| Memory & Context | 127 | 44 | 2 | 35% |
+| Skills & Plugins | 178 | 57 | 4 | 32% |
+| Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 88 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 71 | 18 | 4 | 25% |
-| **Total** | **1595** | **446** | **34** | **28%** |
+| **Total** | **1603** | **454** | **35** | **28%** |

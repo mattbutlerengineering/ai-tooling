@@ -37,6 +37,7 @@ true; a build must not fail because a laptop changed. Do not hand-edit the colum
 | Tool | Verdict | Stage | In STACK? | Exclusion reason (required when `no`) | Install evidence |
 |------|---------|-------|-----------|----------------------------------------|--------------------|
 | codegraph | ADOPT | Plan | yes | | n/a |
+| redhat-et/ripwire | ADOPT | Plan | no | Strong MEASURED zero-dep C++23 CLI-first alternative/complement to `codegraph` (96–99.9% byte reduction, honest `counts_floor`/`unproven` flags); left outside the 30-pick default pending a direct head-to-head swap decision against `codegraph` | n/a |
 | context7 | KEEP | Plan | yes | | n/a |
 | feature-dev | KEEP | Plan | yes | | none 2026-08-05 |
 | GSD (Get Shit Done) | KEEP | Plan | yes | | n/a |
