@@ -471,7 +471,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | oh-my-pi | platform | | ✓ | SKIP | REVIEW |
 | omp-best-of | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | omnigent | framework | | ✓ | discovery-log | REVIEW |
-| opencode | platform | | ✓ | CONDITIONAL | RUN |
+| opencode | platform | | ✓ | CONDITIONAL | MEASURED |
 | crush | platform | | ✓ | SKIP | REVIEW |
 | deepseek-harness | harness | | ✓ | CONDITIONAL | REVIEW |
 | grok-build | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
