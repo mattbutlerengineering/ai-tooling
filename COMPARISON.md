@@ -375,7 +375,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Continuous-Claude-v3 | harness | ✓ | ✓ | SKIP | REVIEW |
 | CowAgent | harness | | ✓ | SKIP | REVIEW |
 | deer-flow | harness | | ✓ | SKIP | REVIEW |
-| DeepSeek-Reasonix | platform | | ✓ | discovery-log | SOURCE-ONLY |
+| DeepSeek-Reasonix | platform | | ✓ | discovery-log | REVIEW |
 | dify | platform | | ✓ | SKIP | REVIEW |
 | activepieces | platform | | ✓ | SKIP | SOURCE-ONLY |
 | onyx | platform | | ✓ | SKIP | SOURCE-ONLY |
@@ -580,7 +580,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | beta9 | platform | ✓ | ✓/$ | SKIP | REVIEW |
 | cua | harness | ✓ | ✓/$ | discovery-log | REVIEW |
 | txtai | framework | ✓ | ✓ | SKIP | REVIEW |
-| UI-TARS-desktop | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| UI-TARS-desktop | harness | ✓ | ✓ | discovery-log | REVIEW |
 | typesafe-computer-use | tool | ✓ | ✓/$ | discovery-log | SOURCE-ONLY |
 | LongHorizon-Harness | harness | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | lcu | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1376,7 +1376,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | open-index | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | kaas | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | PageIndex | tool | ✓ | ✓/$ | discovery-log | REVIEW |
-| Acontext | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| Acontext | tool | ✓ | ✓ | discovery-log | REVIEW |
 | byterover-cli | tool | ✓ | ✓/$ | SKIP | REVIEW |
 | LightRAG | tool | ✓ | ✓ | discovery-log | REVIEW |
 | memvid | tool | ✓ | ✓ | discovery-log | REVIEW |

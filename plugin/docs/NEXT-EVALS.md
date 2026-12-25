@@ -56,11 +56,11 @@ _repoint the link to a successor, or SKIP "archived, no successor"._
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
 | autogen | Implement | 22.8 | pressure 8, gap 6.8 | `/triage-lead autogen` |
-| UI-TARS-desktop | Implement | 20.8 | pressure 7, gap 6.8 | `/triage-lead UI-TARS-desktop` |
-| DeepSeek-Reasonix | Implement | 18.8 | pressure 6, gap 6.8 | `/triage-lead DeepSeek-Reasonix` |
+| UI-TARS-desktop | Implement | 22.8 | pressure 7, gap 6.8 | `/triage-lead UI-TARS-desktop` |
+| DeepSeek-Reasonix | Implement | 20.8 | pressure 6, gap 6.8 | `/triage-lead DeepSeek-Reasonix` |
 | tabby | Implement | 14.8 | pressure 3, gap 6.8 | `/triage-lead tabby` |
 | export-md | Implement | 10.8 | pressure 2, gap 6.8 | `/triage-lead export-md` |
-| Acontext | Memory & Context | 8.5 | pressure 1, gap 6.5 | `/triage-lead Acontext` |
+| Acontext | Memory & Context | 10.5 | pressure 1, gap 6.5 | `/triage-lead Acontext` |
 
 ## P2 challenger — 331 leads
 

@@ -3,7 +3,7 @@
 **Repo:** [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)
 **Stars:** ~37,000 | **Last updated:** 2026-06-18 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-12-07  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (GUI agent stack)
 **Layer:** Tooling
 
@@ -79,6 +79,8 @@ still adjacent (Verify-stage GUI/browser automation) rather than out of scope, a
 `nanobrowser`/`agent-browser`/`chrome-devtools-mcp`/`eigent` is a STACK pick. The Safety surface
 (vision-driven control of a real mouse/keyboard/browser) is still a condition, not a disposal. Left
 at `discovery-log`.
+
+_Re-examined 2026-12-25 by the daily discovery pass (P1 successor-check): left at `discovery-log`. The repo is archived upstream, so it is not an auto-SKIP; the successor check remains open because outside repos were unreadable this pass (HTTP 403)._
 
 ## Catalog entry
 

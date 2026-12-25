@@ -3,7 +3,7 @@
 **Repo:** [memodb-io/Acontext](https://github.com/memodb-io/Acontext)
 **Stars:** ~3,500 | **Last updated:** 2026-06-16 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-09-27  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect (Memory & Context)
 **Layer:** Infrastructure
 
@@ -73,6 +73,8 @@ The comparison the eval asks for is specific and worth queueing as written: hand
 session covering three rows, which is a better use of a P0 slot than any of them alone.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-25 by the daily discovery pass (P1 successor-check): left at `discovery-log`. The repo is archived upstream, so it is not an auto-SKIP; the successor check remains open because outside repos were unreadable this pass (HTTP 403)._
 
 ## Catalog entry
 
