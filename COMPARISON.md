@@ -268,7 +268,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | sleepytoken | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | antigravity-kit | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | SakanaCode | harness | | ✓ | discovery-log | SOURCE-ONLY |
-| foreman (ilkemerol) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| foreman (ilkemerol) | tool | ✓ | ✓ | discovery-log | RUN |
 | numbrone | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai4ai | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | KLIDE | tool | | ✓ | discovery-log | SOURCE-ONLY |
