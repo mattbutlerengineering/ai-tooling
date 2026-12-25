@@ -3,6 +3,7 @@
 **Repo:** [meta/jscodeshift](https://github.com/meta/jscodeshift)
 **Stars:** 10,056 | **Last updated:** 2026-12-21 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,15 @@ gh api repos/facebook/jscodeshift --jq '{full_name,stars:.stargazers_count,licen
 ## Verdict
 
 **discovery-log — tentative read** — Established JS/TS codemod runner (`meta/jscodeshift`, 10K stars, MIT). Left at `discovery-log` pending a hands-on comparison against `ts-morph` and `ast-grep` on a representative JS/TS migration.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — `ast-grep` is not itself a STACK pick, so this is
+not a P2 challenger): an established, widely-used JS/TS codemod toolkit with no
+hands-on comparison yet against `ts-morph`/`ast-grep`; a mechanical SKIP would be
+premature.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 
