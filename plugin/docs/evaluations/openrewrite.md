@@ -1,9 +1,9 @@
 # Evaluation: OpenRewrite
 
 **Repo:** [openrewrite/rewrite](https://github.com/openrewrite/rewrite)
-**Stars:** 3,555 | **Last updated:** 2026-06-19 (pushed) | **License:** Apache-2.0 (framework; some recipes differently licensed) | **Language:** Java (recipes run via Gradle/Maven plugins or Moderne CLI)
-**Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-09-29  <!-- triaged: bulk -->
+**Stars:** 3,630 | **Last updated:** 2026-08-04 (pushed) | **License:** Apache-2.0 (framework; some recipes differently licensed) | **Language:** Java (recipes run via Gradle/Maven plugins or Moderne CLI)
+**Last verified:** 2026-12-25
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Code Review & Quality / Dev Workflow — deterministic refactoring
 **Layer:** Tooling/Infrastructure (auto-refactoring engine + recipe catalog; agent tool calls via Moderne MCP)
 
@@ -15,48 +15,83 @@ OpenRewrite (by Moderne) is **an open-source automated refactoring ecosystem for
 
 ## How we tested it
 
-**Evidence:** REVIEW
+**Evidence:** MEASURED
 
-**Source-grounded inspection — not installed, not run.** No recipe executed, no LST built.
+**Hands-on, measured.** Installed it via Maven and ran `rewrite-maven-plugin:run` (`rewrite-maven-plugin`, recipes from `rewrite-testing-frameworks` and `rewrite-static-analysis`) on a purpose-built Java 17 fixture, and compared it against a plain `sed` arm on the same fixture, both scored by the same oracle (`mvn test`).
 
 ```bash
-gh api repos/openrewrite/rewrite --jq '{stars,license:.license.spdx_id,pushed:.pushed_at}'   # 3555, Apache-2.0, pushed 2026-06-19
-gh api repos/openrewrite/rewrite/readme --jq '.content' | base64 -d | sed -n '172,226p'        # recipes, LST, languages, Moderne agent tools/MCP
+# fixture: 5 JUnit 4 test classes (2 tests each, @Before + static Assert.*) + 1 main class with
+#   `x.equals("x") == true` and `new ArrayList<String>()`  -> baseline `mvn test`: 10 tests, 0 failures
+mvn -B org.openrewrite.maven:rewrite-maven-plugin:run \
+  -Drewrite.recipeArtifactCoordinates=org.openrewrite.recipe:rewrite-testing-frameworks:RELEASE,org.openrewrite.recipe:rewrite-static-analysis:RELEASE \
+  -Drewrite.activeRecipes=org.openrewrite.java.testing.junit5.JUnit4to5Migration,org.openrewrite.staticanalysis.SimplifyBooleanExpression,org.openrewrite.staticanalysis.UseDiamondOperator
+#   BUILD SUCCESS, 23.1s wall (cold recipe-jar fetch included); 7 files changed, +78/-61 lines
+mvn -B test   # -> Tests run: 10, Failures: 0, Errors: 0 (now on junit-jupiter 5.14.5)
 ```
+
+Result of the treatment arm: all 5 test classes moved to `org.junit.jupiter.api.{Test,BeforeEach}` and `Assertions.assertEquals` (the wildcard `Assert.*` import became a single named import), the `junit:junit:4.13.2` dependency was replaced by `junit-jupiter:5.14.5` in `pom.xml`, `== true` was removed, and `new ArrayList<String>()` became `new ArrayList<>()`. A second run from the same starting tree produced byte-identical output (`diff -r` clean on `src/` and `pom.xml`).
+
+## Test design
+
+- **Task/corpus:** the 7-file Java fixture above, built under `/tmp` for this run: JUnit 4 to 5 migration plus two style fixes. Disclosed in full by the command block; it is deliberately small.
+- **Baseline:** a `sed` arm, no tool: four substitutions on imports and annotations plus a one-line `pom.xml` dependency swap.
+- **Harness(es) tested:** standalone Maven plugin CLI. No agent harness was involved in either arm, and the Moderne MCP server was not run.
+- **Metric:** `mvn test` pass count (oracle), files changed, lines changed, wall-clock, run-to-run determinism.
+- **Reproduce:** the command block above, run from a clean copy of the fixture with Java 17 and Maven; the `sed` arm is `sed -i 's/org.junit.Test/org.junit.jupiter.api.Test/;s/org.junit.Before;/org.junit.jupiter.api.BeforeEach;/;s/@Before /@BeforeEach /;s/org.junit.Assert/org.junit.jupiter.api.Assertions/'` on the tests plus the dependency swap.
+
+| Arm | Tests passing | Lines changed | Static-analysis fixes applied | Deterministic |
+|-----|---------------|---------------|-------------------------------|---------------|
+| Baseline (before) | 10/10 (JUnit 4) | 0 | 0 | n/a |
+| `sed` | 10/10 (JUnit 5) | +73/-73 | 0 | yes |
+| OpenRewrite | 10/10 (JUnit 5) | +78/-61 | 2 of 2 | yes (2 runs identical) |
 
 ## What worked
 
-- **Deterministic where LLMs are not.** For mechanical, large-scale transformations (framework migrations, security fixes, style), a **type-aware recipe** is correct and repeatable — exactly the work you don't want a stochastic LLM guessing at. It's the deterministic complement to agentic refactoring.
-- **The LST is genuinely useful to agents.** A type-aware, lossless model gives agents pre-computed structural context and recipes as **deterministic tool calls** — fewer tokens, fewer hallucinated edits than file-by-file reading. This is the agent-relevant hook.
-- **Mature, battle-tested.** Years-old ecosystem, huge recipe catalog, Apache-2.0 core, used widely for enterprise migrations.
-- **Multi-language.** Java/Kotlin/Groovy plus JS/TS, Python, C# parsers.
+- **The migration passed the oracle with no hand edits.** 10/10 tests green on JUnit 5 after one command, the dependency swap included.
+- **Deterministic.** Two runs from the same tree gave identical files.
+- **Composable recipes.** The three recipes were chosen on the command line from two separate recipe artifacts; the two style recipes fired on exactly the two planted defects.
+- **Reviewable output.** The plugin lists which recipe changed which file, so a reviewer can see why each edit happened.
 
 ## What didn't work or surprised us
 
-- **JVM-centric, heavyweight.** The engine is Java; deepest support is Java/JVM. Non-JVM languages have parsers, but **running recipes against the additional languages requires a Moderne license** — the open core is real but the breadth pulls toward the commercial platform.
-- **The agent value lives mostly in Moderne.** LST serialization, Trigrep/Prethink, and the MCP server are Moderne platform features; the OSS repo alone is the engine + recipes, not the turnkey agent tooling.
-- **Recipes, not reasoning.** It executes predefined transformations; novel/bespoke refactors need authoring a recipe (a real skill) — it's not a general "fix my code" agent.
-- **Licensing nuance.** Framework Apache-2.0, but recipe and multi-language-execution licensing varies — read the licensing page before assuming "all free."
+- **The `sed` baseline matched it on the migration itself.** On this fixture the core JUnit 4 to 5 change was reproducible with four substitutions, so the measured advantage is the style recipes, import tidying and the dependency edit, not the migration. A fixture with `@RunWith`, `@Rule`, `ExpectedException` or Mockito runners would separate the two arms; this one does not.
+- **Fixture is small and Java-only** (7 files, 1 build). Nothing here speaks to large repos, multi-module builds, Gradle, or the JS/TS, Python and C# parsers.
+- **Needs a JVM and a build.** The cold run included downloading the recipe jars through Maven.
+- **Moderne parts were out of reach.** The LST serialization, Trigrep, Prethink and the MCP agent tools are platform features and were not run.
+- **The agent angle is unmeasured.** No model credentials were available, so recipes-as-tool-calls versus an LLM refactor was not compared.
+- **Version note:** the migration picked `junit-jupiter` 5.14.5 itself; the recipe, not the author, chose the version.
+
+## Agent / harness compatibility
+
+| Agent / harness | Support | Integration / lock-in | Tested here? |
+|-----------------|---------|-----------------------|--------------|
+| Claude Code (`claude`) | agnostic | Build-plugin CLI an agent can shell out to; Moderne MCP server for tool calls | no |
+| Codex (`codex`) | agnostic | Same CLI; MCP | no |
+| Antigravity (`agy`) | agnostic | Same CLI; MCP | no |
+| OpenCode (`opencode`) | agnostic | Same CLI; MCP | no |
+| OMP (`omp`) | agnostic | Same CLI; MCP | no |
+| Other agents | agnostic | Standalone Maven/Gradle plugin | yes (standalone CLI) |
 
 ## Quality signals affected
 
 | Signal | Impact | Evidence |
 |--------|--------|----------|
-| Correctness | + | Type-aware, deterministic recipes transform code reliably where LLM refactors drift; LST gives agents accurate context. |
-| Speed | + | Migrations/fixes drop from hours/days to minutes; serialized LSTs cut agent exploration. |
-| Maintainability | + | Repeatable, reviewable recipes eliminate tech debt consistently across a codebase. |
-| Safety | + | Deterministic transforms + security-fix recipes avoid the risk of ad-hoc LLM edits. |
-| Cost Efficiency | + / neutral | Open core saves token spend (recipes as tool calls vs. LLM reasoning); cross-language/multi-repo runs need a Moderne license. |
+| Correctness | + | 10/10 tests green after migration; both planted style defects fixed; no regressions on the fixture. |
+| Speed | + | 23.1s wall for a 7-file migration including cold recipe fetch; the `sed` arm is faster to run but covered less. |
+| Maintainability | + | Same output on a re-run; edits are attributed to named recipes. |
+| Safety | neutral | Edits are local, in a clean git tree, and reviewable as a diff; not tested against hostile recipe jars. |
+| Cost Efficiency | neutral | Open core, no tokens spent; a JVM toolchain is required, and the agent features sit behind Moderne. |
+| Verifiability | + | The diff plus the unchanged test suite is a mechanical check; the plugin also names which recipe made each change. |
 
 ## Verdict
 
-**discovery-log — tentative read** — OpenRewrite is the mature, Apache-2.0 standard for **deterministic, type-aware automated refactoring**, and it's increasingly agent-relevant: its Lossless Semantic Tree gives coding agents pre-computed structural context and exposes recipes as **deterministic tool calls** (via Moderne's MCP), which is more accurate and token-frugal than file-by-file LLM refactoring. Adopt it for **mechanical, large-scale transformations** — framework migrations, security fixes, style — especially in Java/JVM stacks, and pair it with agents so the agent *invokes* recipes rather than hand-rolling stochastic edits. It's CONDITIONAL because it's JVM-centric, the richest agent + multi-language/multi-repo capabilities live in the commercial Moderne platform, and bespoke refactors require authoring recipes.
+**discovery-log — tentative read** — Measured on a 7-file Java fixture: the recipes migrated JUnit 4 to 5 with 10/10 tests passing, applied both planted style fixes, and were byte-deterministic across two runs, in 23.1s. A four-line `sed` arm also passed 10/10 on the migration itself, so this fixture shows the tool works but does not show it beats a cheap baseline. A real read needs a messier migration corpus, a non-Java language, and the Moderne agent tools.
 
 Compared to neighbors: **code-review** finds issues to fix; **sem** gives entity-level diffs; **serena** does LSP symbol-level edits. OpenRewrite's distinguishing pitch is **deterministic, type-aware, recipe-driven code transformation that agents can call as a tool.**
 
 ## Triage note
 
-Left at `discovery-log`, not SKIPped. The banding is a category error: `code-review` (STACK) finds
+Left at `discovery-log`, not SKIPped (2026-12-25: a hands-on run followed; see "How we tested it"). The banding is a category error: `code-review` (STACK) finds
 issues and `serena` (STACK) navigates code semantically, while OpenRewrite *executes* type-aware
 transformations against a Lossless Semantic Tree. Nothing in STACK does deterministic refactoring,
 so there is no incumbent for it to be redundant with.

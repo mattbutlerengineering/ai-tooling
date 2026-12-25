@@ -28,7 +28,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (445 stale)
+## 3. Stale / undated evals (444 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -351,11 +351,9 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | open-multi-agent | framework | 2026-06-22 | 120 |
 | open-slide | tool | 2026-06-22 | 180 |
 | opencode-swarm | plugin | 2026-06-22 | 180 |
-| opencode | platform | 2026-08-23 | 120 |
 | opendocswork-mcp | MCP server | 2026-06-22 | 120 |
 | openinference | framework | 2026-08-04 | 120 |
 | openreview | tool | 2026-06-22 | 180 |
-| openrewrite | framework | 2026-06-22 | 120 |
 | openskills | tool | 2026-06-22 | 180 |
 | opensquilla | platform | 2026-06-22 | 120 |
 | opensrc | tool | 2026-06-22 | 180 |
@@ -458,6 +456,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | textgrad | framework | 2026-06-22 | 120 |
 | thinking-claude | framework | 2026-08-04 | 120 |
 | token-optimizer-mcp | MCP server | 2026-07-08 | 120 |
+| token-savings-protocol | None | 2026-06-26 | 180 |
 | tolaria | tool | 2026-06-22 | 180 |
 | trailofbits-skills | plugin | 2026-06-22 | 180 |
 | trigger-dev | platform | 2026-06-22 | 120 |

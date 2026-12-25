@@ -878,7 +878,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | prove-it | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | godkiller-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | AgentSeed | skill | | ✓ | SKIP | SOURCE-ONLY |
-| openrewrite | framework | ✓ | ✓/$ | discovery-log | REVIEW |
+| openrewrite | framework | ✓ | ✓/$ | discovery-log | MEASURED |
 | cargo-modernize | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | rust-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | fast-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
