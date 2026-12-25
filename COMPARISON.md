@@ -255,6 +255,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | paperclip | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
 | shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
 | modulator | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| mission-control | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | Oria | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | OpenSwarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codant | harness | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1259,6 +1260,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Jeffallan/claude-skills | skill | | ✓ | discovery-log | REVIEW |
 | marketingskills | skill | | ✓ | discovery-log | REVIEW |
 | mattpocock/skills | skill | | ✓ | ADOPT | MEASURED |
+| dzhng/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | solo-to-team-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | headcount | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | maintainer-skills-lab | plugin | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1727,7 +1729,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 149 | 32 | 2 | 21% |
-| Skills & Plugins | 179 | 59 | 4 | 33% |
+| Skills & Plugins | 180 | 59 | 4 | 33% |
 | Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
