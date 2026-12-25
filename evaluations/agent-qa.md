@@ -3,6 +3,7 @@
 **Repo:** [vostride/agent-qa](https://github.com/vostride/agent-qa)
 **Stars:** 848 | **Last updated:** 2026-12-23 (pushed) | **License:** ⚠️ FSL-1.1-ALv2 (source-available; converts to Apache-2.0 after 2 years per release)
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-24  <!-- triaged: bulk -->
 **Dev loop stage:** Verify
 **Layer:** Tooling
 
