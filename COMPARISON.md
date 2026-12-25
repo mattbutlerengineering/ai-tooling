@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1636 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1638 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -1723,7 +1723,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 498 | 157 | 4 | 32% |
+| Implement | 499 | 157 | 4 | 31% |
 | Verify | 87 | 26 | 2 | 30% |
 | Review | 224 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
@@ -1734,4 +1734,4 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1636** | **484** | **35** | **30%** |
+| **Total** | **1638** | **484** | **35** | **30%** |
