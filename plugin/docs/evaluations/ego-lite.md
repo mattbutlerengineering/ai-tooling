@@ -3,6 +3,7 @@
 **Repo:** [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite)
 **Stars:** 29,552 | **Last updated:** 2026-12-24 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-24  <!-- triaged: bulk -->
 **Dev loop stage:** Verify
 **Layer:** Tooling
 **Agents / harnesses:** agnostic (portable `SKILL.md` + 10 host plugin packages incl. `claude`, `codex`, `cursor`, `opencode`, `pi`, GitHub Copilot, Grok Build, WorkBuddy, QwenWork, DeepSeek Harness; requires closed-source `ego lite` browser app on macOS/Windows)

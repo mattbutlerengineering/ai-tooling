@@ -3,6 +3,7 @@
 **Repo:** [remorses/playwriter](https://github.com/remorses/playwriter)
 **Stars:** 4,212 | **Last updated:** 2026-12-23 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-24  <!-- triaged: bulk -->
 **Dev loop stage:** Verify
 **Layer:** Tooling
 **Agents / harnesses:** agnostic (CLI + MCP server + portable `SKILL.md` for `claude`, `codex`, `agy`, `opencode`, `omp`, and other agents)

@@ -3,6 +3,7 @@
 **Repo:** [browserbase/stagehand](https://github.com/browserbase/stagehand)
 **Stars:** 26,409 | **Last updated:** 2026-12-23 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-24  <!-- triaged: bulk -->
 **Dev loop stage:** Verify
 **Layer:** Tooling
 **Agents / harnesses:** agnostic

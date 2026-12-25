@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1626 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1633 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -27,6 +27,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | codedna | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-review-graph | tool | | ✓ | discovery-log | REVIEW |
 | context7 | MCP server | ✓ | ✓ | KEEP | RUN |
+| herdr-architect | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | Apple Docs 2.0 MCP | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | feature-dev | plugin | | ✓ | KEEP | MEASURED |
 | turbo | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -252,6 +253,8 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
 | paperclip | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
 | shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
+| modulator | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| Oria | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | OpenSwarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codant | harness | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-manager | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -739,6 +742,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | design-system-audit | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | turtleneck | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | vibe-breakpoint | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| vibe-audit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | gridlines | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | arguseye | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | diagnosing-bugs | skill | | ✓ | SKIP | REVIEW |
@@ -802,6 +806,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | go-anything | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | gospect-mcp | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | code-review | plugin | ✓ | ✓ | KEEP | MEASURED |
+| cnp-review | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | crosscheck | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-gauntlet | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | prod-readiness | plugin | | ✓ | SKIP | SOURCE-ONLY |
@@ -901,6 +906,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | rails-lessons | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | shadcn/improve | tool | | ✓ | discovery-log | REVIEW |
 | SkillSpector | tool | | ✓ | CONDITIONAL | MEASURED |
+| agentaudit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vetted | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai-skill-scanner | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | skill-scanner | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1584,6 +1590,7 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 | junctio | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | skgate | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | runelay | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| PCP (Pirate Context Protocol) | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 
 ## Research & Discovery
 
@@ -1710,16 +1717,16 @@ All 1626 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
-| Plan | 159 | 51 | 7 | 32% |
-| Implement | 493 | 157 | 4 | 32% |
-| Verify | 86 | 26 | 2 | 30% |
-| Review | 222 | 57 | 3 | 26% |
+| Plan | 160 | 51 | 7 | 32% |
+| Implement | 495 | 157 | 4 | 32% |
+| Verify | 87 | 26 | 2 | 30% |
+| Review | 224 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 149 | 32 | 2 | 21% |
 | Skills & Plugins | 179 | 59 | 4 | 33% |
 | Memory & Context | 128 | 45 | 2 | 35% |
-| MCP Servers | 88 | 21 | 2 | 24% |
+| MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1626** | **484** | **35** | **30%** |
+| **Total** | **1633** | **484** | **35** | **30%** |

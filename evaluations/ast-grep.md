@@ -3,6 +3,7 @@
 **Repo:** [ast-grep/ast-grep](https://github.com/ast-grep/ast-grep)
 **Stars:** 17,180 | **Last updated:** 2026-12-23 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-24  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
