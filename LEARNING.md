@@ -20,7 +20,45 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-18 (two new entries this pass — see below). `arxiv.org` and `github.com`
+**Last verified:** 2026-12-25 (no new entries this pass). `arxiv.org`, `github.com`, and `youtube.com`
+were all reachable this pass; `yt-dlp` (v2026.12.12) ran real `ytsearch6`/`ytsearch8` flat-playlist
+queries across all eleven of this sweep's scoped topics (software factories dark/lit, agentic SDLC,
+AWS AI-DLC, ADLC, AI developer workflows, agentic engineering, spec-driven development, context
+engineering, harness engineering, verification bandwidth/back pressure/comprehension debt, levels of
+autonomy) and returned real, titled results; per-video caption/metadata fetches on three candidates
+hit YouTube's bot-detection wall ("Sign in to confirm you're not a bot"), continuing the run every
+pass has hit since 2026-10-07, so those three were checked via `WebSearch` corroboration instead.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved to `2456b0d` (2026-12-25, same-day), the newest tag is still a preview
+build (`v2.12.1-preview.20261224.1`, no stable release past `v2.11.3` already noted 2026-11-04), and
+`docs/guide/04-phases-and-stages.md` still opens on the identical sentence
+[`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps, *"The AI-DLC lifecycle is organized
+into 5 phases containing 33 stages,"* so nothing was added to that file this pass.
+
+Several leads were checked and declined, all re-treatments or outside the sweep's window. Three "AI
+Engineer" conference talks resurfaced on this pass's software-factory and agentic-engineering
+searches — Tereza Tížková's "What It Actually Takes to Build a Software Factory" and Ryan Cooke's
+"No, That's Not a Software Factory" (both AI Engineer World's Fair 2026, recorded ~2026-07, posted to
+YouTube 2026-09-27) and Brendan O'Leary's "Agentic Engineering: Working With AI, Not Just Using It"
+(AI Engineer Europe 2026, ~2026-04) — all months outside the roughly-last-week window and, per
+secondary write-ups (the talks themselves hit the caption wall), restating the outcome-over-sandbox-
+demo and research-plan-implement framing this page's existing Horthy/Schmid/Nisi AI Engineer entries
+already cover. A Geoffrey Huntley podcast appearance ("Dark Factories, Cargo Cult AI, and Drunk
+Agents," Aviator, 2026-06-18) makes the same "autonomous verification of software is the hard
+problem" argument this page's Osmani/Horthy dark-factory material already carries, six months outside
+the window. Christoph Treude's "Software Engineering After Human Comprehension? Review the Checks
+Instead of Code" (arXiv:2612.01434, 2026-12-01, fetched directly) proposes "review by exception" —
+accepting agent-written code against independently established verification criteria rather than
+manual review of every change, grounded in Bainbridge's 1983 automation-irony framing — directly on
+this page's verification-bandwidth/comprehension-debt interest, but it is a position paper proposing
+no system and reporting no measurement of its own, the same no-completed-evaluation bar that declined
+Hedwig, Willison's "Agentic Engineering Patterns," and the Berkeley RDI framing elsewhere on this
+page. Two "software factory" posts surfaced on the dark/lit search (Pulley's "Touring Pulley's
+Software Factory" on LessWrong, and Will Larson's "The software factory pattern lets agents run
+projects, not just tasks," ~2026-09-20) restate the Osmani light/dark framing already on this page
+with no new measured claim. No entry earned a place this pass.
+
+The page was previously verified 2026-12-18 (two new entries that pass — see below). `arxiv.org` and `github.com`
 were reachable via direct fetch this pass; `yt-dlp` ran real `ytsearch6`/`ytsearch8` flat-playlist
 queries across this sweep's scoped topics (software factories dark/lit, agentic SDLC, AWS AI-DLC,
 context/harness engineering, spec-driven development, levels of autonomy/verification bandwidth,
