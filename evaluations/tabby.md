@@ -3,7 +3,7 @@
 **Repo:** [TabbyML/tabby](https://github.com/TabbyML/tabby)
 **Stars:** ~33,600 | **Last updated:** 2026-03-02 | **License:** open-source / on-prem (repo SPDX returns NOASSERTION)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -71,6 +71,8 @@ concealed a permissive Apache-2.0 (`terraform-skill`) and a blocking CC BY-NC (`
 Reading the actual LICENSE text is the resolution, and it is a task rather than a verdict.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-25 by the daily discovery pass: left at `discovery-log`. The repo is archived upstream; the successor check remains open (outside repos were unreadable this pass, HTTP 403)._
 
 ## Catalog entry
 

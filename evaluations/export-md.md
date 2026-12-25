@@ -4,7 +4,7 @@
 **Stars:** 24  <!-- repo-metadata.json, fetched 2026-08-04 -->
 **License:** MIT
 **Last verified:** 2026-08-18
-**Last triaged:** 2026-08-18  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
