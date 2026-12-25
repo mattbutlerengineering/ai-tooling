@@ -3,6 +3,7 @@
 **Repo:** [codemod/codemod](https://github.com/codemod/codemod)
 **Stars:** 1,150 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,15 @@ gh api repos/codemod-com/codemod --jq '{full_name,stars:.stargazers_count,licens
 ## Verdict
 
 **discovery-log — tentative read** — Active Apache-2.0 polyglot codemod runner/scaffolder (`codemod/codemod`, 1,150 stars) with first-class `ast-grep` support. Left at `discovery-log` pending a hands-on evaluation on a real multi-step migration.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — `ast-grep` is not itself a STACK pick, so this is
+not a P2 challenger): a significant standalone multi-step codemod runner with no
+hands-on comparison yet against `ast-grep`/`openrewrite`/`jscodeshift`; a mechanical
+SKIP would be premature.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 

@@ -3,6 +3,7 @@
 **Repo:** [comby-tools/comby](https://github.com/comby-tools/comby)
 **Stars:** 2,701 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,14 @@ gh api repos/comby-tools/comby --jq '{full_name,stars:.stargazers_count,license:
 ## Verdict
 
 **discovery-log — tentative read** — Lightweight polyglot structural search-and-replace CLI (`comby-tools/comby`, 2.7K stars, Apache-2.0). Left at `discovery-log` pending a hands-on comparison against `ast-grep` on non-standard or mixed-language files.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — `ast-grep` is not itself a STACK pick, so this is
+not a P2 challenger): a differentiated niche (languages with no tree-sitter grammar)
+with no hands-on comparison yet; a mechanical SKIP would be premature.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 

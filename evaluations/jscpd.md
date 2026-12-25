@@ -3,6 +3,7 @@
 **Repo:** [kucherenko/jscpd](https://github.com/kucherenko/jscpd)
 **Stars:** 6,739 | **Last updated:** 2026-12-23 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 **Agents / harnesses:** agnostic (standalone Rust CLI, stdio MCP server, LSP server, GitHub Action, pre-commit hook, and portable `SKILL.md` pack)
@@ -122,6 +123,16 @@ Ships 5 portable `SKILL.md` workflows under `skills/`: `jscpd`, `dry-refactoring
 One of the strongest Review/Verify-gate candidates audited this cycle: mature MIT project, zero telemetry, exemplary Rust supply-chain and config-exfiltration security hygiene, 224-language coverage, harness-agnostic CLI/MCP/LSP/CI surfaces, and **baseline-ratchet gating** (`--baseline-from-ref origin/main --fail-on-new-clones 0`) that avoids the "threshold: 0 fails on legacy code" trap. It complements rather than overlaps `skylos` (security/XSS/CVEs) and `/code-review` (semantic logic/intent), specifically targeting the copy-paste duplication AI coding agents routinely introduce.
 
 **Path to real verdict (`ADOPT`/`CONDITIONAL` candidate):** not promoted yet solely because we could not execute the binary offline (no `cargo`/`rustc` or prebuilt binary here). Once installed in an environment with registry access or Rust 1.98+, run a quick `MEASURED` pass on a real multi-language repo: (1) verify wall-clock speed and Type-1/Type-2 false-positive rate against `--baseline-from-ref`, (2) measure `--reporters ai` vs `console` token counts, and (3) spot-check `--dead-code` on framework callbacks (as done for `skylos`) to confirm whether it belongs in blocking CI or advisory mode.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — no STACK pick cited in overlaps, so this is not
+a P2 challenger): one of the strongest-reviewed leads in the backlog already, but its
+own verdict says a hands-on `MEASURED` run (needs Rust/registry access this sandbox
+lacks) is the one thing standing between it and a real verdict — exactly the case
+where leaving it for a human/eval-runner pass beats a mechanical disposition.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 

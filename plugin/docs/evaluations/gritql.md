@@ -3,6 +3,7 @@
 **Repo:** [biomejs/gritql](https://github.com/biomejs/gritql)
 **Stars:** 4,639 | **Last updated:** 2026-12-17 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,14 @@ gh api repos/getgrit/gritql --jq '{full_name,stars:.stargazers_count,license:(.l
 ## Verdict
 
 **discovery-log — tentative read** — Active MIT declarative structural query/rewrite language (`biomejs/gritql`, 4.6K stars). Left at `discovery-log` pending a hands-on comparison against `ast-grep` for agent-authored lint rules and codemods.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — `ast-grep` is not itself a STACK pick, so this is
+not a P2 challenger): a Biome-stewarded declarative pattern language with no hands-on
+comparison yet against `ast-grep`; a mechanical SKIP would be premature.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 

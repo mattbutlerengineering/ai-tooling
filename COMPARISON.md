@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1636 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1638 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -255,6 +255,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | paperclip | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
 | shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
 | modulator | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| mission-control | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | Oria | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | OpenSwarm | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | codant | harness | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1259,6 +1260,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Jeffallan/claude-skills | skill | | ✓ | discovery-log | REVIEW |
 | marketingskills | skill | | ✓ | discovery-log | REVIEW |
 | mattpocock/skills | skill | | ✓ | ADOPT | MEASURED |
+| dzhng/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | solo-to-team-skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | headcount | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | maintainer-skills-lab | plugin | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1721,15 +1723,15 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 498 | 157 | 4 | 32% |
+| Implement | 499 | 157 | 4 | 31% |
 | Verify | 87 | 26 | 2 | 30% |
 | Review | 224 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 149 | 32 | 2 | 21% |
-| Skills & Plugins | 179 | 59 | 4 | 33% |
+| Skills & Plugins | 180 | 59 | 4 | 33% |
 | Memory & Context | 128 | 45 | 2 | 35% |
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1636** | **484** | **35** | **30%** |
+| **Total** | **1638** | **484** | **35** | **30%** |

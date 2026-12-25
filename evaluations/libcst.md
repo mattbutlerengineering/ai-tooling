@@ -3,6 +3,7 @@
 **Repo:** [Instagram/LibCST](https://github.com/Instagram/LibCST)
 **Stars:** 1,979 | **Last updated:** 2026-12-18 (pushed) | **License:** MIT / PSF dual-license (GitHub SPDX returns `NOASSERTION`)
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -49,6 +50,15 @@ gh api repos/Instagram/LibCST/license --jq '.content' | base64 -d | head -n 6
 ## Verdict
 
 **discovery-log — tentative read** — Established lossless Python CST/codemod framework (`Instagram/LibCST`, 2.0K stars, MIT/PSF). Left at `discovery-log` pending a hands-on evaluation on a real Python refactoring task against `ast-grep` and stdlib `ast`.
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog — `ast-grep` is not itself a STACK pick, so this is
+not a P2 challenger): an established, widely-used Python CST framework with no
+hands-on comparison yet against `ast-grep`/stdlib `ast`; a mechanical SKIP would be
+premature.
+
+_Triaged 2026-12-25 by the daily discovery routine._
 
 ## Catalog entry
 
