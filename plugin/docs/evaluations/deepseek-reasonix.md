@@ -3,7 +3,7 @@
 **Repo:** [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix)
 **Stars:** 23,214 | **Last updated:** 2026-06-19 (pushed; created 2026-04-21) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-25  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (inner loop) — a terminal coding agent you point at a repo (`reasonix run "implement the TODOs in main.go"`), with the same agentic surface as Claude Code / opencode: tools, plugins (MCP), slash commands, `@` references, permissions/sandbox, checkpoints. Touches Plan and Verify only insofar as the agent plans-then-edits-then-tests inside one session.
 **Layer:** Infrastructure (a single static Go binary harness that drives an LLM over your codebase) + Tooling (config-driven provider/tool/plugin registry)
 
@@ -77,6 +77,8 @@ better-engineered of the pair (static Go binary, signed releases, ★30.7K vs �
 dispose the other — see its note — but recorded so the comparison is not re-derived.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-25 by the daily discovery pass (P1 successor-check): left at `discovery-log`. The repo is archived upstream, so it is not an auto-SKIP; the successor check remains open because outside repos were unreadable this pass (HTTP 403)._
 
 ## Catalog entry
 

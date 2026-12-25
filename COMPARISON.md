@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1633 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1636 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -241,6 +241,7 @@ All 1633 tools from CATALOG.md with dev loop stage, automation capability, prici
 | elu | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-xcode-agent | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | claude-code-router | tool | | ✓ | discovery-log | RUN |
+| gemini-web-bridge | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | free-claude-code | tool | | ✓ | CONDITIONAL | REVIEW |
 | 9routerx | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
 | cursor-bridge | tool | | ✓ | SKIP | SOURCE-ONLY |
@@ -306,6 +307,7 @@ All 1633 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Parallax | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | poo | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | xq | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| iosmux | MCP server | | ✓ | discovery-log | SOURCE-ONLY |
 | fullstop | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | walle | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | overseer | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
@@ -619,6 +621,7 @@ All 1633 tools from CATALOG.md with dev loop stage, automation capability, prici
 | codex-plugin-cc | plugin | | ✓ | discovery-log | REVIEW |
 | agy-staff | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | agy-fast | plugin | | ✓ | discovery-log | SOURCE-ONLY |
+| agy-fast-rs | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | antiglaude | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agents-council | plugin | | ✓ | SKIP | SOURCE-ONLY |
 | agencil | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1718,7 +1721,7 @@ All 1633 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 495 | 157 | 4 | 32% |
+| Implement | 498 | 157 | 4 | 32% |
 | Verify | 87 | 26 | 2 | 30% |
 | Review | 224 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
@@ -1729,4 +1732,4 @@ All 1633 tools from CATALOG.md with dev loop stage, automation capability, prici
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1633** | **484** | **35** | **30%** |
+| **Total** | **1636** | **484** | **35** | **30%** |
