@@ -3,6 +3,7 @@
 **Repo:** [biomejs/gritql](https://github.com/biomejs/gritql)
 **Stars:** 4,639 | **Last updated:** 2026-12-17 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -43,6 +44,10 @@ gh api repos/getgrit/gritql --jq '{full_name,stars:.stargazers_count,license:(.l
 | Safety | neutral | MIT licensed; dry-run/check modes help validate rewrites before applying. |
 | Cost Efficiency | + (claimed) | Deterministic pattern execution avoids per-file LLM token spend. |
 | Verifiability | + (claimed) | Self-contained declarative rules produce reproducible findings and diffs. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): declarative query language for code rewrites; distinct mechanism from ast-grep. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 

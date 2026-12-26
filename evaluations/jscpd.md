@@ -3,6 +3,7 @@
 **Repo:** [kucherenko/jscpd](https://github.com/kucherenko/jscpd)
 **Stars:** 6,739 | **Last updated:** 2026-12-23 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 **Agents / harnesses:** agnostic (standalone Rust CLI, stdio MCP server, LSP server, GitHub Action, pre-commit hook, and portable `SKILL.md` pack)
@@ -114,6 +115,10 @@ Ships 5 portable `SKILL.md` workflows under `skills/`: `jscpd`, `dry-refactoring
 | Safety | + | Zero telemetry, offline-by-default core, stdio-only MCP/LSP, SHA-256-pinned model downloads, strict config-file URL/API-key exfiltration guards, and `cargo-deny` permissive allowlist. |
 | Cost Efficiency | + | Free MIT binary; deterministic check avoids spending LLM review tokens on copy-paste detection, and `--reporters ai` is designed to shrink prompt payloads (upstream claims ~79%). |
 | Verifiability | + | Exact file/line/token spans, SARIF output, reproducible `--baseline-from-ref` exit codes, and `check_duplication` MCP responses are directly machine-checkable. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): copy-paste detector with an unusually thorough REVIEW eval; one hands-on run from a real verdict, flagged for the P0/eval-runner lane. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 

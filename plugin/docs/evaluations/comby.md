@@ -3,6 +3,7 @@
 **Repo:** [comby-tools/comby](https://github.com/comby-tools/comby)
 **Stars:** 2,701 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -43,6 +44,10 @@ gh api repos/comby-tools/comby --jq '{full_name,stars:.stargazers_count,license:
 | Safety | neutral | Apache-2.0 licensed; dry-run diff review recommended for bulk edits. |
 | Cost Efficiency | + (claimed) | Deterministic CLI rewrites avoid repetitive LLM editing loops. |
 | Verifiability | + (claimed) | Explicit match/rewrite rules produce reproducible diffs. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): structural search/rewrite across languages; differentiated from the `ast-grep` family by its language-agnostic matcher. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 

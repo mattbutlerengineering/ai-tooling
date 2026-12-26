@@ -3,6 +3,7 @@
 **Repo:** [Instagram/LibCST](https://github.com/Instagram/LibCST)
 **Stars:** 1,979 | **Last updated:** 2026-12-18 (pushed) | **License:** MIT / PSF dual-license (GitHub SPDX returns `NOASSERTION`)
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -45,6 +46,10 @@ gh api repos/Instagram/LibCST/license --jq '.content' | base64 -d | head -n 6
 | Safety | neutral | MIT / PSF permissive dual-license (verified from LICENSE text). |
 | Cost Efficiency | + (claimed) | Deterministic Python transforms replace repetitive LLM editing passes. |
 | Verifiability | + (claimed) | Deterministic CST visitors produce reproducible diffs. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): Python concrete-syntax-tree codemod library; distinct niche from the JS tools. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 
