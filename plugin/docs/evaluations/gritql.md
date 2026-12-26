@@ -3,6 +3,7 @@
 **Repo:** [biomejs/gritql](https://github.com/biomejs/gritql)
 **Stars:** 4,639 | **Last updated:** 2026-12-17 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,12 @@ gh api repos/getgrit/gritql --jq '{full_name,stars:.stargazers_count,license:(.l
 ## Verdict
 
 **discovery-log — tentative read** — Active MIT declarative structural query/rewrite language (`biomejs/gritql`, 4.6K stars). Left at `discovery-log` pending a hands-on comparison against `ast-grep` for agent-authored lint rules and codemods.
+
+## Triage note
+
+Left at `discovery-log`. No STACK pick is cited in this row's overlaps (`ast-grep`, `comby`, `codemod`, `openrewrite` are none of them STACK incumbents), so this is not a P2 redundancy call. `gritql`'s declarative query-and-rewrite language, now under Biome stewardship, is a different authoring model than the imperative/CLI tools in the same cluster — not clearly dominated. Left for the P0/eval-runner lane.
+
+_Triaged 2026-12-26 by the daily discovery pass (bulk)._
 
 ## Catalog entry
 

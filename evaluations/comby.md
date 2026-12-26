@@ -3,6 +3,7 @@
 **Repo:** [comby-tools/comby](https://github.com/comby-tools/comby)
 **Stars:** 2,701 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,12 @@ gh api repos/comby-tools/comby --jq '{full_name,stars:.stargazers_count,license:
 ## Verdict
 
 **discovery-log — tentative read** — Lightweight polyglot structural search-and-replace CLI (`comby-tools/comby`, 2.7K stars, Apache-2.0). Left at `discovery-log` pending a hands-on comparison against `ast-grep` on non-standard or mixed-language files.
+
+## Triage note
+
+Left at `discovery-log`. No STACK pick is cited in this row's overlaps (`ast-grep`, `gritql`, `openrewrite`, `sem` are none of them STACK incumbents), so this is not a P2 redundancy call. `comby`'s pitch — structural matching without a full grammar, across nearly every language — is distinct from the type-aware/AST-native tools in the same cluster (`ast-grep`, `jscodeshift`, `LibCST`); not clearly dominated. Left for the P0/eval-runner lane.
+
+_Triaged 2026-12-26 by the daily discovery pass (bulk)._
 
 ## Catalog entry
 

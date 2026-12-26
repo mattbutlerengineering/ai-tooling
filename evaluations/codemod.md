@@ -3,6 +3,7 @@
 **Repo:** [codemod/codemod](https://github.com/codemod/codemod)
 **Stars:** 1,150 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,12 @@ gh api repos/codemod-com/codemod --jq '{full_name,stars:.stargazers_count,licens
 ## Verdict
 
 **discovery-log — tentative read** — Active Apache-2.0 polyglot codemod runner/scaffolder (`codemod/codemod`, 1,150 stars) with first-class `ast-grep` support. Left at `discovery-log` pending a hands-on evaluation on a real multi-step migration.
+
+## Triage note
+
+Left at `discovery-log`. No STACK pick is cited in this row's overlaps (`ast-grep`, `openrewrite`, `jscodeshift`, `ts-morph` are none of them STACK incumbents), so this is not a P2 redundancy call. Within the structural-codemod cluster itself, `codemod` is a multi-step scaffolding/registry layer distinct from the single-purpose rewrite engines (`comby`, `gritql`) and language-specific runners (`jscodeshift`, `LibCST`) — not clearly dominated by any one of them. Left for the P0/eval-runner lane.
+
+_Triaged 2026-12-26 by the daily discovery pass (bulk)._
 
 ## Catalog entry
 

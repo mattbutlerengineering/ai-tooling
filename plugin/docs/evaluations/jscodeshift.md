@@ -3,6 +3,7 @@
 **Repo:** [meta/jscodeshift](https://github.com/meta/jscodeshift)
 **Stars:** 10,056 | **Last updated:** 2026-12-21 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -47,6 +48,12 @@ gh api repos/facebook/jscodeshift --jq '{full_name,stars:.stargazers_count,licen
 ## Verdict
 
 **discovery-log — tentative read** — Established JS/TS codemod runner (`meta/jscodeshift`, 10K stars, MIT). Left at `discovery-log` pending a hands-on comparison against `ts-morph` and `ast-grep` on a representative JS/TS migration.
+
+## Triage note
+
+Left at `discovery-log`. No STACK pick is cited in this row's overlaps (`ts-morph`, `codemod`, `ast-grep`, `openrewrite` are none of them STACK incumbents), so this is not a P2 redundancy call. `jscodeshift` is the canonical JS/TS-specific codemod runner with the largest install base and ecosystem of ready-made transforms in this cluster — not dominated by the more general polyglot tools (`comby`, `gritql`). Left for the P0/eval-runner lane.
+
+_Triaged 2026-12-26 by the daily discovery pass (bulk)._
 
 ## Catalog entry
 

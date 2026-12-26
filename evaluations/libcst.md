@@ -3,6 +3,7 @@
 **Repo:** [Instagram/LibCST](https://github.com/Instagram/LibCST)
 **Stars:** 1,979 | **Last updated:** 2026-12-18 (pushed) | **License:** MIT / PSF dual-license (GitHub SPDX returns `NOASSERTION`)
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -49,6 +50,12 @@ gh api repos/Instagram/LibCST/license --jq '.content' | base64 -d | head -n 6
 ## Verdict
 
 **discovery-log — tentative read** — Established lossless Python CST/codemod framework (`Instagram/LibCST`, 2.0K stars, MIT/PSF). Left at `discovery-log` pending a hands-on evaluation on a real Python refactoring task against `ast-grep` and stdlib `ast`.
+
+## Triage note
+
+Left at `discovery-log`. No STACK pick is cited in this row's overlaps (`openrewrite`, `ast-grep`, `ts-morph`, `comby` are none of them STACK incumbents), so this is not a P2 redundancy call. `LibCST`'s Python-specific, formatting-preserving concrete syntax tree is a different mechanism from the polyglot structural tools in the same cluster and not clearly dominated by any of them. GitHub's `NOASSERTION` SPDX read is already explained in this eval's own "How we tested it" section (MIT + PSF dual-license on a subset of files), so it is not a P4 mechanical-skip candidate. Left for the P0/eval-runner lane.
+
+_Triaged 2026-12-26 by the daily discovery pass (bulk)._
 
 ## Catalog entry
 
