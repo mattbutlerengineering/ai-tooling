@@ -3,6 +3,7 @@
 **Repo:** [codemod/codemod](https://github.com/codemod/codemod)
 **Stars:** 1,150 | **Last updated:** 2026-12-22 (pushed) | **License:** Apache-2.0
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -43,6 +44,10 @@ gh api repos/codemod-com/codemod --jq '{full_name,stars:.stargazers_count,licens
 | Safety | neutral | Apache-2.0 licensed; third-party registry packages require the usual review before execution. |
 | Cost Efficiency | + (claimed) | Deterministic transform reuse avoids re-prompting an LLM for every file in a migration. |
 | Verifiability | + (claimed) | Codemod steps and resulting diffs are inspectable and reproducible. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): codemod platform built on jscodeshift/ast-grep-style transforms; no hands-on comparison yet. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 

@@ -3,6 +3,7 @@
 **Repo:** [meta/jscodeshift](https://github.com/meta/jscodeshift)
 **Stars:** 10,056 | **Last updated:** 2026-12-21 (pushed) | **License:** MIT
 **Last verified:** 2026-12-23
+**Last triaged:** 2026-12-26  <!-- triaged: bulk -->
 **Dev loop stage:** Plan
 **Layer:** Tooling
 
@@ -43,6 +44,10 @@ gh api repos/facebook/jscodeshift --jq '{full_name,stars:.stargazers_count,licen
 | Safety | neutral | MIT licensed; dry-run mode helps verify before writing. |
 | Cost Efficiency | + (claimed) | Reuses deterministic transforms instead of paying LLM tokens per file. |
 | Verifiability | + (claimed) | Deterministic transform scripts and minimal diffs are straightforward to test and review. |
+
+## Triage note
+
+Left at `discovery-log` (P3 backlog, 2026-12-26): the incumbent JS/TS codemod runner; maintained and widely used. Not clearly dominated by a catalogued incumbent, so a SKIP would be premature; no hands-on comparison yet.
 
 ## Verdict
 
