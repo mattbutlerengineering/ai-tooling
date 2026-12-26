@@ -912,7 +912,7 @@ All 1636 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agentaudit | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | vetted | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | ai-skill-scanner | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
-| skill-scanner | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| skill-scanner | tool | | ✓ | discovery-log | RUN |
 | hardfence | skill | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | skilldoctor | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | skill-quality-suite | tool | | ✓ | discovery-log | SOURCE-ONLY |
