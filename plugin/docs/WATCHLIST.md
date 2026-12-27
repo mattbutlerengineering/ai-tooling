@@ -483,9 +483,9 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 _0 eval(s) carry no `**Last verified:**` date (field presence is gated separately by `backfill-lastverified.py`)._
 <!-- WATCHLIST:STALE:END -->
 
-## 4. Unverified claims & measurement backlog (22)
+## 4. Unverified claims & measurement backlog (23)
 
-**Unverified token-savings claims (21).** CATALOG rows with a numeric token-savings headline whose eval is not run-backed (`MEASURED`/`RUN`). Run the token-savings protocol to verify, or add an in-row disclaimer.
+**Unverified token-savings claims (22).** CATALOG rows with a numeric token-savings headline whose eval is not run-backed (`MEASURED`/`RUN`). Run the token-savings protocol to verify, or add an in-row disclaimer.
 
 | Tool | Evidence | Disclaimer in row? |
 |------|----------|--------------------|
@@ -502,6 +502,7 @@ _0 eval(s) carry no `**Last verified:**` date (field presence is gated separatel
 | h5i | SOURCE-ONLY | no |
 | hslice | SOURCE-ONLY | no |
 | LeanKG | SOURCE-ONLY | yes |
+| MemKernel | SOURCE-ONLY | yes |
 | OmniRoute | SOURCE-ONLY | yes |
 | rtk | REVIEW | no |
 | semble | REVIEW | no |

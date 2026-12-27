@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1639 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1642 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -253,6 +253,7 @@ All 1639 tools from CATALOG.md with dev loop stage, automation capability, prici
 | claude-code-staff-engineer | harness | | ✓ | SKIP | REVIEW |
 | claude-squad | tool | | ✓ | CONDITIONAL | RUN |
 | paperclip | platform | ✓ | ✓ | CONDITIONAL | REVIEW |
+| mission-control | platform | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | shift | harness | ✓ | ✓ | CONDITIONAL | REVIEW |
 | modulator | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | Oria | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
@@ -1207,6 +1208,7 @@ All 1639 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-skills | skill | | ✓ | ADOPT | MEASURED |
 | quoc-studio | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | coleam00/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
+| dzhng/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | godmode | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | lochness | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | mcode-stack | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1393,6 +1395,7 @@ All 1639 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-offload | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | jarvis | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | cocomem | tool | ✓ | ✓ | SKIP | SOURCE-ONLY |
+| MemKernel | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | cluede | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | brain-recall | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | pm-handoff | tool | | ✓ | SKIP | SOURCE-ONLY |
@@ -1724,15 +1727,15 @@ All 1639 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 499 | 157 | 4 | 31% |
+| Implement | 500 | 157 | 4 | 31% |
 | Verify | 87 | 26 | 2 | 30% |
 | Review | 225 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 149 | 32 | 2 | 21% |
-| Skills & Plugins | 180 | 59 | 4 | 33% |
-| Memory & Context | 128 | 45 | 2 | 35% |
+| Skills & Plugins | 181 | 59 | 4 | 33% |
+| Memory & Context | 129 | 45 | 2 | 35% |
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1639** | **484** | **35** | **30%** |
+| **Total** | **1642** | **484** | **35** | **29%** |
