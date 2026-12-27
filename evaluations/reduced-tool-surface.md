@@ -29,7 +29,7 @@ Read at factory commit `bb29f19` (2026-12-26), with `@anthropic-ai/claude-agent-
 | The guard is `tool-permissions.ts`, run as a PreToolUse hook | True. Its Bash patterns live in `gen-permissions.ts`; its path check covers only Write, Edit and NotebookEdit. |
 | CLI adapters are not sandboxed | True. `AGENT_SANDBOX` is set only on the SDK query path. |
 
-One detail changes what "bash + search" means: the SDK type file notes that native builds may offer search through Bash instead of separate Glob/Grep tools, and that naming them in `tools` or `allowedTools` brings them back. The factory's allow list names them, so sessions should have them today. The pilot confirms this from the session's init message.
+One detail changes what "bash + search" means: the SDK type file notes that native builds may offer search through Bash instead of separate Glob/Grep tools, and that naming them in `tools` or `allowedTools` brings them back. The factory's allow list names them, so sessions should have them today. The init message of an arm S run would confirm this; the pilot does not run that arm.
 
 ### Can the harness run the three variants?
 
@@ -56,6 +56,8 @@ Repeats need no code; a loop over `--task` is enough.
 
 So the move trades a text-level path check for an OS-level one, which is at least as strong for "stay in the worktree", and **loses every content and protected-file check inside the worktree**. The sandbox does not know that `.env` or an applied migration is special. These gaps are not new: sessions have Bash today, so an edit made through it already skips these checks. A reduced surface makes that the only way to edit. The [sandbox docs](https://code.claude.com/docs/en/sandboxing) say writes to some configuration files (such as `.claude` settings and `.git/hooks`) can still be refused; that was not tested.
 
+The same settings file also runs **Bash** PreToolUse hooks, which act on shell commands in every arm. One of them (`pre-bash-guard.sh`, calling `scripts/cat-output-guard.mjs`) blocks a `cat` of more than 15,000 bytes unless the output is piped or redirected. See [Confounds](#confounds).
+
 **CLI adapters** — none has the factory guard or sandbox, all get an allow-listed environment, and none reads `allowedTools`, so none of them can run a variant today.
 
 | Adapter | How it runs | Effect of moving edits to the shell |
@@ -80,7 +82,6 @@ One thing was executed: the guard's own `isBashCommandBlocked` function, copied 
 | `sed -i` on `pnpm-lock.yaml` | allowed |
 | `sed -i` on an applied migration | allowed |
 | Redirect to a path outside the worktree | allowed (the sandbox would have to stop it) |
-| Overwrite the guard's own source file by heredoc | allowed |
 | Heredoc into a README that mentions `git push` | **blocked** |
 | Heredoc into a README with a `curl … \| sh` install line | **blocked** |
 | Heredoc into a script that uses `sudo` | **blocked** |
@@ -114,9 +115,13 @@ New tasks are written, checked against a hand-made reference solution, and froze
 
 One pinned model id (the default Sonnet tier), one factory commit, the same prompts and turn limits, the same machine, runs executed one at a time, arms interleaved task by task so drift hits all arms equally. A run with 0 turns is an infrastructure failure and is repeated; every other failure counts.
 
+### Confounds
+
+**The factory's `cat` size block.** Arms B and C read files through the shell, so a plain `cat` of a file over 15,000 bytes is refused and has to be retried another way. That can raise their turns and tokens for a reason unrelated to the tool surface; its message also suggests Grep and Read, which arm C does not have. The hook stays on, because factory sessions run with it. Each block is counted and reported with the token results, so its share of any difference is visible.
+
 ### Stages
 
-1. **Pilot:** arms A and C, 12 tasks, 1 repeat (24 runs). Confirms the tool list in each init message, that the record captures every measure, and the per-turn context size behind the estimate below. **Stop** if A passes fewer than 10 of 12.
+1. **Pilot:** arms A and C, 12 tasks, 1 repeat (24 runs). Confirms the tool list in each init message, that the record captures every measure, and the per-turn context size of arms A and C behind the estimate below. The sizes for S and B stay assumed. **Stop** if A passes fewer than 10 of 12.
 2. **Main:** all four arms, 12 tasks, 5 repeats (240 runs). No early stopping and no extra repeats for a variant that narrowly misses.
 
 ### Measures
@@ -131,23 +136,23 @@ All three must hold:
 2. **Quality:** passes at least A's count minus 3 (of 60), and no task that A passes 4 or more of 5 times drops to 2 or fewer.
 3. **Gain:** the geometric mean across tasks of the per-task median input-token ratio is 0.85 or lower, and a bootstrap 95% interval over tasks stays below 1.0.
 
-If both B and C pass, choose B unless C uses at least a further 5% fewer input tokens. A pass means "adopt for SDK sessions **after** the lost file checks have a Bash-side equivalent" (for example a post-session diff check), not "change the default now". Median wall time and output tokens are reported; a variant more than 20% slower is flagged for the owner.
+If both B and C pass, choose B unless C uses at least a further 5% fewer input tokens. A pass means "adopt for SDK sessions **after** the lost file checks have a Bash-side equivalent" ([mattbutlerengineering#14138](https://github.com/mattbutlerengineering/mattbutlerengineering/issues/14138) covers the protected-file checks with a check on the final diff), not "change the default now". Median wall time and output tokens are reported; a variant more than 20% slower is flagged for the owner.
 
 ### Why 5 repeats
 
-In six stored suite runs from 2026-11-06 to 2026-11-28 (`claude-cli` adapter), turns per task had a coefficient of variation of 0.07-0.24. Tokens were not recorded, so turns stand in. At that spread, 5 repeats across 12 tasks should resolve a 15% token change. It does **not** resolve small quality differences: at 60 runs per arm and a 90% pass rate, the 95% interval on a difference between arms is roughly ±11 points. Rule 2 is a screen for breakage, not proof of equal quality.
+In six stored suite runs from 2026-11-06 to 2026-11-28 (`claude-cli` adapter), turns per task had a coefficient of variation of 0.07-0.24. Tokens were not recorded, so turns stand in. If token spread is similar, 5 repeats across 12 tasks should resolve a 15% token change. This is weak support: turns are not tokens, the runs used a different adapter, and they cover only the existing tasks. It does **not** resolve small quality differences: at 60 runs per arm and a 90% pass rate, the 95% interval on a difference between arms is roughly ±11 points. Rule 2 is a screen for breakage, not proof of equal quality.
 
 ### Size of the run
 
 | Stage | Agent runs | Input tokens (mostly cache reads) | Output tokens |
 |-------|-----------|-----------------------------------|---------------|
-| Pilot | 24 | ~20M | ~0.3M |
-| Main | 240 | ~200M (range 145-250M) | ~2-4M |
-| **Total** | **264** | **~220M (range 160-270M)** | **~2-4M** |
+| Pilot | 24 | ~20M | ~0.3M (assumed) |
+| Main | 240 | ~200M (range 145-250M) | ~2-4M (assumed) |
+| **Total** | **264** | **~220M (range 160-280M)** | **~2-4M (assumed)** |
 
-Dropping arm S removes 60 runs and about 50M input tokens. Each run can also make up to three small helper calls (in-pipeline evaluation, security review, harness judge), roughly another 8M input tokens in total.
+Dropping arm S removes 60 runs and about 50M input tokens. Each run can also make up to three small helper calls (in-pipeline evaluation, security review, harness judge), roughly another 8M input tokens in total. The helper-call figure and the output figures are assumptions, not derived from any recorded token count.
 
-**Basis:** turn counts come from 86 scored task results in the stored reports (mean 13.4, median 13, 90th percentile 23). The per-turn context size is an **assumption, not a measurement**: 30-50k tokens per turn for small tasks, giving 0.4-0.7M input per run for the 8 small tasks, and 1.0-1.75M for the 4 multi-file tasks at about 25 turns. The pilot replaces this assumption before the main stage.
+**Basis:** turn counts come from 86 scored task results in the stored reports (mean 13.4, median 13, 90th percentile 23). The per-turn context size is an **assumption, not a measurement**: 30-50k tokens per turn for small tasks, giving 0.4-0.7M input per run for the 8 small tasks, and, for the 4 multi-file tasks, 40-70k per turn at about 25 turns, giving 1.0-1.75M per run. The pilot replaces this assumption for arms A and C before the main stage; for S and B it stays an assumption.
 
 ```
 # NOT RUN — the intended shape, after the harness change above
@@ -167,10 +172,10 @@ done
 
 ## What didn't work or surprised us
 
-- The default list does not limit the tools a session sees, so the premise "seven tools" is wrong in both directions: there is more to save, and editing `allowedTools` would save nothing.
+- The default list does not limit the tools a session sees, so the premise "seven tools" is wrong: there may be more to save than the issue assumed (unmeasured), and editing `allowedTools` would save nothing.
 - The harness's input-token figure leaves out cached input.
 - The guard refuses some ordinary file writes and allows edits to protected files once they go through Bash.
-- The two 2026-12-25 stored suite runs passed 1 and 2 of 6 tasks, with empty diffs and judge notes citing denied Bash calls. That is on `claude-cli`, not the SDK adapter, and was not investigated; the pilot's stop rule covers it.
+- The two 2026-12-25 stored suite runs passed 1 and 2 of 6 tasks. In both, the party-size and dependency-bump tasks had empty diffs, and the dependency-bump judge notes cite denied Bash calls; the new-route, planted-change and test-writing failures had diffs that the judge assessed. That is on `claude-cli`, not the SDK adapter, and was not investigated; the pilot's stop rule covers it.
 - Not verified: how many tools and MCP definitions a factory session loads today (the factory has a project `.mcp.json`); whether the preset system prompt reads well with only Bash; the source test's per-task range and production cost figure.
 
 ## Agent / harness compatibility
@@ -197,7 +202,7 @@ done
 
 ## Verdict
 
-**DEFER** — designed, not run. Re-evaluate after the owner approves the paid runs and the harness can set `tools` and record total input tokens. Until then, leave the factory defaults as they are: the only support for the saving is an external self-test, and the code shows that moving edits to Bash would switch off protections that exist today.
+**DEFER** — designed, not run. Re-evaluate after the owner approves the paid runs and the harness can set `tools` and record total input tokens. Until then, leave the factory defaults as they are: the only support for the saving is an external self-test, and the code shows that moving edits to Bash would switch off protections that exist today. The protected-file checks need a Bash-side equivalent first, covered by [mattbutlerengineering#14138](https://github.com/mattbutlerengineering/mattbutlerengineering/issues/14138).
 
 ## Catalog entry: n/a
 
