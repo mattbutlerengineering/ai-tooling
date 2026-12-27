@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1642 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1645 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -178,6 +178,7 @@ All 1642 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
+| OpenFactory | tool |  |  | discovery-log | SOURCE-ONLY |
 | agency-agents | harness | | ✓ | SKIP | REVIEW |
 | ryph | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | cindy | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -683,6 +684,7 @@ All 1642 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
+| Bonker | tool |  |  | discovery-log | SOURCE-ONLY |
 | agent-browser | tool | | ✓ | CONDITIONAL | RUN |
 | playwriter | tool | | ✓ | discovery-log | REVIEW |
 | agent-desktop | tool | ✓ | ✓ | CONDITIONAL | REVIEW |
@@ -1037,6 +1039,7 @@ All 1642 tools from CATALOG.md with dev loop stage, automation capability, prici
 
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
+| Codemon | tool |  |  | discovery-log | SOURCE-ONLY |
 | ACMM | framework | | ✓ | discovery-log | REVIEW |
 | open-factory-spec | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | well-architected | framework | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1727,15 +1730,15 @@ All 1642 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 500 | 157 | 4 | 31% |
-| Verify | 87 | 26 | 2 | 30% |
+| Implement | 501 | 157 | 4 | 31% |
+| Verify | 88 | 26 | 2 | 30% |
 | Review | 225 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 149 | 32 | 2 | 21% |
+| Outer Loop | 150 | 32 | 2 | 21% |
 | Skills & Plugins | 181 | 59 | 4 | 33% |
 | Memory & Context | 129 | 45 | 2 | 35% |
 | MCP Servers | 89 | 21 | 2 | 24% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1642** | **484** | **35** | **29%** |
+| **Total** | **1645** | **484** | **35** | **29%** |
