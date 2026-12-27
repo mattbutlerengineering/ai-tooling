@@ -29,7 +29,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (445 stale)
+## 3. Stale / undated evals (449 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -249,6 +249,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | googleworkspace-cli | tool | 2026-06-22 | 180 |
 | gortex | MCP server | 2026-07-08 | 120 |
 | gptme | harness | 2026-06-22 | 120 |
+| graphify | skill | 2026-06-29 | 180 |
 | grok-cli | platform | 2026-06-22 | 120 |
 | gsd | framework | 2026-06-22 | 120 |
 | guard-skills | skill | 2026-06-22 | 180 |
@@ -286,6 +287,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | kilocode | platform | 2026-06-22 | 120 |
 | kimi-code | platform | 2026-06-22 | 120 |
 | kodus-ai | platform | 2026-06-22 | 120 |
+| kreuzberg | tool | 2026-06-29 | 180 |
 | langchain | framework | 2026-06-22 | 120 |
 | langchainjs | framework | 2026-06-22 | 120 |
 | langflow | platform | 2026-08-04 | 120 |
@@ -386,6 +388,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | powerpoint-skill | skill | 2026-06-22 | 180 |
 | pr-review-toolkit | plugin | 2026-06-22 | 180 |
 | praisonai | framework | 2026-08-04 | 120 |
+| presidio | tool | 2026-06-29 | 180 |
 | prisma-mcp | MCP server | 2026-06-22 | 120 |
 | pro-workflow | plugin | 2026-06-22 | 180 |
 | pydantic-ai | framework | 2026-06-22 | 120 |
@@ -437,6 +440,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | smolagents | framework | 2026-08-04 | 120 |
 | socraticode | tool | 2026-06-22 | 180 |
 | software-factory-harness | harness | 2026-08-04 | 120 |
+| software-factory-plugin | plugin | 2026-06-29 | 180 |
 | sourcebot | platform | 2026-06-22 | 120 |
 | spec-driven-develop | skill | 2026-06-22 | 180 |
 | spec-kit | framework | 2026-08-23 | 120 |
