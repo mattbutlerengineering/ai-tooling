@@ -19,6 +19,17 @@ standard `LEARNING.md` applies throughout. One exact stage→artifact pairing is
 Build stage note below) precisely because it could not be checked against the primary text; it is
 flagged rather than guessed past.
 
+**Update 2026-12-28.** A companion piece —
+["The path to an AI-native SDLC: where and how to start"](https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start),
+published 2026-12-17 by Louis Claxton (the original playbook's own author), Reshmi Krishna, and
+Bernard Park — was fetched **directly** this pass, the first time any Anthropic-hosted source on this
+page has cleared the `EGRESS_BLOCKED`/bot wall every prior pass records. It is explicit that it does
+not supersede the original: *"the original article and free Claude Academy course remain the best
+place to understand the final state"* — this piece answers *"how do we get started?"* instead, so it
+is folded in as a companion section below rather than a rewrite of the mapping above. It never
+mentions a `plan.md` artifact, so the one uncertain pairing flagged above (Build → `plan.md`) is
+neither confirmed nor contradicted by this second source — still stated as reported, not confirmed.
+
 ## The pipeline
 
 Anthropic's stated thesis, paraphrased consistently across every summary found: coding agents now
@@ -89,6 +100,41 @@ rule deciding which verdicts an unattended pass may write.
   reads as the same shape as this repo's own AI-DLC reading: Operations/Maintain is the stage every
   AI-native SDLC currently under-specifies relative to Plan/Build/Test.
 
+## Companion: "where and how to start" (2026-12-17)
+
+Where the original playbook describes an end state, the companion answers "how do we get there
+without transforming everything at once." Its method, quoted directly: *"Find the stage where work
+waits the longest, fix it with one team, then move to the next one"* — three steps (agree on
+targets, find the bottleneck, fix it with one team), each stage scored by a measured wait time (e.g.
+Plan's is "Request created → requirements approved"). This is a different kind of claim from the
+original's artifact-chain description: it is a sequencing discipline for *adopting* the chain, not a
+restatement of the chain itself — closer in shape to this repo's own staged rollout guidance
+(`WORKFLOW.md`'s "Adopting This Workflow" ladder) than to anything already in the mapping table above.
+
+A Crawl/Walk/Run maturity axis is laid across the same stages (the companion keeps Build and Test as
+separate rows, consistent with the mapping above):
+
+| Stage | Crawl | Walk | Run |
+|---|---|---|---|
+| Plan | a product owner drafts a PRD with Claude | a person asks Claude to draft `intent.md` under a governed skill, accepted/closed by the product owner | the org defines what an intent looks like and distributes the definition as a plugin |
+| Design | an engineer and Claude produce a design doc; security/compliance/privacy review stays separate | Claude writes one `spec.md` from the accepted `intent.md` | a launch Claude rates low-risk can get the team's own self-approved security review |
+| Build | an engineer agrees the approach before any code, reviewing each edit and command | Claude builds from `spec.md` in auto mode against shared skills, hooks, and a well-maintained `CLAUDE.md` | engineers run several sandboxed sessions at once, within set limits, against a stated definition of done |
+| Test | checks run before a PR, but inconsistently | `CLAUDE.md` tells Claude to run build/tests/lint before calling the work done | Claude runs `/code-review` and `/verify` before a PR even opens |
+| Deploy | CI runs the same tests on every PR; a human reviews manually and with Claude | Claude triages CI failures and reviews every PR against the team's `REVIEW.md`; a hook blocks deploy commands until a release manager approves | Claude Approvals (beta) sets who must approve each change by rule and risk tier |
+| Maintain | people handle alerts as they arrive; security scans run on a schedule | an out-of-range metric starts a read-only Claude session that investigates and writes `intent.md` for a human to triage | Claude can open a PR, or start a pre-approved runbook, for serious problems unattended |
+
+The companion is also the first source on this page to name Anthropic's own concrete answer to the
+original's "governance as code" claim, rather than describing it generically: **Claude Ship**
+(bundling **Code Review** — Anthropic's own managed PR-review product, a *different artifact* from
+this repo's catalogued `code-review` skill despite the shared name; per the piece, *"Code Review is
+part of Claude Ship, which needs GitHub repositories and a Claude Team or Enterprise plan"* and isn't
+available with Zero Data Retention, HIPAA configuration, or customer-managed encryption keys),
+**Claude Approvals** (beta, risk-tiered sign-off), **PR Steward** (beta, works review feedback and
+failed CI), **Claude Security** (beta, scheduled scans plus patch suggestions), and **Claude Tag**
+(first incident responder, in Slack). None of these are open-source or independently installable —
+they are `claude.com`-hosted product features gated behind a paid plan — so none belong in
+`CATALOG.md`; named here for completeness, not as a catalog lead.
+
 ## Practitioner critique found alongside the playbook
 
 Unusual for how fast it arrived — multiple independent critical engagements inside two weeks of
@@ -121,11 +167,19 @@ said about the playbook**, not as this repo's own independent finding.
   equivalent artifacts (issues, plans, PRs) exist but aren't named or chained this uniformly.
 - **No risk-tiered automatic acceptance.** Our gates (`make check`) are binary — pass or fail, human
   or bulk-lane eliminate-only — not a blast-radius policy that lets some changes skip human approval
-  entirely. Adopting that distinction deliberately is a bigger governance decision than this doc
-  should make on its own.
+  entirely. The Dec 2026 companion piece gives this a concrete shape on Anthropic's side — **Claude
+  Approvals** (beta), rules and risk levels deciding who must sign off on each change — which
+  sharpens the gap rather than closing it: Claude Approvals is a hosted product feature behind a paid
+  plan, not an open-tool pattern this repo could adopt piece by piece, and adopting the distinction
+  deliberately is still a bigger governance decision than this doc should make on its own.
 - **No incident-record artifact for Maintain.** `triage` converts feedback into issues; it does not
   produce anything shaped like the playbook's structured incident record feeding back into the next
-  Plan. This is the same Operations/Maintain gap [`aws-ai-dlc.md`](aws-ai-dlc.md) and
+  Plan. The Dec 2026 companion piece now gives this a concrete shape too — Maintain's Walk level has
+  an out-of-range metric start a read-only Claude session that investigates and writes the *same*
+  `intent.md` Plan uses, for a human to triage — confirming the original's "feeds back into Plan"
+  claim is literal (one artifact name, not two), but the gap itself is unchanged: we have no analog
+  that writes a structured document back into our own Plan stage automatically. This is the same
+  Operations/Maintain gap [`aws-ai-dlc.md`](aws-ai-dlc.md) and
   [`bushido-ai-dlc-2026.md`](bushido-ai-dlc-2026.md) already document from AI-DLC's side — a third
   independent AI-native methodology landing on the same thin stage is worth taking as a signal, not a
   coincidence.
