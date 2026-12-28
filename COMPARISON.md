@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1645 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1648 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -179,6 +179,7 @@ All 1645 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Tool | Type | Auto | Free | Evaluated | Evidence |
 |------|------|------|------|------|------|
 | OpenFactory | tool |  |  | discovery-log | SOURCE-ONLY |
+| lease-please | tool |  |  | discovery-log | SOURCE-ONLY |
 | agency-agents | harness | | ✓ | SKIP | REVIEW |
 | ryph | platform | | ✓ | discovery-log | SOURCE-ONLY |
 | cindy | tool | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1209,6 +1210,7 @@ All 1645 tools from CATALOG.md with dev loop stage, automation capability, prici
 | bridge-anything | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | modern-react-guidance | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-skills | skill | | ✓ | ADOPT | MEASURED |
+| mstack | skill |  |  | discovery-log | SOURCE-ONLY |
 | quoc-studio | plugin | | ✓ | discovery-log | SOURCE-ONLY |
 | coleam00/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | dzhng/skills | skill | | ✓ | discovery-log | SOURCE-ONLY |
@@ -1521,6 +1523,7 @@ All 1645 tools from CATALOG.md with dev loop stage, automation capability, prici
 | deskuse | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | open-computeruse | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | mcp-remote | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
+| AnywhereMCP | MCP server |  |  | discovery-log | SOURCE-ONLY |
 | web-mcp-bridge | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | farhand | MCP server | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | blender-mcp | MCP server | ✓ | ✓ | SKIP | REVIEW |
@@ -1730,15 +1733,15 @@ All 1645 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Stage | Tools | Validated | Recommended | Validated % |
 |-------|-------|-----------|-------------|-------------|
 | Plan | 160 | 51 | 7 | 32% |
-| Implement | 501 | 157 | 4 | 31% |
+| Implement | 502 | 157 | 4 | 31% |
 | Verify | 88 | 26 | 2 | 30% |
 | Review | 225 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
 | Outer Loop | 150 | 32 | 2 | 21% |
-| Skills & Plugins | 181 | 59 | 4 | 33% |
+| Skills & Plugins | 182 | 59 | 4 | 32% |
 | Memory & Context | 129 | 45 | 2 | 35% |
-| MCP Servers | 89 | 21 | 2 | 24% |
+| MCP Servers | 90 | 21 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1645** | **484** | **35** | **29%** |
+| **Total** | **1648** | **484** | **35** | **29%** |
