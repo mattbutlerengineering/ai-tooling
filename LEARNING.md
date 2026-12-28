@@ -20,7 +20,53 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-25 (no new entries this pass). `arxiv.org`, `github.com`, and `youtube.com`
+**Last verified:** 2026-12-28 (no new `LEARNING.md` entries this pass; one correction to
+[`methodologies/anthropic-ai-native-sdlc.md`](methodologies/anthropic-ai-native-sdlc.md) — see
+below). `arxiv.org`, `github.com`, and `youtube.com` were all reachable this pass; `yt-dlp`
+(v2026.12.12, freshly installed) ran real `ytsearch8` flat-playlist queries across nine of this
+sweep's eleven scoped topics and returned real, titled results, after repeated `HTTP 403`s that
+cleared on retry with backoff — the same rate-limit wall prior passes record, not a dead query.
+Two topics never cleared across four retries each at increasing backoff (3s/8s/10s/15s):
+`verification bandwidth / back pressure / comprehension debt` and `levels of autonomy`, the same
+two this page's own history flags as repeat offenders (see the 2026-11-xx-era entries below noting
+the bare `verification bandwidth AI agents` query returning only off-topic telecom hits, and
+worse here — an outright `403` with no results at all) — both were covered by `WebSearch` instead.
+`github.com`'s HTTPS endpoint was reachable, so `awslabs/aidlc-workflows` was re-checked by cloning
+`main` read-only: HEAD moved to `297871b` (2026-12-28, same-day), and
+`docs/guide/04-phases-and-stages.md` still opens on the identical sentence
+[`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps, *"The AI-DLC lifecycle is organized
+into 5 phases containing 33 stages,"* so nothing was added to that file this pass.
+
+**The one genuine find.** Anthropic published a companion to the already-mapped "AI-Native SDLC
+playbook": ["The path to an AI-native SDLC: where and how to start"](https://claude.com/blog/the-path-to-an-ai-native-sdlc-where-and-how-to-start)
+(2026-12-17, Louis Claxton — the original's own author — with Reshmi Krishna and Bernard Park),
+surfaced on this pass's "agentic SDLC" web search. It fetched directly, clearing the
+`EGRESS_BLOCKED`/bot wall every prior Anthropic-hosted source on this page has hit, and adds real
+structure the original mapping didn't have: a Crawl/Walk/Run maturity ladder per stage, a three-step
+bottleneck-finding method for *adopting* the chain rather than describing it, and the first concrete
+product names (Claude Ship/Code Review, Claude Approvals, PR Steward, Claude Security, Claude Tag)
+behind what the original called "governance as code." Folded into `anthropic-ai-native-sdlc.md`
+directly rather than added here, since it is the same primary source already mapped, not a new
+listing — the correction this page's "material correction to an existing methodology doc" bar is for.
+None of the named products are open-source or independently installable (hosted, paid-plan features),
+so nothing here is a `CATALOG.md` lead.
+
+Several near-misses were checked and declined, all re-treatments of material this page already
+covers. The YouTube sweep returned mostly vendor explainers and low-view-count channels on the
+dark/light-factory and spec-driven-development searches (view counts in the single/double digits to
+low hundreds), plus two already-declined re-treatments resurfacing again: Philipp Schmid's "I deleted
+90% of my harness" (AI Engineer CODE 2026, declined twice already, below) and a DeepLearning.AI/
+JetBrains spec-driven-development course (declined 2026-10-23, below) — both on channels/topics this
+page has already assessed. Two already-covered primary sources resurfaced on the arXiv and
+autonomy-levels searches and were not re-added: "Rebuilding an Enterprise Software Development
+Lifecycle Around Coding Agents" (arXiv:2612.15607, the London Specialty Insurance report, already an
+entry below) and The New Stack's "AI coding agent autonomy" (2026-12-09, already declined below, same
+verification-not-scope framing as the existing Osmani/Berkeley-RDI/Swarmia material). "Trustworthiness
+of Coding Agents: A Software Development Lifecycle-Oriented Survey" (arXiv:2612.11858) resurfaced on
+the arXiv search and was not re-litigated — already declined by the 2026-12-18 pass below as a
+synthesis with no new primary measurement.
+
+The page was previously verified 2026-12-25 (no new entries this pass). `arxiv.org`, `github.com`, and `youtube.com`
 were all reachable this pass; `yt-dlp` (v2026.12.12) ran real `ytsearch6`/`ytsearch8` flat-playlist
 queries across all eleven of this sweep's scoped topics (software factories dark/lit, agentic SDLC,
 AWS AI-DLC, ADLC, AI developer workflows, agentic engineering, spec-driven development, context
