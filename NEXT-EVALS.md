@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 1164 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
+The 1167 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 124 distinct values across these 1164 leads (492 have zero overlap pressure; largest tie: 114) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 124 distinct values across these 1167 leads (494 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -10,8 +10,8 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 |------|------------|-------|-----------------------|
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 6 | repoint the link to a successor, or SKIP "archived, no successor" |
-| **P2 challenger** | overlaps a tool already in STACK | 340 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 787 | leave; stamp `**Last triaged:**` only |
+| **P2 challenger** | overlaps a tool already in STACK | 342 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
+| **P3 backlog** | everything else | 788 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 6 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -62,11 +62,11 @@ _repoint the link to a successor, or SKIP "archived, no successor"._
 | export-md | Implement | 10.9 | pressure 2, gap 6.9 | `/triage-lead export-md` |
 | Acontext | Memory & Context | 10.5 | pressure 1, gap 6.5 | `/triage-lead Acontext` |
 
-## P2 challenger — 340 leads
+## P2 challenger — 342 leads
 
 _SKIP "redundant with `<incumbent>`", or leave at discovery-log._
 
-_Listing 12 of 340 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 342 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
@@ -83,20 +83,20 @@ _Listing 12 of 340 — rerun `python3 triage.py` and read the source for the tai
 | bar-observatory | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead bar-observatory` |
 | peek | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead peek` |
 
-## P3 backlog — 787 leads
+## P3 backlog — 788 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 787 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 788 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
+| gptme | Implement | 30.9 | pressure 11, gap 6.9 | `/triage-lead gptme` |
 | ruflo | Implement | 30.9 | pressure 11, gap 6.9 | `/triage-lead ruflo` |
 | reporails/cli | Plan | 30.8 | pressure 12, gap 6.8 | `/triage-lead reporails/cli` |
 | taste-skill | Skills & Plugins | 30.8 | pressure 11, gap 6.8 | `/triage-lead taste-skill` |
 | MemOS | Memory & Context | 30.5 | pressure 12, gap 6.5 | `/triage-lead MemOS` |
 | bifrost | Implement | 28.9 | pressure 10, gap 6.9 | `/triage-lead bifrost` |
-| gptme | Implement | 28.9 | pressure 10, gap 6.9 | `/triage-lead gptme` |
 | qwen-code | Implement | 28.9 | pressure 10, gap 6.9 | `/triage-lead qwen-code` |
 | code-quality | Review | 27.5 | pressure 10, gap 7.5 | `/triage-lead code-quality` |
 | compound-engineering | Implement | 26.9 | pressure 9, gap 6.9 | `/triage-lead compound-engineering` |
