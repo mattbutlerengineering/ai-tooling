@@ -2,7 +2,7 @@
 
 The 1169 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 123 distinct values across these 1169 leads (495 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 122 distinct values across these 1169 leads (495 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -44,8 +44,8 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | deadeye-cc | Implement | 34.9 | pressure 14, gap 6.9 | `/evaluate-tool deadeye-cc` |
 | supermemory | Memory & Context | 34.5 | pressure 13, gap 6.5 | `/evaluate-tool supermemory` |
 | opik | Outer Loop | 33.9 | pressure 13, gap 7.9 | `/evaluate-tool opik` |
+| claude-super-sidebar | Outer Loop | 33.9 | pressure 12, gap 7.9 | `/evaluate-tool claude-super-sidebar` |
 | buildwithclaude | Reference | 33.4 | pressure 12, gap 7.4 | `/evaluate-tool buildwithclaude` |
-| claude-super-sidebar | Outer Loop | 31.9 | pressure 12, gap 7.9 | `/evaluate-tool claude-super-sidebar` |
 | openrewrite | Review | 31.5 | pressure 12, gap 7.5 | `/evaluate-tool openrewrite` |
 | foreman (ilkemerol) | Implement | 30.9 | pressure 12, gap 6.9 | `/evaluate-tool foreman (ilkemerol)` |
 
