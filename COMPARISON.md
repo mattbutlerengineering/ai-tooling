@@ -1109,7 +1109,7 @@ All 1653 tools from CATALOG.md with dev loop stage, automation capability, prici
 | analyse-bottleneck | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | tracecrate | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-orchestration-standard | tool | ✓ | ✓ | discovery-log | SOURCE-ONLY |
-| claude-super-sidebar | tool | | ✓ | discovery-log | SOURCE-ONLY |
+| claude-super-sidebar | tool | | ✓ | discovery-log | REVIEW |
 | officepals | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | agent-board | plugin | ✓ | ✓ | discovery-log | SOURCE-ONLY |
 | claude-files-pane | tool | | ✓ | discovery-log | SOURCE-ONLY |
