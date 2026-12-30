@@ -20,8 +20,46 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-28 (no new `LEARNING.md` entries this pass; one correction to
-[`methodologies/anthropic-ai-native-sdlc.md`](methodologies/anthropic-ai-native-sdlc.md) — see
+**Last verified:** 2026-12-30 (no new entries this pass). `arxiv.org`, `github.com`, and
+`youtube.com` were all reachable; `yt-dlp` (v2026.12.12) ran real `ytsearch8` flat-playlist queries
+across all eleven of this sweep's scoped topics and returned real, titled results with no bot-wall
+hit, so nothing needed a `WebSearch` fallback this time. `github.com`'s HTTPS endpoint was reachable,
+so `awslabs/aidlc-workflows` was re-checked by cloning `main` read-only: HEAD moved to `bc22e1b`
+(2026-12-29, one day before this pass), and `docs/guide/04-phases-and-stages.md` still opens on the
+identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps, *"The AI-DLC
+lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to that file this
+pass.
+
+Several candidates were checked in detail and all declined, none surviving corroboration. Four
+YouTube leads surfaced on the harness-engineering and agentic-engineering searches and were checked
+against independent web sources rather than taken at face value: Ryan Lopopolo's "Harness
+Engineering: How to Build Software When Humans Steer, Agents Execute" has conflicting secondary
+accounts of its own venue (AI Engineer Europe 2026 vs. AI DevCon London, 1 June 2026) and his current
+employer (OpenAI vs. Google), so it is many months outside the roughly-last-week window regardless
+and was declined on recency alone without needing to resolve the conflict; Tejas Kumar's (IBM) "Build
+a Coding Agent Harness From an Empty Loop" (published 2026-12-06, close to the window) is, per
+secondary write-ups, a from-scratch harness build collapsing tools/context/guardrails into three
+parts — the same build-your-own-harness-from-primitives ground this page's existing Fowler/
+Anthropic/LangChain/OpenAI harness-engineering entries already cover, with no counter-evidence or
+named methodology beyond that; the "State of Agentic Coding #N with Armin and Ben" (Armin Ronacher
+and Ben Vinegar) podcast series has no single page confirming a full episode list or transcript, only
+scattered secondary summaries of individual numbered episodes, so no specific claim from it could be
+verified against a primary source; and Andrej Karpathy's "From Vibe Coding to Agentic Engineering"
+conversation with Sequoia's Stephanie Zhan is dated 2026-04-30, eight months outside the window, on a
+channel/figure this page already tracks via the Foundations section. A Geoffrey Huntley post
+("Don't waste your back pressure," ghuntley.com/pressure) surfaced on the back-pressure search but
+reads, per the search snippet, in the same orchestration-throughput sense of "back pressure" this
+page's Tian Pan/Lucas Costa entries below were already declined for, not the verification-bandwidth
+sense this page tracks. PostHog's "Can software factories actually work?" and Addy Osmani's "Agent
+Harness Engineering" essay resurfaced on the software-factory and harness-engineering searches and
+were not re-litigated — both already declined below. A widely-reposted, unattributed LinkedIn post
+defining an "ADLC" (Agentic Development Lifecycle) distinct from AWS's AI-DLC surfaced on the ADLC
+search; it names no original author or publication and attributes an "AI-native SDLC" label to
+Anthropic that none of its reposts corroborate, so it was declined as an unverifiable source rather
+than a real methodology lead — this page's own rule against citing an unresolvable claim.
+
+The page was previously verified 2026-12-28 (no new `LEARNING.md` entries that pass; one correction
+to [`methodologies/anthropic-ai-native-sdlc.md`](methodologies/anthropic-ai-native-sdlc.md) — see
 below). `arxiv.org`, `github.com`, and `youtube.com` were all reachable this pass; `yt-dlp`
 (v2026.12.12, freshly installed) ran real `ytsearch8` flat-playlist queries across nine of this
 sweep's eleven scoped topics and returned real, titled results, after repeated `HTTP 403`s that
