@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 1167 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
+The 1169 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 124 distinct values across these 1167 leads (494 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 123 distinct values across these 1169 leads (495 have zero overlap pressure; largest tie: 115) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -10,8 +10,8 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 |------|------------|-------|-----------------------|
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 6 | repoint the link to a successor, or SKIP "archived, no successor" |
-| **P2 challenger** | overlaps a tool already in STACK | 342 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 788 | leave; stamp `**Last triaged:**` only |
+| **P2 challenger** | overlaps a tool already in STACK | 343 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
+| **P3 backlog** | everything else | 789 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 6 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -23,7 +23,7 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| browser-use | Verify | 65.0 | pressure 29, gap 7.0 | `/evaluate-tool browser-use` |
+| browser-use | Verify | 65.1 | pressure 29, gap 7.1 | `/evaluate-tool browser-use` |
 | cognee | Memory & Context | 60.5 | pressure 27, gap 6.5 | `/evaluate-tool cognee` |
 | langfuse | Outer Loop | 55.9 | pressure 24, gap 7.9 | `/evaluate-tool langfuse` |
 | aider | Implement | 54.9 | pressure 24, gap 6.9 | `/evaluate-tool aider` |
@@ -33,7 +33,7 @@ _human or `eval-runner` only — the one band that may reach ADOPT._
 | claude-octopus | Review | 45.5 | pressure 19, gap 7.5 | `/evaluate-tool claude-octopus` |
 | claude-code-router | Implement | 42.9 | pressure 18, gap 6.9 | `/evaluate-tool claude-code-router` |
 | gastown | Implement | 42.9 | pressure 18, gap 6.9 | `/evaluate-tool gastown` |
-| goose | Implement | 40.9 | pressure 17, gap 6.9 | `/evaluate-tool goose` |
+| goose | Implement | 42.9 | pressure 18, gap 6.9 | `/evaluate-tool goose` |
 | OpenHands | Implement | 38.9 | pressure 16, gap 6.9 | `/evaluate-tool OpenHands` |
 | ralph-claude-code | Implement | 38.9 | pressure 16, gap 6.9 | `/evaluate-tool ralph-claude-code` |
 | AgentMemory (hsuanshao) | Memory & Context | 38.5 | pressure 16, gap 6.5 | `/evaluate-tool AgentMemory (hsuanshao)` |
@@ -62,11 +62,11 @@ _repoint the link to a successor, or SKIP "archived, no successor"._
 | export-md | Implement | 10.9 | pressure 2, gap 6.9 | `/triage-lead export-md` |
 | Acontext | Memory & Context | 10.5 | pressure 1, gap 6.5 | `/triage-lead Acontext` |
 
-## P2 challenger — 342 leads
+## P2 challenger — 343 leads
 
 _SKIP "redundant with `<incumbent>`", or leave at discovery-log._
 
-_Listing 12 of 342 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 343 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
@@ -83,11 +83,11 @@ _Listing 12 of 342 — rerun `python3 triage.py` and read the source for the tai
 | bar-observatory | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead bar-observatory` |
 | peek | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead peek` |
 
-## P3 backlog — 788 leads
+## P3 backlog — 789 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 788 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 789 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
@@ -116,7 +116,7 @@ _settle the container, or SKIP "ships inside `<container>`" — never an indepen
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|
-| webapp-testing | Verify | 21.0 | ships inside `anthropics/skills` · pressure 6, gap 7.0 | `/triage-lead webapp-testing` |
+| webapp-testing | Verify | 21.1 | ships inside `anthropics/skills` · pressure 6, gap 7.1 | `/triage-lead webapp-testing` |
 | prisma | MCP Servers | 19.7 | ships inside `prisma/prisma` · pressure 5, gap 7.7 | `/triage-lead prisma` |
 | confluence | MCP Servers | 9.7 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.7 | `/triage-lead confluence` |
 | jira | MCP Servers | 9.7 | ships inside `sooperset/mcp-atlassian` · pressure 0, gap 7.7 | `/triage-lead jira` |
