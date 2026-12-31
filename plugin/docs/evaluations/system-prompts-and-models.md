@@ -3,7 +3,7 @@
 **Repo:** [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
 **Stars:** 140,892 | **Last updated:** 2026-06-12 | **License:** GPL-3.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Discover
 **Layer:** Infrastructure
 
@@ -71,6 +71,8 @@ skills and plugins, not documents you read), but it does mean the collected text
 copy into this repo's own prompts or skills — read it, do not vendor it.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license GPL-3.0, last push 2026-07-31). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 

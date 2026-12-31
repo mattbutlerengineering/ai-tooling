@@ -3,7 +3,7 @@
 **Repo:** [twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill)
 **Stars:** 4,134 | **Last updated:** 2026-06-18 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Review
 **Layer:** Tooling
 
@@ -80,6 +80,8 @@ that changes agent output and one that spends tokens repeating what the model kn
 exactly what a triggering / with-skill-vs-baseline A/B would settle, and it is P0 work.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license MIT, last push 2026-04-20). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 

@@ -29,7 +29,7 @@ Candidates the [STACK.md](STACK.md) prose flags for a hands-on eval before any p
 | [brooks-lint](https://github.com/hyhmrright/brooks-lint) | flagged for a hands-on eval |
 
 <!-- WATCHLIST:STALE:START -->
-## 3. Stale / undated evals (452 stale)
+## 3. Stale / undated evals (455 stale)
 
 A point-in-time eval rots. The staleness sweep flags evals whose `**Last verified:**` date is older than its category threshold. This section is a **report**, refreshed by `make fix` — it is the one part of this page derived from today's date rather than from file content, so `watchlist.py --check` does not gate on it. Ages are not printed; only the crossing matters.
 
@@ -73,6 +73,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | agentic-context-engine | framework | 2026-06-22 | 120 |
 | agentic-stack | tool | 2026-06-22 | 180 |
 | agentlint | tool | 2026-06-22 | 180 |
+| agentmemory-vs-claude-mem-bakeoff | None | 2026-07-03 | 180 |
 | agentrecall-mcp | MCP server | 2026-06-22 | 120 |
 | agents-best-practices | skill | 2026-06-22 | 180 |
 | agents-cli | skill | 2026-06-22 | 180 |
@@ -106,6 +107,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | awslabs-mcp | MCP server | 2026-06-22 | 120 |
 | azure-skills | plugin | 2026-06-22 | 180 |
 | babysitter | harness | 2026-08-04 | 120 |
+| bakeoff-protocol | None | 2026-07-03 | 180 |
 | baml | framework | 2026-06-22 | 120 |
 | baoyu-design | skill | 2026-06-22 | 180 |
 | beads | tool | 2026-06-22 | 180 |
@@ -316,6 +318,7 @@ A point-in-time eval rots. The staleness sweep flags evals whose `**Last verifie
 | mcp-use | framework | 2026-06-22 | 120 |
 | mcp-vision-bridge | MCP server | 2026-08-06 | 120 |
 | mcp2cli | tool | 2026-06-22 | 180 |
+| measurement-protocols | None | 2026-07-03 | 180 |
 | mem0-vs-claude-mem | None | 2026-06-22 | 180 |
 | memind | platform | 2026-06-22 | 120 |
 | memori | platform | 2026-06-22 | 120 |

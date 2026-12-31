@@ -3,7 +3,7 @@
 **Repo:** [vibrantlabsai/ragas](https://github.com/vibrantlabsai/ragas)
 **Stars:** 14,439 | **Last updated:** 2026-02-24 (pushed) | **License:** Apache-2.0 | **Language:** Python (PyPI: `ragas`)
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Observability / Verify — LLM/RAG application evaluation
 **Layer:** Tooling (Python library)
 
@@ -74,6 +74,8 @@ Neither is disqualifying. Both are the kind of thing that decides whether "the s
 right word.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license Apache-2.0, last push 2026-02-24). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 

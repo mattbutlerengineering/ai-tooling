@@ -3,7 +3,7 @@
 **Repo:** [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo)
 **Stars:** 9,262 | **Last updated:** 2026-06-13 (pushed; created 2026-02-07) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Verify / Review — a domain audit layer that scores a shipped site against primary-source SEO/GEO guidance and produces a prioritized action plan; runs outside the code-change loop on a deployed surface
 **Layer:** Process / Tooling (a Claude Code plugin: 25 sub-skills + 18 sub-agents orchestrated in parallel; optional MCP/API extensions add infrastructure)
 
@@ -73,6 +73,8 @@ is secondary, this wins when SEO/GEO is the deliverable (backlinks, clustering, 
 Neither is in STACK, so there is no incumbent to be redundant with.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license MIT, last push 2026-07-27). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 
