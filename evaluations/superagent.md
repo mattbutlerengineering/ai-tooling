@@ -3,7 +3,7 @@
 **Repo:** [superagent-ai/superagent](https://github.com/superagent-ai/superagent)
 **Stars:** ~6,600 | **Last updated:** 2026-04-11 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect (agent safety / Outer Loop)
 **Layer:** Tooling
 
@@ -71,6 +71,8 @@ which `evaluations/measurement-protocols.md` already describes how to do.
 Pushed 2026-04-11 — nearly four months, worth a freshness check but not yet a concern for a security SDK.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license MIT, last push 2026-04-11). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 

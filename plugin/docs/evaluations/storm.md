@@ -3,7 +3,7 @@
 **Repo:** [stanford-oval/storm](https://github.com/stanford-oval/storm)
 **Stars:** ~28,800 | **Last updated:** 2025-09-30 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Reflect (Research & Discovery)
 **Layer:** Tooling
 
@@ -70,6 +70,8 @@ and model APIs, dormancy is a working-or-not question rather than a maintenance-
 should start by confirming it still runs.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license MIT, last push 2025-09-30). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 

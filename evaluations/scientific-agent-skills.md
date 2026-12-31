@@ -3,7 +3,7 @@
 **Repo:** [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills)
 **Stars:** 28,756 | **Last updated:** 2026-06-15 (pushed; created 2025-10-19) | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2026-12-31  <!-- triaged: bulk -->
 **Dev loop stage:** Plan (domain research, data access, literature) → Implement (writing analysis code against scientific libraries/databases); a research-domain analogue, not the code dev loop
 **Layer:** Tooling (147 Agent Skills — curated `SKILL.md` + references + a few deterministic Python scripts per skill; cross-tool via the open Agent Skills standard)
 
@@ -73,6 +73,8 @@ axis on which the pair separates for any commercial reader, and it is why the si
 license note and this row does not.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2026-12-31 by the daily discovery pass: no new evidence and no structural signal (metadata snapshot: archived=False, license MIT, last push 2026-08-03). Left at `discovery-log`; the 2026-08-04 note stands. Eliminate-only: nothing here is plainly dominated, so no SKIP._
 
 ## Catalog entry
 
