@@ -1,8 +1,8 @@
 # Next evals — a banded promotion queue
 
-The 1171 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
+The 1173 `discovery-log` leads, **derived** (not hand-maintained) from data already in the repo plus `repo-metadata.json`. Regenerate with `python3 triage.py`; do not edit between the markers.
 
-Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 123 distinct values across these 1171 leads (497 have zero overlap pressure; largest tie: 116) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
+Leads are grouped into **bands**, not a single ranked list. Within a band the order is `2*overlap_pressure + stage_gap_weight + evidence_bonus` (see `next-evals.py`), but that score has only 123 distinct values across these 1173 leads (499 have zero overlap pressure; largest tie: 116) — enough to pick a head, not to rank a tail. Leads already stamped `**Last triaged:**` sink within their band so each pass surfaces un-examined ones.
 
 **Eliminate-only.** Outside `P0 measure`, an unattended agent may SKIP a lead or leave it at `discovery-log`; it may never write ADOPT/KEEP/CONDITIONAL. A false SKIP is cheap and reversible; a false ADOPT poisons STACK. Detector Q gates this.
 
@@ -11,7 +11,7 @@ Leads are grouped into **bands**, not a single ranked list. Within a band the or
 | **P0 measure** | score-ranked head | 25 | human or `eval-runner` only — the one band that may reach ADOPT |
 | **P1 successor-check** | `archived == true` | 6 | repoint the link to a successor, or SKIP "archived, no successor" |
 | **P2 challenger** | overlaps a tool already in STACK | 345 | SKIP "redundant with `<incumbent>`", or leave at discovery-log |
-| **P3 backlog** | everything else | 789 | leave; stamp `**Last triaged:**` only |
+| **P3 backlog** | everything else | 791 | leave; stamp `**Last triaged:**` only |
 | **P4 mechanical-skip** | vendored Type under a disqualifying license | 0 | SKIP — zero judgement |
 | **P5 ships-inside** | the row declares a `Ships inside` container (#343) | 6 | settle the container, or SKIP "ships inside `<container>`" — never an independent lead |
 
@@ -83,11 +83,11 @@ _Listing 12 of 345 — rerun `python3 triage.py` and read the source for the tai
 | bar-observatory | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead bar-observatory` |
 | peek | Outer Loop | 25.9 | challenges ccusage · pressure 9, gap 7.9 | `/triage-lead peek` |
 
-## P3 backlog — 789 leads
+## P3 backlog — 791 leads
 
 _leave; stamp `**Last triaged:**` only._
 
-_Listing 12 of 789 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
+_Listing 12 of 791 — rerun `python3 triage.py` and read the source for the tail (no silent cap)._
 
 | Tool | Stage | Score | Why | Command |
 |------|-------|-------|-----|---------|

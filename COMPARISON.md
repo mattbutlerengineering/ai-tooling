@@ -1,6 +1,6 @@
 # Tool Comparison
 
-All 1655 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
+All 1657 tools from CATALOG.md with dev loop stage, automation capability, pricing, and evaluation status at a glance.
 
 **Verdict vocabulary** (per [ADR-0005](docs/adr/0005-verdict-vocabulary.md), implemented in #69):
 
@@ -1172,6 +1172,7 @@ All 1655 tools from CATALOG.md with dev loop stage, automation capability, prici
 | agent-safe-pipeline | framework | | ✓ | discovery-log | SOURCE-ONLY |
 | pezzo | platform | ✓ | ✓ | SKIP | REVIEW |
 | ragas | tool | ✓ | ✓ | discovery-log | REVIEW |
+| BenchAuditor | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | Helicone | platform | ✓ | ✓/$ | discovery-log | REVIEW |
 | logfire | platform | ✓ | ✓/$ | discovery-log | REVIEW |
 | textgrad | framework | ✓ | ✓ | SKIP | REVIEW |
@@ -1269,6 +1270,7 @@ All 1655 tools from CATALOG.md with dev loop stage, automation capability, prici
 | humanizer-lint | tool | | ✓ | discovery-log | SOURCE-ONLY |
 | impeccable | skill | | ✓ | CONDITIONAL | MEASURED |
 | hallmark | skill | | ✓ | CONDITIONAL | MEASURED |
+| ux-playbook | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | emilkowalski/skills | skill | | ✓ | CONDITIONAL | REVIEW |
 | unprompted | skill | | ✓ | discovery-log | SOURCE-ONLY |
 | frontend-design | plugin | | ✓ | SKIP | SOURCE-ONLY |
@@ -1745,10 +1747,10 @@ All 1655 tools from CATALOG.md with dev loop stage, automation capability, prici
 | Review | 226 | 57 | 3 | 25% |
 | Ship | 10 | 3 | 1 | 30% |
 | Reflect | 12 | 6 | 3 | 50% |
-| Outer Loop | 150 | 32 | 2 | 21% |
-| Skills & Plugins | 184 | 59 | 4 | 32% |
+| Outer Loop | 151 | 32 | 2 | 21% |
+| Skills & Plugins | 185 | 59 | 4 | 32% |
 | Memory & Context | 129 | 45 | 2 | 35% |
 | MCP Servers | 90 | 21 | 2 | 23% |
 | Research & Discovery | 28 | 8 | 1 | 29% |
 | Reference | 72 | 19 | 4 | 26% |
-| **Total** | **1655** | **484** | **35** | **29%** |
+| **Total** | **1657** | **484** | **35** | **29%** |

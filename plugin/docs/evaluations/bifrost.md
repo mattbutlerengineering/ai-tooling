@@ -3,7 +3,7 @@
 **Repo:** [maximhq/bifrost](https://github.com/maximhq/bifrost)
 **Stars:** ~5,900 | **Last updated:** 2026-06-19 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-10-21  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (infrastructure / gateway)
 **Layer:** Infrastructure
 
@@ -72,6 +72,8 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 **Re-triaged 2026-10-21 by the P3 backlog band:** no change — `litellm` is still CONDITIONAL, not
 a STACK incumbent, so no redundancy frame applies. Left at `discovery-log`.
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 

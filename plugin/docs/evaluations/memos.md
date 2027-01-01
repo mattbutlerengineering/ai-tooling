@@ -3,7 +3,7 @@
 **Repo:** [MemTensor/MemOS](https://github.com/MemTensor/MemOS)
 **Stars:** 10,591 | **Last updated:** 2026-08-05 (pushed; created 2025-07-06) | **License:** Apache-2.0
 **Last verified:** 2026-10-18
-**Last triaged:** 2026-11-20  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Memory & Context (cross-cutting — persistent memory layer for agents across sessions)
 **Layer:** Infrastructure (TypeScript; cloud service or self-hosted; npm `@memtensor/memos`, plugins)
 
@@ -82,6 +82,8 @@ mechanical disposition. Left at `discovery-log`.
 
 Re-examined 2026-11-20 (5-oldest-untriaged pass, daily discovery-and-triage routine): reasoning
 still holds — nothing structural changed since the 2026-10-18 read.
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 

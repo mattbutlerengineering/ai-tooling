@@ -3,7 +3,7 @@
 **Repo:** [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code)
 **Stars:** 25,365 (2,536 forks) | **Last updated:** 2026-06-19 | **License:** Apache-2.0
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-11-18  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Plan + Implement + Verify (a full inner-loop terminal agent — but a *replacement* front-end, not a Claude Code add-on)
 **Layer:** Tooling (an alternative agent harness / standalone CLI), backed by Infrastructure (Alibaba's Qwen models)
 
@@ -95,6 +95,8 @@ _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutler
 
 **Re-triaged 2026-10-01 by the P3 backlog band (daily discovery pass):** no change — same
 CONDITIONAL-shaped read; no new interop or benchmark evidence surfaced.
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 
