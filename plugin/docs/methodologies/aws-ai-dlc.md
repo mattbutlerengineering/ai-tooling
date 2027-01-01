@@ -91,6 +91,26 @@ now, in the docs and in the gate's actual choices alike; the 5-phase/33-stage st
 unchanged. Sources: [`v2.11.3` CHANGELOG entry](https://github.com/awslabs/aidlc-workflows/blob/v2.11.3/CHANGELOG.md),
 [`v2.11.3`'s phases-and-stages guide](https://github.com/awslabs/aidlc-workflows/blob/v2.11.3/docs/guide/04-phases-and-stages.md).
 
+**Update (2027-01-01):** `awslabs/aidlc-workflows`'s `main` branch merged a new Construction stage
+(confirmed by cloning `main` read-only — HEAD `44eb745`, 2027-01-01 — and reading the commit that
+introduced it, not from search summaries): [a merge commit](https://github.com/awslabs/aidlc-workflows/commit/d18b9984f62b7e55d3d2e2317c6b9a1ff632d02a)
+dated 2026-12-31 (#4447 per its own title) inserts **3.6 Code Review**, run by a dedicated
+`aidlc-code-reviewer-agent`, between Code Generation (3.5) and Build and Test (now 3.7, was 3.6);
+CI Pipeline shifts to 3.8. The total goes **33 → 34 stages** — `docs/guide/04-phases-and-stages.md`'s
+opening sentence now reads "5 phases containing 34 stages" in place of the "33 stages" the
+2026-09-02 update above recorded. It runs per-Unit, `ALWAYS` in the `enterprise` and `feature`
+scopes (opt-in elsewhere via `/aidlc --add code-review`), judges the Unit's code in one advisory
+pass against what Code Generation's own source manifest claims it does — nothing is auto-fixed
+before the approval — and Critical/Major findings make the review `NOT-READY` while Minor findings
+are listed but don't block. Worth noting against this doc's own "Construction → implement-issue +
+feature-dev + tdd/code-review" stage note below: AWS's reference implementation has moved a step
+closer to that mapping by giving Construction a formal, agent-owned review gate of its own, rather
+than leaving spec-conformance checking implicit in "validated against Inception's acceptance
+criteria." The 33-stage figure this doc has cited since 2026-09-02 is now stale everywhere it
+appears above; left as historical record rather than rewritten, per this doc's own "re-mapping...
+is a larger job than this pass's conservative-diff mandate covers" rule from that same update.
+Source: [`main`'s phases-and-stages guide](https://github.com/awslabs/aidlc-workflows/blob/main/docs/guide/04-phases-and-stages.md).
+
 Unlike 8090's Software Factory, AI-DLC is not a paid product:
 AWS ships it as methodology plus an open rule-file reference implementation,
 [`awslabs/aidlc-workflows`](https://github.com/awslabs/aidlc-workflows) (catalogued, evaluated —
