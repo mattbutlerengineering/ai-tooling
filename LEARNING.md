@@ -20,15 +20,46 @@ which reduces six of the talks listed below to what they agree on, what they spl
 on, and which side to take. This page stays a *pointer* list; the distillations are
 their own artifacts.
 
-**Last verified:** 2026-12-30 (no new entries this pass). `arxiv.org`, `github.com`, and
-`youtube.com` were all reachable; `yt-dlp` (v2026.12.12) ran real `ytsearch8` flat-playlist queries
-across all eleven of this sweep's scoped topics and returned real, titled results with no bot-wall
-hit, so nothing needed a `WebSearch` fallback this time. `github.com`'s HTTPS endpoint was reachable,
-so `awslabs/aidlc-workflows` was re-checked by cloning `main` read-only: HEAD moved to `bc22e1b`
-(2026-12-29, one day before this pass), and `docs/guide/04-phases-and-stages.md` still opens on the
-identical sentence [`aws-ai-dlc.md`](methodologies/aws-ai-dlc.md) already maps, *"The AI-DLC
-lifecycle is organized into 5 phases containing 33 stages,"* so nothing was added to that file this
-pass.
+**Last verified:** 2027-01-01. `arxiv.org`, `github.com`, and `youtube.com` were all reachable;
+`yt-dlp` (v2026.12.12) ran real `ytsearch8` flat-playlist queries across all eight core sweep topics
+(software factories, agentic SDLC, AI-DLC, spec-driven development, context engineering, harness
+engineering, comprehension debt/verification bandwidth/back pressure, levels of autonomy) and
+returned real, titled results with no bot-wall hit.
+
+**The one genuine find.** [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not
+Agreement](https://arxiv.org/abs/2612.45715) (OpenCSG; arXiv, submitted 2026-12-29) — added below
+in Web resources & reading. Measured counter-evidence, from a hidden-test experiment and a
+six-week merge-record snapshot, that an agent's own passing tests and agreement between agents are
+weak stand-ins for an independent check — directly relevant to this page's verification-bandwidth
+cluster. Confirmed via direct fetch, not a search summary.
+
+**A second, smaller find** landed in [`methodologies/aws-ai-dlc.md`](methodologies/aws-ai-dlc.md)
+rather than here: `awslabs/aidlc-workflows`'s `main` branch merged a new Construction stage,
+**3.6 Code Review**, on 2026-12-31 (confirmed by cloning `main` read-only, HEAD `44eb745`), bumping
+the reference implementation from 33 to 34 stages. A material correction to an existing methodology
+doc, not a new `LEARNING.md` listing.
+
+Several near-misses were checked and declined, all re-treatments or too stale for the window. Two
+older Addy Osmani essays resurfaced on the software-factory and harness-engineering searches and
+were confirmed to exist via direct fetch — "The Factory Model: How Coding Agents Changed Software
+Engineering" (2026-02-25) and "Human Judgment Doesn't Leave the Software" (2026-08-21) — both many
+months outside the roughly-last-week window and both restating the verification-is-the-bottleneck/
+comprehension-debt argument this page's existing Osmani/Horthy cluster and academic papers already
+cover in depth, with no new claim. "Stop Building Software Factories" (Justin McCarthy, Diffusion —
+an AI Engineer talk found only via a third-party blog recap, no transcript or primary recording
+located) reframes factory work as demand-discovery rather than production capacity, but the recap
+contradicts nothing in the existing Horthy/Osmani/Sonar software-factory cluster and the talk itself
+could not be checked against a primary source, so it was declined on both recency-to-claim and
+verifiability grounds. A March 2026 Medium/HN post, "Closing the Loop — Optimizing the Agentic SDLC"
+(only an aggregator mirror found, not the original), proposes git-worktree-per-task isolation for
+parallel agents — ten months outside the window and the same worktree-parallelism ground this page's
+existing AI-Engineer-talks entries already cover. Gergely Orosz's "What is a software factory?", the
+Soei paper (arXiv:2610.39468), the Berkeley RDI autonomy-levels position paper, and the
+"AI Harness Engineering" arXiv paper (2605.13357) — all already entries below — resurfaced on this
+pass's searches and were not re-litigated. The YouTube sweep across all eight topics returned
+channels/talks already tracked on this page (Dex Horthy's "12 Rules," Zach Lloyd/Warp, Andrew
+Finch/Sonar, all already cited below) or vendor-explainer channels (IBM Technology, ByteByteGo,
+Krish Naik, and similar) with no primary claim beyond what is already covered.
 
 Several candidates were checked in detail and all declined, none surviving corroboration. Four
 YouTube leads surfaced on the harness-engineering and agentic-engineering searches and were checked
@@ -3443,6 +3474,31 @@ immediately above: that paper's counter-evidence is that agents don't reliably f
 process once it's merely written down, while this team's bet is the opposite one — replace the
 written process with machine-checkable constraints an agent can't silently skip, rather than trust an
 agent to follow a human-authored ceremony. Confirmed via direct fetch of the arXiv abstract page.
+
+### [AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement](https://arxiv.org/abs/2612.45715) — Yongyao Duan, Xiangzhen Gan, Peng Luo, Da Lei, Zhihong Wang, Fang Chen, Ran Chen (OpenCSG; arXiv, 2026-12-29)
+Surfaced on this pass's arXiv search and read directly (abstract and full HTML). The paper's thesis:
+acceptance of a coding agent's work should depend on evidence the executing agents don't control,
+because an agent's own passing tests — and agreement between agents — are weak stand-ins for an
+independent check. Two measurements back it. First, 21 from-scratch reimplementations of seven small
+Python libraries (docopt-ng, pdfplumber, structlog, deepdiff, and others, drawn from NL2Repo-Bench)
+were graded both by each implementation's own author-written tests and by the original project's real
+test suite held out as a hidden grader: of the 14 implementations that passed every test their own
+author wrote, only **one** passed all the hidden tests, and in **nine of fifteen** pairs a peer
+agent's review tests favored the implementation that scored *lower* on the hidden grader — agent
+agreement pointed the wrong way more often than not. Second, a six-week read-only snapshot of merge
+records across 72 repositories at the authors' own organization found that on branches where approval
+was optional, 297 of 380 changes merged with no human approval and no agent review at all; across all
+831 landed changes in the window, 353 carried neither approval nor a pre-review report. The authors
+disclose real limits rather than burying them: one model, one run per task/configuration, no
+significance testing ("descriptive comparisons" only), voluntary pre-review adoption confounding any
+causal read of the merge data, training-contamination risk (the tasks are public libraries), and — 
+stated outright — a conflict of interest, since "we evaluate systems developed by our own
+organization." Counter-evidence specifically to any verification design that treats agent self-test
+results or multi-agent agreement as sufficient evidence on its own — sharper than the Ling et al.
+process-adherence entry above because it targets *agreement itself* as the weak signal rather than
+process compliance, and a measured data point worth weighing against any review pattern (this repo's
+own `code-review` skill included) that leans on agent-vs-agent agreement rather than an independent,
+agent-uncontrolled check. Confirmed via direct fetch of the arXiv abstract and HTML pages.
 
 ---
 
