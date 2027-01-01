@@ -3,7 +3,7 @@
 **Repo:** [trycua/cua](https://github.com/trycua/cua)
 **Stars:** ~18,600 | **Last updated:** 2026-06-20 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (computer-use agent infrastructure)
 **Layer:** Infrastructure
 
@@ -68,6 +68,8 @@ VMs or other isolation (**daytona** / agent-sandbox)", and `daytona` was SKIPped
 discontinued upstream. The advice stands; one of the two named isolation options no longer does.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 

@@ -3,7 +3,7 @@
 **Repo:** [gptme/gptme](https://github.com/gptme/gptme)
 **Stars:** ~4,330 | **Last updated:** 2026-06-20 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-11-18  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Implement
 **Layer:** Tooling
 
@@ -66,6 +66,8 @@ compare against (`osaurus`, `GenericAgent`, `aichat` all cite it), which is a se
 earns its place.
 
 _Triaged 2026-08-04, re-checked 2026-09-24, by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268)) — no new evidence since the last pass; the cluster-reference argument still stands._
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 

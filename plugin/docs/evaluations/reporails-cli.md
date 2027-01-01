@@ -5,7 +5,7 @@
 **Dev loop stage:** Plan (agent-instruction diagnostics)
 **Layer:** Tooling
 **Last verified:** 2026-08-04
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 
 ---
 
@@ -43,6 +43,8 @@ planted contradictions and count what it catches.
 
 No eval file existed before this pass; this stub is the placeholder, not an evaluation.
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 

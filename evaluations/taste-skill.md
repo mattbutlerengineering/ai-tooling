@@ -3,7 +3,7 @@
 **Repo:** [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)
 **Stars:** 47,011 | **Last updated:** 2026-06-17 | **License:** MIT
 **Last verified:** 2026-06-22  <!-- backfilled from last git edit; not a hands-on re-check -->
-**Last triaged:** 2026-08-04  <!-- triaged: bulk -->
+**Last triaged:** 2027-01-01  <!-- triaged: bulk -->
 **Dev loop stage:** Implement (frontend UI code generation); touches Plan when used for image-reference boards
 **Layer:** Process
 
@@ -88,6 +88,8 @@ failure mode of any strongly-opinionated skill dropped into a codebase that alre
 Narrow surface: greenfield and marketing-grade frontends.
 
 _Triaged 2026-08-04 by the P3 backlog band ([#268](https://github.com/mattbutlerengineering/ai-tooling/issues/268))._
+
+_Re-examined 2027-01-01 by the daily discovery pass: no structural signal (metadata snapshot: not archived, permissive or unchanged license, no successor named). Left at `discovery-log`. Eliminate-only: nothing here justifies a SKIP._
 
 ## Catalog entry
 
